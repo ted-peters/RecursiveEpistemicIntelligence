@@ -27,3 +27,18 @@ class CapacityTests(unittest.TestCase):
         claim = "The vat can hold at least 2 liters."
         self.assertEqual(read_capacity(claim, "The capacity of the tub is 3 liters.")[0], "gap")
         self.assertIsNone(read_capacity(claim, "It takes 1 liter to fill the half-full vat completely."))
+
+    def test_pour_requires_empty_start_for_exact_capacity(self):
+        claim = "The jug holds exactly 1 liter."
+        for vessel, expected in (("empty jug", "yes"), ("jug", "gap"), ("empty bowl", "gap")):
+            with self.subTest(vessel=vessel):
+                text = f"I poured 1 liter into the {vessel}. It reached the brim."
+                self.assertEqual(read_capacity(claim, text)[0], expected)
+
+    def test_room_rules_out_exact_amount(self):
+        claim = "The jug holds exactly 1 liter."
+        self.assertEqual(read_capacity(claim, "I poured a full liter into the empty jug and there was room left.")[0], "no")
+
+    def test_spill_cannot_establish_exact_capacity(self):
+        self.assertIsNone(read_capacity("The jug holds exactly 1 liter.",
+                                       "I poured 1 liter into the empty jug. Some spilled."))
