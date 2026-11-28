@@ -1,0 +1,1330 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          110
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The museum registrar checked the signed receipt and the matching accession photograph. Both place its arrival on Monday.",
+            "link": "The signed receipt and accession photograph are official records of the museum's record-keeping system, directly linking the arrival of the blue vase to Monday. The registrar's verification confirms the delivery date as Monday, based on documented evidence.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Both place its arrival on Monday.",
+          "tokens": 321
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The museum registrar checked the signed receipt and the matching accession photograph. Both place its arrival on Monday.",
+            "link": "The signed receipt and accession photograph are official records of the museum's record-keeping system, directly linking the arrival of the blue vase to Monday. The registrar's verification confirms the delivery date as Monday, based on documented evidence.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Both place its arrival on Monday.",
+          "tokens": 644,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the museum receive the blue vase on Monday?",
+            "surviving_evidence": "The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph. Both place its arrival on Monday.",
+            "quote": "The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph. Both place its arrival on Monday.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 323
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 1,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          111
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Both place its first arrival on Tuesday.",
+            "link": "The museum registrar checked the signed receipt and the matching accession photograph, which both indicate the first arrival was on Tuesday.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Both place its first arrival on Tuesday.",
+          "tokens": 288
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Both place its first arrival on Tuesday.",
+            "link": "The museum registrar checked the signed receipt and the matching accession photograph, which both indicate the first arrival was on Tuesday.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Both place its first arrival on Tuesday.",
+          "tokens": 583,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the museum receive the blue vase on Monday?",
+            "surviving_evidence": "The museum registrar checked the signed receipt and the matching accession photograph. Both place its first arrival on Tuesday.",
+            "quote": "Both place its first arrival on Tuesday.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 295
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          109
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The harbor noticeboard listed the evening ferry as canceled.",
+            "link": "The harbor noticeboard is a public noticeboard that would typically announce cancellations or changes to ferry services. It is a direct, observable record of the ferry status to the public.",
+            "line": 1,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The harbor noticeboard listed the evening ferry as canceled.",
+          "tokens": 301
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The harbor noticeboard listed the evening ferry as canceled.",
+            "link": "The harbor noticeboard is a public noticeboard that would typically announce cancellations or changes to ferry services. It is a direct, observable record of the ferry status to the public.",
+            "line": 1,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The harbor noticeboard listed the evening ferry as canceled.",
+          "tokens": 598,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the evening ferry canceled?",
+            "surviving_evidence": "The harbor noticeboard listed the evening ferry as canceled. The log records its departure with passengers.",
+            "quote": "The harbor noticeboard listed the evening ferry as canceled. The log records its departure with passengers.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": false,
+          "review_tokens": 297
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          108
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The harbor noticeboard listed the evening ferry as canceled.",
+            "link": "This is a public noticeboard, directly indicating the official status of the ferry service for that evening.",
+            "line": 1,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The harbor noticeboard listed the evening ferry as canceled.",
+          "tokens": 285
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The harbor noticeboard listed the evening ferry as canceled.",
+            "link": "This is a public noticeboard, directly indicating the official status of the ferry service for that evening.",
+            "line": 1,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The harbor noticeboard listed the evening ferry as canceled.",
+          "tokens": 582,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the evening ferry canceled?",
+            "surviving_evidence": "The harbor noticeboard listed the evening ferry as canceled. The log records its cancellation before boarding.",
+            "quote": "The harbor noticeboard listed the evening ferry as canceled. The log records its cancellation before boarding.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": false,
+          "review_tokens": 297
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          118
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The quality manager recovered the complete ingredient record for that batch. The record lists rye flour among the ingredients.",
+            "link": "Directly states that rye flour is listed as an ingredient in batch 38.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The record lists rye flour among the ingredients.",
+          "tokens": 304
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The quality manager recovered the complete ingredient record for that batch. The record lists rye flour among the ingredients.",
+            "link": "Directly states that rye flour is listed as an ingredient in batch 38.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The record lists rye flour among the ingredients.",
+          "tokens": 600,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the bakery use rye flour in batch 38?",
+            "surviving_evidence": "The record lists rye flour among the ingredients.",
+            "quote": "The record lists rye flour among the ingredients.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 296
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          126
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+            "link": "directly addresses the ingredient composition of batch 38",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+          "tokens": 297
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+            "link": "directly addresses the ingredient composition of batch 38",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+          "tokens": 617,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the bakery use rye flour in batch 38?",
+            "surviving_evidence": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+            "quote": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 320
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          118
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The video shows the lift under repair with its motor disconnected at noon.",
+            "link": "The video is time-stamped and shows the lift at noon, directly indicating it was not operating.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The video shows the lift under repair with its motor disconnected at noon.",
+          "tokens": 298
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The video shows the lift under repair with its motor disconnected at noon.",
+            "link": "The video is time-stamped and shows the lift at noon, directly indicating it was not operating.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The video shows the lift under repair with its motor disconnected at noon.",
+          "tokens": 602,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The library lift was operating at noon.",
+            "surviving_evidence": "The video shows the lift under repair with its motor disconnected at noon.",
+            "quote": "The video shows the lift under repair with its motor disconnected at noon.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 304
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          117
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The video shows the lift carrying visitors between floors at noon.",
+            "link": "The video is time-stamped and shows the lift in operation at noon, directly indicating it was functioning at that time.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The video shows the lift carrying visitors between floors at noon.",
+          "tokens": 298
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The video shows the lift carrying visitors between floors at noon.",
+            "link": "The video is time-stamped and shows the lift in operation at noon, directly indicating it was functioning at that time.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The video shows the lift carrying visitors between floors at noon.",
+          "tokens": 593,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "The library lift was out of service at noon.",
+            "surviving_evidence": "The video shows the lift carrying visitors between floors at noon.",
+            "quote": "The video shows the lift carrying visitors between floors at noon.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 295
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          115
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The league sent its surviving paperwork. It includes the signed final score sheet showing Cedar won.",
+            "link": "The signed final score sheet is a direct, physical record of the final result of the chess final, showing Cedar as the winner. This document is part of official league paperwork and is independently verifiable.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It includes the signed final score sheet showing Cedar won.",
+          "tokens": 319
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The league sent its surviving paperwork. It includes the signed final score sheet showing Cedar won.",
+            "link": "The signed final score sheet is a direct, physical record of the final result of the chess final, showing Cedar as the winner. This document is part of official league paperwork and is independently verifiable.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It includes the signed final score sheet showing Cedar won.",
+          "tokens": 608,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Cedar School won the chess final",
+            "surviving_evidence": "the signed final score sheet showing Cedar won",
+            "quote": "It includes the signed final score sheet showing Cedar won.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 289
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          117
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The league sent its surviving paperwork. It includes the final pairing sheet, with no result entered.",
+            "link": "The final pairing sheet shows the matches that were played, but contains no result recorded, indicating that the outcome of the chess final was not officially recorded or determined.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "It includes the final pairing sheet, with no result entered.",
+          "tokens": 313
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The league sent its surviving paperwork. It includes the final pairing sheet, with no result entered.",
+            "link": "The final pairing sheet shows the matches that were played, but contains no result recorded, indicating that the outcome of the chess final was not officially recorded or determined.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "It includes the final pairing sheet, with no result entered.",
+          "tokens": 613,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Cedar School won the chess final",
+            "surviving_evidence": "The league sent its surviving paperwork. It includes the final pairing sheet, with no result entered.",
+            "quote": "It includes the final pairing sheet, with no result entered.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 300
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          120
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It found only a booking for the Friday collection.",
+            "link": "The dairy's own paperwork shows a booking for Friday collection, indicating a planned collection from Hill Farm on Friday. This is a direct record of intent or arrangement, though it does not confirm actual delivery or collection.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It found only a booking for the Friday collection.",
+          "tokens": 317
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It found only a booking for the Friday collection.",
+            "link": "The dairy's own paperwork shows a booking for Friday collection, indicating a planned collection from Hill Farm on Friday. This is a direct record of intent or arrangement, though it does not confirm actual delivery or collection.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It found only a booking for the Friday collection.",
+          "tokens": 626,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the dairy collect milk from Hill Farm on Friday?",
+            "surviving_evidence": "The farm reviewed its tanker paperwork. It found only a booking for the Friday collection.",
+            "quote": "It found only a booking for the Friday collection.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 309
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          122
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It found a Friday pickup receipt signed by the farmer and driver.",
+            "link": "The receipt is a direct record of a milk collection from Hill Farm on Friday, signed by both the farmer and driver, indicating the event occurred and was acknowledged by the parties involved.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It found a Friday pickup receipt signed by the farmer and driver.",
+          "tokens": 317
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It found a Friday pickup receipt signed by the farmer and driver.",
+            "link": "The receipt is a direct record of a milk collection from Hill Farm on Friday, signed by both the farmer and driver, indicating the event occurred and was acknowledged by the parties involved.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It found a Friday pickup receipt signed by the farmer and driver.",
+          "tokens": 621,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the dairy collect milk from Hill Farm on Friday?",
+            "surviving_evidence": "It found a Friday pickup receipt signed by the farmer and driver.",
+            "quote": "It found a Friday pickup receipt signed by the farmer and driver.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 304
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          122
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It was the signed shoot report recording completion in Leeds.",
+            "link": "This document directly records the completion of the scene in Leeds, providing a primary, official record of the filming location at the time of completion.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It was the signed shoot report recording completion in Leeds.",
+          "tokens": 309
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It was the signed shoot report recording completion in Leeds.",
+            "link": "This document directly records the completion of the scene in Leeds, providing a primary, official record of the filming location at the time of completion.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It was the signed shoot report recording completion in Leeds.",
+          "tokens": 615,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the final scene filmed in Leeds?",
+            "surviving_evidence": "The director supplied a document for the scene. It was the signed shoot report recording completion in Leeds.",
+            "quote": "It was the signed shoot report recording completion in Leeds.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 306
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          123
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It was a permit allowing the crew to film in Leeds.",
+            "link": "The permit directly confirms that filming occurred in Leeds, as it authorizes the crew to film there. This is a physical, official document that establishes the actual location of filming, not a claim or inference.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It was a permit allowing the crew to film in Leeds.",
+          "tokens": 324
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It was a permit allowing the crew to film in Leeds.",
+            "link": "The permit directly confirms that filming occurred in Leeds, as it authorizes the crew to film there. This is a physical, official document that establishes the actual location of filming, not a claim or inference.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "It was a permit allowing the crew to film in Leeds.",
+          "tokens": 633,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the final scene filmed in Leeds?",
+            "surviving_evidence": "The director supplied a document for the scene. It was a permit allowing the crew to film in Leeds.",
+            "quote": "It was a permit allowing the crew to film in Leeds.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 309
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          124
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The operator retrieved the onboard stop record.",
+            "link": "This is the only direct record of the train's stops, including at Elm Park, and is a primary source of official data.",
+            "line": 2,
+            "status": "missing",
+            "direction": "unknown"
+          },
+          "citation": "The operator retrieved the onboard stop record.",
+          "tokens": 303
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The operator retrieved the onboard stop record.",
+            "link": "This is the only direct record of the train's stops, including at Elm Park, and is a primary source of official data.",
+            "line": 2,
+            "status": "missing",
+            "direction": "unknown"
+          },
+          "citation": "The operator retrieved the onboard stop record.",
+          "tokens": 303
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          121
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The record shows a passenger stop at Elm Park.",
+            "link": "The onboard stop record is an official, direct record of train stops, and it explicitly lists a passenger stop at Elm Park during the 9 a.m. train's journey.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The record shows a passenger stop at Elm Park.",
+          "tokens": 312
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The record shows a passenger stop at Elm Park.",
+            "link": "The onboard stop record is an official, direct record of train stops, and it explicitly lists a passenger stop at Elm Park during the 9 a.m. train's journey.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The record shows a passenger stop at Elm Park.",
+          "tokens": 611,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the 9 a.m. train stop at Elm Park?",
+            "surviving_evidence": "The record shows a passenger stop at Elm Park.",
+            "quote": "The record shows a passenger stop at Elm Park.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 299
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          122
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Its complete Saturday recording shows no planting.",
+            "link": "directly addresses the event of planting in the courtyard on Saturday",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Its complete Saturday recording shows no planting.",
+          "tokens": 291
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Its complete Saturday recording shows no planting.",
+            "link": "directly addresses the event of planting in the courtyard on Saturday",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Its complete Saturday recording shows no planting.",
+          "tokens": 592,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "A maple was planted in the courtyard on Saturday.",
+            "surviving_evidence": "The fixed camera covered the entire courtyard. Its complete Saturday recording shows no planting.",
+            "quote": "Its complete Saturday recording shows no planting.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 301
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          121
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "A fixed camera covered the entire courtyard. Its Saturday recording is missing.",
+            "link": "The camera was supposed to record activity in the courtyard, including planting. The absence of a Saturday recording means no direct visual evidence of a maple being planted on that day.",
+            "line": 4,
+            "status": "missing",
+            "direction": "unknown"
+          },
+          "citation": "Its Saturday recording is missing.",
+          "tokens": 316
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "A fixed camera covered the entire courtyard. Its Saturday recording is missing.",
+            "link": "The camera was supposed to record activity in the courtyard, including planting. The absence of a Saturday recording means no direct visual evidence of a maple being planted on that day.",
+            "line": 4,
+            "status": "missing",
+            "direction": "unknown"
+          },
+          "citation": "Its Saturday recording is missing.",
+          "tokens": 316
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          123
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The minutes omit the outcome of the renovation vote.",
+            "link": "The minutes are the official record of the board's actions; if the outcome is omitted, it indicates no approval was recorded, and thus no approval was approved on Thursday.",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The minutes omit the outcome of the renovation vote.",
+          "tokens": 314
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The minutes omit the outcome of the renovation vote.",
+            "link": "The minutes are the official record of the board's actions; if the outcome is omitted, it indicates no approval was recorded, and thus no approval was approved on Thursday.",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The minutes omit the outcome of the renovation vote.",
+          "tokens": 610,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The board approved the pool renovation on Thursday.",
+            "surviving_evidence": "The minutes omit the outcome of the renovation vote.",
+            "quote": "The minutes omit the outcome of the renovation vote.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 296
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          122
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The minutes record that the renovation motion was defeated.",
+            "link": "The official minutes are the authoritative record of the board's actions, and they explicitly state that the renovation motion was defeated, meaning the board did not approve it.",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The minutes record that the renovation motion was defeated.",
+          "tokens": 312
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The minutes record that the renovation motion was defeated.",
+            "link": "The official minutes are the authoritative record of the board's actions, and they explicitly state that the renovation motion was defeated, meaning the board did not approve it.",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The minutes record that the renovation motion was defeated.",
+          "tokens": 608,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The board approved the pool renovation on Thursday.",
+            "surviving_evidence": "The minutes record that the renovation motion was defeated.",
+            "quote": "The minutes record that the renovation motion was defeated.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 296
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          123
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The tag tracked the seal continuously in a different bay throughout Sunday.",
+            "link": "The tag is a direct, continuous record of the seal's location, showing it was not in the north inlet on Sunday.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The tag tracked the seal continuously in a different bay throughout Sunday.",
+          "tokens": 307
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The tag tracked the seal continuously in a different bay throughout Sunday.",
+            "link": "The tag is a direct, continuous record of the seal's location, showing it was not in the north inlet on Sunday.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The tag tracked the seal continuously in a different bay throughout Sunday.",
+          "tokens": 618,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the striped seal enter the north inlet on Sunday?",
+            "surviving_evidence": "Researchers checked its location tag. The tag tracked the seal continuously in a different bay throughout Sunday.",
+            "quote": "The tag tracked the seal continuously in a different bay throughout Sunday.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 311
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          122
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The tag stopped transmitting before Sunday and resumed on Monday.",
+            "link": "The tag's transmission history indicates the seal was not in the north inlet on Sunday, as the tag was inactive during that time and could not have transmitted a signal from the inlet on that day.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The tag stopped transmitting before Sunday and resumed on Monday.",
+          "tokens": 317
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The tag stopped transmitting before Sunday and resumed on Monday.",
+            "link": "The tag's transmission history indicates the seal was not in the north inlet on Sunday, as the tag was inactive during that time and could not have transmitted a signal from the inlet on that day.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The tag stopped transmitting before Sunday and resumed on Monday.",
+          "tokens": 616,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the striped seal enter the north inlet on Sunday?",
+            "surviving_evidence": "The tag stopped transmitting before Sunday and resumed on Monday.",
+            "quote": "The tag stopped transmitting before Sunday and resumed on Monday.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 299
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          122
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The recording ends before the encore would have begun.",
+            "link": "The recording is a direct audio record of the performance. If it ends before the encore would have begun, then the encore did not occur in that performance.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The recording ends before the encore would have begun.",
+          "tokens": 309
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The recording ends before the encore would have begun.",
+            "link": "The recording is a direct audio record of the performance. If it ends before the encore would have begun, then the encore did not occur in that performance.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The recording ends before the encore would have begun.",
+          "tokens": 615,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the choir perform the encore at the matinee?",
+            "surviving_evidence": "The venue checked its matinee audio. The recording ends before the encore would have begun.",
+            "quote": "The recording ends before the encore would have begun.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 306
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          127
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+            "link": "This recording directly shows the conductor canceling the encore, which implies that the encore did not occur, and thus the choir did not perform it at the matinee.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+          "tokens": 321
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+            "link": "This recording directly shows the conductor canceling the encore, which implies that the encore did not occur, and thus the choir did not perform it at the matinee.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+          "tokens": 634,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the choir perform the encore at the matinee?",
+            "surviving_evidence": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+            "quote": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 313
+        },
+        "errors": []
+      }
+    }
+  ]
+}
