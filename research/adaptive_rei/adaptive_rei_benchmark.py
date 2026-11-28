@@ -495,11 +495,17 @@ if __name__ == "__main__":
     modes.add_argument("--rei-schema", action="store_true", help="Run REI with schema-constrained graph extraction.")
     modes.add_argument("--single-fact-schema", metavar="QUESTION",
                        help="Classify a single supplied passage as evidence for one question.")
+    modes.add_argument("--evidence-link-audit", metavar="QUESTION",
+                       help="Audit whether the cited observation applies to the question.")
     args = parser.parse_args()
     try:
         cases = {"original": CASES, "fresh": FRESH_CASES, "chain": [(CHAIN_CASE, "uncertain")],
                  "all": CASES + FRESH_CASES + [(CHAIN_CASE, "uncertain")] + REGRESSION_CASES}[args.suite]
         url = args.url.rstrip("/")
+        if args.evidence_link_audit is not None:
+            from evidence_link_audit import decide
+            print(json.dumps(decide(url, args.model, args.evidence_link_audit)))
+            raise SystemExit(0)
         if args.single_fact_schema is not None:
             print(json.dumps(single_fact_verdict(url, args.model, args.single_fact_schema)))
             raise SystemExit(0)
