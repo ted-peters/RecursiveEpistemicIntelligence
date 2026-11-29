@@ -1,0 +1,71 @@
+"""Build and evaluate a provenance graph from one question and its prose evidence."""
+import re
+from dataclasses import asdict
+
+from adaptive_rei_benchmark import predict
+from adaptive_rei_engine import Evidence, evaluate
+
+PROMPT = """Extract the sources that assert or directly establish an answer to the question.
+First reason about who actually checked the event and what each later correction says.
+Return sources in dependency order, original before copies. Each source has an exact
+line number, direction (yes/no/unknown), and kind (original/copy). For a copy,
+parent is the 1-based source index it derives from, including indirect chains.
+For an original use parent 0. Set usable=false on an original based on a guess,
+plan, wrong item/date, faulty instrument, or other invalid basis. A later statement
+that explains the report was wrong is not evidence that the opposite event happened.
+For a copy set usable=true if it faithfully repeats its parent; the evaluator will
+check the parent's reliability separately. If the last reporter witnessed the event,
+make a separate original; if the reporter copied, enter only the copy. If a statement
+has an unidentified basis or no direction, do not treat it as independent confirmation.
+Do not add a second original just because someone reported the same conclusion.
+An explicitly verified original can remain usable. Include independent contrary observations."""
+
+
+def resolve(sources, lines):
+    claims = {}
+    target = []
+    for i, src in enumerate(sources, 1):
+        line, parent = src["line"], src["parent"]
+        if type(line) is not int or not 1 <= line <= len(lines):
+            raise ValueError("Invalid citation")
+        if type(parent) is not int or type(src["usable"]) is not bool:
+            raise ValueError("Invalid source fields")
+        if src["kind"] == "original" and parent == 0:
+            requires = ()
+        elif src["kind"] == "copy" and 0 < parent < i:
+            requires = ((parent, "yes"),)
+        else:
+            raise ValueError("Invalid source dependency")
+        claims[i] = (Evidence("yes" if src["usable"] else "gap", 2, requires),)
+        if src["direction"] in ("yes", "no"):
+            target.append(Evidence(src["direction"], 2, ((i, "yes"),)))
+        elif src["direction"] != "unknown":
+            raise ValueError("Invalid direction")
+    final = len(sources) + 1
+    claims[final] = tuple(target)
+    return asdict(evaluate(claims)[final])
+
+
+def decide(url, model, text):
+    question, sep, passage = text.partition("?")
+    if not sep or not passage.strip():
+        raise ValueError("Supply a question and passage")
+    lines = re.split(r"(?<=[.!?])\s+(?=[A-Z])|\n+", passage.strip())
+    fields = {"line": {"type": "integer", "minimum": 1, "maximum": len(lines)},
+              "kind": {"type": "string", "enum": ["original", "copy"]},
+              "parent": {"type": "integer", "minimum": 0}, "usable": {"type": "boolean"},
+              "direction": {"type": "string", "enum": ["yes", "no", "unknown"]}}
+    node = dict(type="object", properties=fields, required=list(fields), additionalProperties=False)
+    schema = dict(type="object", properties={"reason": {"type": "string"},
+                  "sources": {"type": "array", "items": node}}, required=["reason", "sources"],
+                  additionalProperties=False)
+    numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(lines, 1))
+    graph, tokens = predict(url, model, PROMPT, question + "?\n" + numbered,
+                            max_tokens=540, output_format=schema)
+    try:
+        if not isinstance(graph.get("sources"), list):
+            raise ValueError("Missing source list")
+        verdict = resolve(graph["sources"], lines)
+    except (KeyError, TypeError, ValueError) as error:
+        verdict = dict(answer=None, error=str(error))
+    return dict(**verdict, graph=graph, lines=lines, tokens=tokens)
