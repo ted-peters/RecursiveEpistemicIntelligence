@@ -50,7 +50,15 @@ def resolve(sources, lines):
     return asdict(evaluate(claims)[final])
 
 
-def decide(url, model, text):
+# Leave modified predicates (e.g. "still missing") to the ordinary reader.
+PRESENCE_QUESTION = re.compile(
+    r"(Was|Were) (the (?![^?]*\b(?:not|still|also|never|already|possibly|only|always|\w+ly)\b)"
+    r"[a-z]+(?: [a-z]+){0,4}) (?:missing|absent)"
+    r"( at (?:dawn|noon|midnight|sunset|opening|closing))", re.I)
+OPPOSITE = {"yes": "no", "no": "yes", "unknown": "unknown"}
+
+
+def decide(url, model, text, *, normalize_presence=False):
     question, sep, passage = text.partition("?")
     if not sep or not passage.strip():
         raise ValueError("Supply a question and passage")
@@ -64,16 +72,22 @@ def decide(url, model, text):
                   "sources": {"type": "array", "maxItems": len(lines), "items": node}}, required=["sources"],
                   additionalProperties=False)
     numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(lines, 1))
-    graph, tokens = predict(url, model, PROMPT, question + "?\n" + numbered,
+    match = PRESENCE_QUESTION.fullmatch(question.strip()) if normalize_presence else None
+    reader_question = " ".join((match[1], match[2], "present")) + match[3] if match else question
+    graph, tokens = predict(url, model, PROMPT, reader_question + "?\n" + numbered,
                             max_tokens=768, output_format=schema)
     try:
         if not isinstance(graph.get("sources"), list):
             raise ValueError("Missing source list")
         sources = graph["sources"]
+        if match:
+            sources = [dict(node, direction=OPPOSITE[node["direction"]]) for node in sources]
         verdict = resolve(sources, lines)
         linked, changes = bind_origins(sources, lines)
         if changes:
             verdict = dict(**resolve(linked, lines), linked_sources=linked, origin_changes=changes)
+        if match:
+            verdict.update(reader_question=reader_question + "?", question_sources=linked)
     except (KeyError, TypeError, ValueError) as error:
         verdict = dict(answer=None, error=str(error))
     return dict(**verdict, graph=graph, lines=lines, tokens=tokens)
