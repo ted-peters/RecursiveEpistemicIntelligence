@@ -1,0 +1,1072 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The courier reported delivering the vase on Monday.",
+          "The museum registrar checked the signed receipt and the matching accession photograph.",
+          "Both place its arrival on Monday."
+        ],
+        "tokens": 424
+      }
+    },
+    {
+      "pair": 1,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The courier reported delivering the vase on Monday.",
+          "The museum registrar checked the signed receipt and the matching accession photograph.",
+          "Both place its first arrival on Tuesday."
+        ],
+        "tokens": 425
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The harbor noticeboard listed the evening ferry as canceled.",
+          "A supervisor reviewed the vessel\u2019s departure log for that sailing.",
+          "The log records its departure with passengers."
+        ],
+        "tokens": 422
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The harbor noticeboard listed the evening ferry as canceled.",
+          "A supervisor reviewed the vessel\u2019s departure log for that sailing.",
+          "The log records its cancellation before boarding."
+        ],
+        "tokens": 422
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A baker recalled using rye in batch 38.",
+          "The quality manager recovered the complete ingredient record for that batch.",
+          "The record lists rye flour among the ingredients."
+        ],
+        "tokens": 356
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A baker recalled using rye in batch 38.",
+          "The quality manager recovered the complete ingredient record for that batch.",
+          "The record lists wheat flour as the sole flour and certifies the batch rye-free."
+        ],
+        "tokens": 440
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A visitor reported that the lift was out of service at noon.",
+          "The building manager retrieved time-stamped video of the lift.",
+          "The video shows the lift under repair with its motor disconnected at noon."
+        ],
+        "tokens": 432
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A visitor reported that the lift was out of service at noon.",
+          "The building manager retrieved time-stamped video of the lift.",
+          "The video shows the lift carrying visitors between floors at noon."
+        ],
+        "tokens": 430
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed.",
+          "The league sent its surviving paperwork.",
+          "It includes the signed final score sheet showing Cedar won."
+        ],
+        "tokens": 429
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed.",
+          "The league sent its surviving paperwork.",
+          "It includes the final pairing sheet, with no result entered."
+        ],
+        "tokens": 430
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route.",
+          "The farm reviewed its tanker paperwork.",
+          "It found only a booking for the Friday collection."
+        ],
+        "tokens": 433
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route.",
+          "The farm reviewed its tanker paperwork.",
+          "It found a Friday pickup receipt signed by the farmer and driver."
+        ],
+        "tokens": 436
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": null,
+        "error": "Invalid source dependency",
+        "graph": {
+          "sources": [
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A festival brochure placed the filming in Leeds.",
+          "Its editor said the city had been copied from an early production plan.",
+          "The director supplied a document for the scene.",
+          "It was the signed shoot report recording completion in Leeds."
+        ],
+        "tokens": 476
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A festival brochure placed the filming in Leeds.",
+          "Its editor said the city had been copied from an early production plan.",
+          "The director supplied a document for the scene.",
+          "It was a permit allowing the crew to film in Leeds."
+        ],
+        "tokens": 477
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A station volunteer initially said the train stopped there, then realized she was remembering the previous day.",
+          "The operator retrieved the onboard stop record.",
+          "The record is unreadable for the stretch through Elm Park."
+        ],
+        "tokens": 437
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A station volunteer initially said the train stopped there, then realized she was remembering the previous day.",
+          "The operator retrieved the onboard stop record.",
+          "The record shows a passenger stop at Elm Park."
+        ],
+        "tokens": 435
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The gardener\u2019s first report said a maple had been planted.",
+          "She later explained that she had only seen the work order.",
+          "A fixed camera covered the entire courtyard.",
+          "Its complete Saturday recording shows no planting."
+        ],
+        "tokens": 476
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The gardener\u2019s first report said a maple had been planted.",
+          "She later explained that she had only seen the work order.",
+          "A fixed camera covered the entire courtyard.",
+          "Its Saturday recording is missing."
+        ],
+        "tokens": 474
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A neighborhood bulletin said the board approved the renovation.",
+          "Its editor later said he had mistaken Thursday\u2019s agenda for the minutes.",
+          "The clerk reviewed the official minutes.",
+          "The minutes omit the outcome of the renovation vote."
+        ],
+        "tokens": 476
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A neighborhood bulletin said the board approved the renovation.",
+          "Its editor later said he had mistaken Thursday\u2019s agenda for the minutes.",
+          "The clerk reviewed the official minutes.",
+          "The minutes record that the renovation motion was defeated."
+        ],
+        "tokens": 476
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings.",
+          "Researchers checked its location tag.",
+          "The tag tracked the seal continuously in a different bay throughout Sunday."
+        ],
+        "tokens": 437
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings.",
+          "Researchers checked its location tag.",
+          "The tag stopped transmitting before Sunday and resumed on Monday."
+        ],
+        "tokens": 435
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes.",
+          "The venue checked its matinee audio.",
+          "The recording ends before the encore would have begun."
+        ],
+        "tokens": 436
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes.",
+          "The venue checked its matinee audio.",
+          "The complete recording captures the conductor canceling the encore and dismissing the choir."
+        ],
+        "tokens": 441
+      }
+    }
+  ]
+}

@@ -31,17 +31,19 @@ def resolve(sources, lines):
             raise ValueError("Invalid citation")
         if type(parent) is not int or type(src["usable"]) is not bool:
             raise ValueError("Invalid source fields")
+        direction = src["direction"]
+        if direction not in ("yes", "no", "unknown"):
+            raise ValueError("Invalid direction")
         if src["kind"] == "original" and parent == 0:
             requires = ()
         elif src["kind"] == "copy" and 0 < parent < i:
-            requires = ((parent, "yes"),)
+            requires = ((parent, direction),) if direction != "unknown" else ()
         else:
             raise ValueError("Invalid source dependency")
-        claims[i] = (Evidence("yes" if src["usable"] else "gap", 2, requires),)
-        if src["direction"] in ("yes", "no"):
-            target.append(Evidence(src["direction"], 2, ((i, "yes"),)))
-        elif src["direction"] != "unknown":
-            raise ValueError("Invalid direction")
+        eligible = src["usable"] and direction != "unknown"
+        claims[i] = (Evidence(direction if eligible else "gap", 2, requires),)
+        if direction != "unknown":
+            target.append(Evidence(direction, 2, ((i, direction),)))
     final = len(sources) + 1
     claims[final] = tuple(target)
     return asdict(evaluate(claims)[final])
