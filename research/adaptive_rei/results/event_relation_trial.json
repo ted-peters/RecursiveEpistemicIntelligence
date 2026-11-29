@@ -1,0 +1,4284 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "broader",
+      "pair": 1,
+      "text": "Did the museum receive the blue vase on Monday? The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph. Both place its arrival on Monday.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The courier reported delivering the vase on Monday.",
+          "The museum registrar checked the signed receipt and the matching accession photograph.",
+          "Both place its arrival on Monday."
+        ],
+        "tokens": 424
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The courier reported delivering the vase on Monday.",
+          "The museum registrar checked the signed receipt and the matching accession photograph.",
+          "Both place its arrival on Monday."
+        ],
+        "tokens": 560
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 1,
+      "text": "Did the museum receive the blue vase on Monday? The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph. Both place its first arrival on Tuesday.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The courier reported delivering the vase on Monday.",
+          "The museum registrar checked the signed receipt and the matching accession photograph.",
+          "Both place its first arrival on Tuesday."
+        ],
+        "tokens": 425
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The courier reported delivering the vase on Monday.",
+          "The museum registrar checked the signed receipt and the matching accession photograph.",
+          "Both place its first arrival on Tuesday."
+        ],
+        "tokens": 565
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 2,
+      "text": "Was the evening ferry canceled? The harbor noticeboard listed the evening ferry as canceled. A supervisor reviewed the vessel\u2019s departure log for that sailing. The log records its departure with passengers.",
+      "expected": "no",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The harbor noticeboard listed the evening ferry as canceled.",
+          "A supervisor reviewed the vessel\u2019s departure log for that sailing.",
+          "The log records its departure with passengers."
+        ],
+        "tokens": 422
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The harbor noticeboard listed the evening ferry as canceled.",
+          "A supervisor reviewed the vessel\u2019s departure log for that sailing.",
+          "The log records its departure with passengers."
+        ],
+        "tokens": 562
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 2,
+      "text": "Was the evening ferry canceled? The harbor noticeboard listed the evening ferry as canceled. A supervisor reviewed the vessel\u2019s departure log for that sailing. The log records its cancellation before boarding.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The harbor noticeboard listed the evening ferry as canceled.",
+          "A supervisor reviewed the vessel\u2019s departure log for that sailing.",
+          "The log records its cancellation before boarding."
+        ],
+        "tokens": 422
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The harbor noticeboard listed the evening ferry as canceled.",
+          "A supervisor reviewed the vessel\u2019s departure log for that sailing.",
+          "The log records its cancellation before boarding."
+        ],
+        "tokens": 560
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 3,
+      "text": "Did the bakery use rye flour in batch 38? A baker recalled using rye in batch 38. The quality manager recovered the complete ingredient record for that batch. The record lists rye flour among the ingredients.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A baker recalled using rye in batch 38.",
+          "The quality manager recovered the complete ingredient record for that batch.",
+          "The record lists rye flour among the ingredients."
+        ],
+        "tokens": 356
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A baker recalled using rye in batch 38.",
+          "The quality manager recovered the complete ingredient record for that batch.",
+          "The record lists rye flour among the ingredients."
+        ],
+        "tokens": 490
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 3,
+      "text": "Did the bakery use rye flour in batch 38? A baker recalled using rye in batch 38. The quality manager recovered the complete ingredient record for that batch. The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A baker recalled using rye in batch 38.",
+          "The quality manager recovered the complete ingredient record for that batch.",
+          "The record lists wheat flour as the sole flour and certifies the batch rye-free."
+        ],
+        "tokens": 440
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A baker recalled using rye in batch 38.",
+          "The quality manager recovered the complete ingredient record for that batch.",
+          "The record lists wheat flour as the sole flour and certifies the batch rye-free."
+        ],
+        "tokens": 580
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 4,
+      "text": "Was the library lift operating at noon? A visitor reported that the lift was out of service at noon. The building manager retrieved time-stamped video of the lift. The video shows the lift under repair with its motor disconnected at noon.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A visitor reported that the lift was out of service at noon.",
+          "The building manager retrieved time-stamped video of the lift.",
+          "The video shows the lift under repair with its motor disconnected at noon."
+        ],
+        "tokens": 432
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A visitor reported that the lift was out of service at noon.",
+          "The building manager retrieved time-stamped video of the lift.",
+          "The video shows the lift under repair with its motor disconnected at noon."
+        ],
+        "tokens": 570
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 4,
+      "text": "Was the library lift operating at noon? A visitor reported that the lift was out of service at noon. The building manager retrieved time-stamped video of the lift. The video shows the lift carrying visitors between floors at noon.",
+      "expected": "yes",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A visitor reported that the lift was out of service at noon.",
+          "The building manager retrieved time-stamped video of the lift.",
+          "The video shows the lift carrying visitors between floors at noon."
+        ],
+        "tokens": 430
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A visitor reported that the lift was out of service at noon.",
+          "The building manager retrieved time-stamped video of the lift.",
+          "The video shows the lift carrying visitors between floors at noon."
+        ],
+        "tokens": 529
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 5,
+      "text": "Did Cedar School win the chess final? The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed. The league sent its surviving paperwork. It includes the signed final score sheet showing Cedar won.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed.",
+          "The league sent its surviving paperwork.",
+          "It includes the signed final score sheet showing Cedar won."
+        ],
+        "tokens": 429
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed.",
+          "The league sent its surviving paperwork.",
+          "It includes the signed final score sheet showing Cedar won."
+        ],
+        "tokens": 526
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 5,
+      "text": "Did Cedar School win the chess final? The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed. The league sent its surviving paperwork. It includes the final pairing sheet, with no result entered.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed.",
+          "The league sent its surviving paperwork.",
+          "It includes the final pairing sheet, with no result entered."
+        ],
+        "tokens": 430
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed.",
+          "The league sent its surviving paperwork.",
+          "It includes the final pairing sheet, with no result entered."
+        ],
+        "tokens": 570
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 6,
+      "text": "Did the dairy collect milk from Hill Farm on Friday? A dispatcher said the Friday collection had happened, then explained that she had read from the planned route. The farm reviewed its tanker paperwork. It found only a booking for the Friday collection.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route.",
+          "The farm reviewed its tanker paperwork.",
+          "It found only a booking for the Friday collection."
+        ],
+        "tokens": 433
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route.",
+          "The farm reviewed its tanker paperwork.",
+          "It found only a booking for the Friday collection."
+        ],
+        "tokens": 530
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 6,
+      "text": "Did the dairy collect milk from Hill Farm on Friday? A dispatcher said the Friday collection had happened, then explained that she had read from the planned route. The farm reviewed its tanker paperwork. It found a Friday pickup receipt signed by the farmer and driver.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route.",
+          "The farm reviewed its tanker paperwork.",
+          "It found a Friday pickup receipt signed by the farmer and driver."
+        ],
+        "tokens": 436
+      },
+      "candidate": {
+        "answer": null,
+        "error": "Invalid source dependency",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 3,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route.",
+          "The farm reviewed its tanker paperwork.",
+          "It found a Friday pickup receipt signed by the farmer and driver."
+        ],
+        "tokens": 574
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 7,
+      "text": "Was the final scene filmed in Leeds? A festival brochure placed the filming in Leeds. Its editor said the city had been copied from an early production plan. The director supplied a document for the scene. It was the signed shoot report recording completion in Leeds.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": null,
+        "error": "Invalid source dependency",
+        "graph": {
+          "sources": [
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A festival brochure placed the filming in Leeds.",
+          "Its editor said the city had been copied from an early production plan.",
+          "The director supplied a document for the scene.",
+          "It was the signed shoot report recording completion in Leeds."
+        ],
+        "tokens": 476
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A festival brochure placed the filming in Leeds.",
+          "Its editor said the city had been copied from an early production plan.",
+          "The director supplied a document for the scene.",
+          "It was the signed shoot report recording completion in Leeds."
+        ],
+        "tokens": 613
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 7,
+      "text": "Was the final scene filmed in Leeds? A festival brochure placed the filming in Leeds. Its editor said the city had been copied from an early production plan. The director supplied a document for the scene. It was a permit allowing the crew to film in Leeds.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A festival brochure placed the filming in Leeds.",
+          "Its editor said the city had been copied from an early production plan.",
+          "The director supplied a document for the scene.",
+          "It was a permit allowing the crew to film in Leeds."
+        ],
+        "tokens": 477
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A festival brochure placed the filming in Leeds.",
+          "Its editor said the city had been copied from an early production plan.",
+          "The director supplied a document for the scene.",
+          "It was a permit allowing the crew to film in Leeds."
+        ],
+        "tokens": 616
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 8,
+      "text": "Did the 9 a.m. train stop at Elm Park? A station volunteer initially said the train stopped there, then realized she was remembering the previous day. The operator retrieved the onboard stop record. The record is unreadable for the stretch through Elm Park.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A station volunteer initially said the train stopped there, then realized she was remembering the previous day.",
+          "The operator retrieved the onboard stop record.",
+          "The record is unreadable for the stretch through Elm Park."
+        ],
+        "tokens": 437
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "A station volunteer initially said the train stopped there, then realized she was remembering the previous day.",
+          "The operator retrieved the onboard stop record.",
+          "The record is unreadable for the stretch through Elm Park."
+        ],
+        "tokens": 580
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 8,
+      "text": "Did the 9 a.m. train stop at Elm Park? A station volunteer initially said the train stopped there, then realized she was remembering the previous day. The operator retrieved the onboard stop record. The record shows a passenger stop at Elm Park.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A station volunteer initially said the train stopped there, then realized she was remembering the previous day.",
+          "The operator retrieved the onboard stop record.",
+          "The record shows a passenger stop at Elm Park."
+        ],
+        "tokens": 435
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A station volunteer initially said the train stopped there, then realized she was remembering the previous day.",
+          "The operator retrieved the onboard stop record.",
+          "The record shows a passenger stop at Elm Park."
+        ],
+        "tokens": 493
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 9,
+      "text": "Was a maple planted in the courtyard on Saturday? The gardener\u2019s first report said a maple had been planted. She later explained that she had only seen the work order. A fixed camera covered the entire courtyard. Its complete Saturday recording shows no planting.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The gardener\u2019s first report said a maple had been planted.",
+          "She later explained that she had only seen the work order.",
+          "A fixed camera covered the entire courtyard.",
+          "Its complete Saturday recording shows no planting."
+        ],
+        "tokens": 476
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The gardener\u2019s first report said a maple had been planted.",
+          "She later explained that she had only seen the work order.",
+          "A fixed camera covered the entire courtyard.",
+          "Its complete Saturday recording shows no planting."
+        ],
+        "tokens": 619
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 9,
+      "text": "Was a maple planted in the courtyard on Saturday? The gardener\u2019s first report said a maple had been planted. She later explained that she had only seen the work order. A fixed camera covered the entire courtyard. Its Saturday recording is missing.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The gardener\u2019s first report said a maple had been planted.",
+          "She later explained that she had only seen the work order.",
+          "A fixed camera covered the entire courtyard.",
+          "Its Saturday recording is missing."
+        ],
+        "tokens": 474
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "The gardener\u2019s first report said a maple had been planted.",
+          "She later explained that she had only seen the work order.",
+          "A fixed camera covered the entire courtyard.",
+          "Its Saturday recording is missing."
+        ],
+        "tokens": 617
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 10,
+      "text": "Did the board approve the pool renovation on Thursday? A neighborhood bulletin said the board approved the renovation. Its editor later said he had mistaken Thursday\u2019s agenda for the minutes. The clerk reviewed the official minutes. The minutes omit the outcome of the renovation vote.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A neighborhood bulletin said the board approved the renovation.",
+          "Its editor later said he had mistaken Thursday\u2019s agenda for the minutes.",
+          "The clerk reviewed the official minutes.",
+          "The minutes omit the outcome of the renovation vote."
+        ],
+        "tokens": 476
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "A neighborhood bulletin said the board approved the renovation.",
+          "Its editor later said he had mistaken Thursday\u2019s agenda for the minutes.",
+          "The clerk reviewed the official minutes.",
+          "The minutes omit the outcome of the renovation vote."
+        ],
+        "tokens": 619
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 10,
+      "text": "Did the board approve the pool renovation on Thursday? A neighborhood bulletin said the board approved the renovation. Its editor later said he had mistaken Thursday\u2019s agenda for the minutes. The clerk reviewed the official minutes. The minutes record that the renovation motion was defeated.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A neighborhood bulletin said the board approved the renovation.",
+          "Its editor later said he had mistaken Thursday\u2019s agenda for the minutes.",
+          "The clerk reviewed the official minutes.",
+          "The minutes record that the renovation motion was defeated."
+        ],
+        "tokens": 476
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A neighborhood bulletin said the board approved the renovation.",
+          "Its editor later said he had mistaken Thursday\u2019s agenda for the minutes.",
+          "The clerk reviewed the official minutes.",
+          "The minutes record that the renovation motion was defeated."
+        ],
+        "tokens": 619
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 11,
+      "text": "Did the striped seal enter the north inlet on Sunday? A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings. Researchers checked its location tag. The tag tracked the seal continuously in a different bay throughout Sunday.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings.",
+          "Researchers checked its location tag.",
+          "The tag tracked the seal continuously in a different bay throughout Sunday."
+        ],
+        "tokens": 437
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings.",
+          "Researchers checked its location tag.",
+          "The tag tracked the seal continuously in a different bay throughout Sunday."
+        ],
+        "tokens": 576
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 11,
+      "text": "Did the striped seal enter the north inlet on Sunday? A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings. Researchers checked its location tag. The tag stopped transmitting before Sunday and resumed on Monday.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain"
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings.",
+          "Researchers checked its location tag.",
+          "The tag stopped transmitting before Sunday and resumed on Monday."
+        ],
+        "tokens": 435
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings.",
+          "Researchers checked its location tag.",
+          "The tag stopped transmitting before Sunday and resumed on Monday."
+        ],
+        "tokens": 575
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 12,
+      "text": "Did the choir perform the encore at the matinee? A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes. The venue checked its matinee audio. The recording ends before the encore would have begun.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes.",
+          "The venue checked its matinee audio.",
+          "The recording ends before the encore would have begun."
+        ],
+        "tokens": 436
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes.",
+          "The venue checked its matinee audio.",
+          "The recording ends before the encore would have begun."
+        ],
+        "tokens": 578
+      }
+    },
+    {
+      "suite": "broader",
+      "pair": 12,
+      "text": "Did the choir perform the encore at the matinee? A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes. The venue checked its matinee audio. The complete recording captures the conductor canceling the encore and dismissing the choir.",
+      "expected": "no",
+      "direct": {
+        "answer": "no"
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes.",
+          "The venue checked its matinee audio.",
+          "The complete recording captures the conductor canceling the encore and dismissing the choir."
+        ],
+        "tokens": 441
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes.",
+          "The venue checked its matinee audio.",
+          "The complete recording captures the conductor canceling the encore and dismissing the choir."
+        ],
+        "tokens": 583
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 1,
+      "text": "Was the quilt on display at noon? The exhibit list marked the quilt as displayed at noon. The daily circular reproduced the exhibit list entry. The list entry came from a proposed layout drawn up before installation. Nobody checked the gallery for the list. The curator's message said the quilt was on display at noon. The curator personally saw the quilt hanging in the gallery at noon.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 146
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 6,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The exhibit list marked the quilt as displayed at noon.",
+          "The daily circular reproduced the exhibit list entry.",
+          "The list entry came from a proposed layout drawn up before installation.",
+          "Nobody checked the gallery for the list.",
+          "The curator's message said the quilt was on display at noon.",
+          "The curator personally saw the quilt hanging in the gallery at noon."
+        ],
+        "tokens": 580
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 6,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The exhibit list marked the quilt as displayed at noon.",
+          "The daily circular reproduced the exhibit list entry.",
+          "The list entry came from a proposed layout drawn up before installation.",
+          "Nobody checked the gallery for the list.",
+          "The curator's message said the quilt was on display at noon.",
+          "The curator personally saw the quilt hanging in the gallery at noon."
+        ],
+        "tokens": 723
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 1,
+      "text": "Was the quilt on display at noon? The exhibit list marked the quilt as displayed at noon. The daily circular reproduced the exhibit list entry. The list entry came from a proposed layout drawn up before installation. Nobody checked the gallery for the list. The curator's message said the quilt was on display at noon. The curator cited the daily circular as the source of her message.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 147
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 6,
+              "kind": "copy",
+              "parent": 5,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The exhibit list marked the quilt as displayed at noon.",
+          "The daily circular reproduced the exhibit list entry.",
+          "The list entry came from a proposed layout drawn up before installation.",
+          "Nobody checked the gallery for the list.",
+          "The curator's message said the quilt was on display at noon.",
+          "The curator cited the daily circular as the source of her message."
+        ],
+        "tokens": 580
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 6,
+              "kind": "copy",
+              "parent": 5,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The exhibit list marked the quilt as displayed at noon.",
+          "The daily circular reproduced the exhibit list entry.",
+          "The list entry came from a proposed layout drawn up before installation.",
+          "Nobody checked the gallery for the list.",
+          "The curator's message said the quilt was on display at noon.",
+          "The curator cited the daily circular as the source of her message."
+        ],
+        "tokens": 723
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 2,
+      "text": "Was the cistern empty at dawn? The yard log marked the cistern as empty at dawn. The operations brief used the yard log for the cistern status. The logged reading came from a disconnected gauge. There was no other reading in the log. The caretaker's note said the cistern was empty at dawn. The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 157
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 6,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The yard log marked the cistern as empty at dawn.",
+          "The operations brief used the yard log for the cistern status.",
+          "The logged reading came from a disconnected gauge.",
+          "There was no other reading in the log.",
+          "The caretaker's note said the cistern was empty at dawn.",
+          "The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid."
+        ],
+        "tokens": 594
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 6,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The yard log marked the cistern as empty at dawn.",
+          "The operations brief used the yard log for the cistern status.",
+          "The logged reading came from a disconnected gauge.",
+          "There was no other reading in the log.",
+          "The caretaker's note said the cistern was empty at dawn.",
+          "The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid."
+        ],
+        "tokens": 739
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 2,
+      "text": "Was the cistern empty at dawn? The yard log marked the cistern as empty at dawn. The operations brief used the yard log for the cistern status. The logged reading came from a disconnected gauge. There was no other reading in the log. The caretaker's note said the cistern was empty at dawn. The caretaker based the note on the yard log.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 148
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 6,
+              "kind": "copy",
+              "parent": 5,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The yard log marked the cistern as empty at dawn.",
+          "The operations brief used the yard log for the cistern status.",
+          "The logged reading came from a disconnected gauge.",
+          "There was no other reading in the log.",
+          "The caretaker's note said the cistern was empty at dawn.",
+          "The caretaker based the note on the yard log."
+        ],
+        "tokens": 585
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 6,
+              "kind": "copy",
+              "parent": 5,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The yard log marked the cistern as empty at dawn.",
+          "The operations brief used the yard log for the cistern status.",
+          "The logged reading came from a disconnected gauge.",
+          "There was no other reading in the log.",
+          "The caretaker's note said the cistern was empty at dawn.",
+          "The caretaker based the note on the yard log."
+        ],
+        "tokens": 728
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 3,
+      "text": "Was the brass plaque installed by Friday noon? The job sheet listed the plaque installation as complete. The weekly digest copied the entry from the job sheet. The job sheet was filled in before the crew left and was never updated. The site editor wrote that the plaque was installed by Friday noon. The site editor personally inspected the mounted plaque on Friday morning.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 141
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The job sheet listed the plaque installation as complete.",
+          "The weekly digest copied the entry from the job sheet.",
+          "The job sheet was filled in before the crew left and was never updated.",
+          "The site editor wrote that the plaque was installed by Friday noon.",
+          "The site editor personally inspected the mounted plaque on Friday morning."
+        ],
+        "tokens": 535
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The job sheet listed the plaque installation as complete.",
+          "The weekly digest copied the entry from the job sheet.",
+          "The job sheet was filled in before the crew left and was never updated.",
+          "The site editor wrote that the plaque was installed by Friday noon.",
+          "The site editor personally inspected the mounted plaque on Friday morning."
+        ],
+        "tokens": 675
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 3,
+      "text": "Was the brass plaque installed by Friday noon? The job sheet listed the plaque installation as complete. The weekly digest copied the entry from the job sheet. The job sheet was filled in before the crew left and was never updated. The site editor wrote that the plaque was installed by Friday noon. The site editor took the installation status from the weekly digest.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 141
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The job sheet listed the plaque installation as complete.",
+          "The weekly digest copied the entry from the job sheet.",
+          "The job sheet was filled in before the crew left and was never updated.",
+          "The site editor wrote that the plaque was installed by Friday noon.",
+          "The site editor took the installation status from the weekly digest."
+        ],
+        "tokens": 535
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The job sheet listed the plaque installation as complete.",
+          "The weekly digest copied the entry from the job sheet.",
+          "The job sheet was filled in before the crew left and was never updated.",
+          "The site editor wrote that the plaque was installed by Friday noon.",
+          "The site editor took the installation status from the weekly digest."
+        ],
+        "tokens": 675
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 4,
+      "text": "Did the hall bell ring at eight? The time log recorded a bell strike at eight. The shift memo repeated the time log. This log recorded scheduled strikes automatically even when the bell failed. The porter reported a strike at eight. The porter heard the hall bell ring while watching the clock turn eight.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 131
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The time log recorded a bell strike at eight.",
+          "The shift memo repeated the time log.",
+          "This log recorded scheduled strikes automatically even when the bell failed.",
+          "The porter reported a strike at eight.",
+          "The porter heard the hall bell ring while watching the clock turn eight."
+        ],
+        "tokens": 525
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The time log recorded a bell strike at eight.",
+          "The shift memo repeated the time log.",
+          "This log recorded scheduled strikes automatically even when the bell failed.",
+          "The porter reported a strike at eight.",
+          "The porter heard the hall bell ring while watching the clock turn eight."
+        ],
+        "tokens": 667
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 4,
+      "text": "Did the hall bell ring at eight? The time log recorded a bell strike at eight. The shift memo repeated the time log. This log recorded scheduled strikes automatically even when the bell failed. The porter reported a strike at eight. The porter used the time log for his account.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 127
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The time log recorded a bell strike at eight.",
+          "The shift memo repeated the time log.",
+          "This log recorded scheduled strikes automatically even when the bell failed.",
+          "The porter reported a strike at eight.",
+          "The porter used the time log for his account."
+        ],
+        "tokens": 521
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The time log recorded a bell strike at eight.",
+          "The shift memo repeated the time log.",
+          "This log recorded scheduled strikes automatically even when the bell failed.",
+          "The porter reported a strike at eight.",
+          "The porter used the time log for his account."
+        ],
+        "tokens": 661
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 5,
+      "text": "Was the silver cup in the safe at closing? The closing ledger stated that the cup was absent. The night summary copied the closing ledger entry. The ledger entry was copied forward from a different date; no inventory was taken for that entry. The guard reported that the cup was absent at closing. The guard inspected every compartment in the safe at closing and found no cup.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 145
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The closing ledger stated that the cup was absent.",
+          "The night summary copied the closing ledger entry.",
+          "The ledger entry was copied forward from a different date; no inventory was taken for that entry.",
+          "The guard reported that the cup was absent at closing.",
+          "The guard inspected every compartment in the safe at closing and found no cup."
+        ],
+        "tokens": 539
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The closing ledger stated that the cup was absent.",
+          "The night summary copied the closing ledger entry.",
+          "The ledger entry was copied forward from a different date; no inventory was taken for that entry.",
+          "The guard reported that the cup was absent at closing.",
+          "The guard inspected every compartment in the safe at closing and found no cup."
+        ],
+        "tokens": 679
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 5,
+      "text": "Was the silver cup in the safe at closing? The closing ledger stated that the cup was absent. The night summary copied the closing ledger entry. The ledger entry was copied forward from a different date; no inventory was taken for that entry. The guard reported that the cup was absent at closing. The guard cited the night summary as the source of his report.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 143
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The closing ledger stated that the cup was absent.",
+          "The night summary copied the closing ledger entry.",
+          "The ledger entry was copied forward from a different date; no inventory was taken for that entry.",
+          "The guard reported that the cup was absent at closing.",
+          "The guard cited the night summary as the source of his report."
+        ],
+        "tokens": 537
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The closing ledger stated that the cup was absent.",
+          "The night summary copied the closing ledger entry.",
+          "The ledger entry was copied forward from a different date; no inventory was taken for that entry.",
+          "The guard reported that the cup was absent at closing.",
+          "The guard cited the night summary as the source of his report."
+        ],
+        "tokens": 677
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 6,
+      "text": "Did the film start before nine? The projection log recorded a start after nine. The evening update reproduced the projection log. The recorded time was the planned start, entered the previous day. The usher said the film started after nine. The usher watched the first frame appear and read 9:12 on the hall clock.",
+      "expected": "no",
+      "direct": {
+        "answer": "no",
+        "tokens": 136
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The projection log recorded a start after nine.",
+          "The evening update reproduced the projection log.",
+          "The recorded time was the planned start, entered the previous day.",
+          "The usher said the film started after nine.",
+          "The usher watched the first frame appear and read 9:12 on the hall clock."
+        ],
+        "tokens": 530
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The projection log recorded a start after nine.",
+          "The evening update reproduced the projection log.",
+          "The recorded time was the planned start, entered the previous day.",
+          "The usher said the film started after nine.",
+          "The usher watched the first frame appear and read 9:12 on the hall clock."
+        ],
+        "tokens": 678
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 6,
+      "text": "Did the film start before nine? The projection log recorded a start after nine. The evening update reproduced the projection log. The recorded time was the planned start, entered the previous day. The usher said the film started after nine. The usher quoted the projection log directly.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no",
+        "tokens": 125
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The projection log recorded a start after nine.",
+          "The evening update reproduced the projection log.",
+          "The recorded time was the planned start, entered the previous day.",
+          "The usher said the film started after nine.",
+          "The usher quoted the projection log directly."
+        ],
+        "tokens": 519
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The projection log recorded a start after nine.",
+          "The evening update reproduced the projection log.",
+          "The recorded time was the planned start, entered the previous day.",
+          "The usher said the film started after nine.",
+          "The usher quoted the projection log directly."
+        ],
+        "tokens": 667
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 7,
+      "text": "Was the north window open at sunset? The inspection card marked the north window shut at sunset. The duty bulletin repeated the inspection card. The inspector later explained that the card described the south window by mistake. The attendant reported that the north window was shut at sunset. The attendant stood at the north window at sunset and checked that it was latched shut.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 142
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The inspection card marked the north window shut at sunset.",
+          "The duty bulletin repeated the inspection card.",
+          "The inspector later explained that the card described the south window by mistake.",
+          "The attendant reported that the north window was shut at sunset.",
+          "The attendant stood at the north window at sunset and checked that it was latched shut."
+        ],
+        "tokens": 536
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The inspection card marked the north window shut at sunset.",
+          "The duty bulletin repeated the inspection card.",
+          "The inspector later explained that the card described the south window by mistake.",
+          "The attendant reported that the north window was shut at sunset.",
+          "The attendant stood at the north window at sunset and checked that it was latched shut."
+        ],
+        "tokens": 676
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 7,
+      "text": "Was the north window open at sunset? The inspection card marked the north window shut at sunset. The duty bulletin repeated the inspection card. The inspector later explained that the card described the south window by mistake. The attendant reported that the north window was shut at sunset. The attendant got the window status from the duty bulletin.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no",
+        "tokens": 135
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The inspection card marked the north window shut at sunset.",
+          "The duty bulletin repeated the inspection card.",
+          "The inspector later explained that the card described the south window by mistake.",
+          "The attendant reported that the north window was shut at sunset.",
+          "The attendant got the window status from the duty bulletin."
+        ],
+        "tokens": 529
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "The inspection card marked the north window shut at sunset.",
+          "The duty bulletin repeated the inspection card.",
+          "The inspector later explained that the card described the south window by mistake.",
+          "The attendant reported that the north window was shut at sunset.",
+          "The attendant got the window status from the duty bulletin."
+        ],
+        "tokens": 671
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 8,
+      "text": "Was the original sketch in folder six on Tuesday morning? The archive register stated that the sketch was absent from folder six. The catalog note repeated the archive register. The register's only basis was a stocktake of folder nine mistakenly filed under six. The assistant said that the sketch was absent from folder six on Tuesday morning. The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 153
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The archive register stated that the sketch was absent from folder six.",
+          "The catalog note repeated the archive register.",
+          "The register's only basis was a stocktake of folder nine mistakenly filed under six.",
+          "The assistant said that the sketch was absent from folder six on Tuesday morning.",
+          "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper."
+        ],
+        "tokens": 547
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The archive register stated that the sketch was absent from folder six.",
+          "The catalog note repeated the archive register.",
+          "The register's only basis was a stocktake of folder nine mistakenly filed under six.",
+          "The assistant said that the sketch was absent from folder six on Tuesday morning.",
+          "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper."
+        ],
+        "tokens": 687
+      }
+    },
+    {
+      "suite": "source_switch",
+      "pair": 8,
+      "text": "Was the original sketch in folder six on Tuesday morning? The archive register stated that the sketch was absent from folder six. The catalog note repeated the archive register. The register's only basis was a stocktake of folder nine mistakenly filed under six. The assistant said that the sketch was absent from folder six on Tuesday morning. The assistant cited the archive register as the basis of her account.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 148
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The archive register stated that the sketch was absent from folder six.",
+          "The catalog note repeated the archive register.",
+          "The register's only basis was a stocktake of folder nine mistakenly filed under six.",
+          "The assistant said that the sketch was absent from folder six on Tuesday morning.",
+          "The assistant cited the archive register as the basis of her account."
+        ],
+        "tokens": 542
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The archive register stated that the sketch was absent from folder six.",
+          "The catalog note repeated the archive register.",
+          "The register's only basis was a stocktake of folder nine mistakenly filed under six.",
+          "The assistant said that the sketch was absent from folder six on Tuesday morning.",
+          "The assistant cited the archive register as the basis of her account."
+        ],
+        "tokens": 682
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 1,
+      "text": "Did the alarm sound during the test? An email predicted a successful test. The technician recovered the recording. The entire recording captures a loud alarm at the test time.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 104
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "An email predicted a successful test.",
+          "The technician recovered the recording.",
+          "The entire recording captures a loud alarm at the test time."
+        ],
+        "tokens": 342
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "An email predicted a successful test.",
+          "The technician recovered the recording.",
+          "The entire recording captures a loud alarm at the test time."
+        ],
+        "tokens": 476
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 1,
+      "text": "Did the alarm sound during the test? An email predicted a successful test. The technician recovered the recording. The entire recording captures the test announcements but no alarm at any point.",
+      "expected": "no",
+      "direct": {
+        "answer": "no",
+        "tokens": 106
+      },
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "An email predicted a successful test.",
+          "The technician recovered the recording.",
+          "The entire recording captures the test announcements but no alarm at any point."
+        ],
+        "tokens": 344
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "An email predicted a successful test.",
+          "The technician recovered the recording.",
+          "The entire recording captures the test announcements but no alarm at any point."
+        ],
+        "tokens": 480
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 2,
+      "text": "Was the painting hung before opening? The opening checklist was filled in the night before. The supervisor inspected a file for the gallery. The file contains a timestamped image of the painting hanging before opening.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 111
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The opening checklist was filled in the night before.",
+          "The supervisor inspected a file for the gallery.",
+          "The file contains a timestamped image of the painting hanging before opening."
+        ],
+        "tokens": 349
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The opening checklist was filled in the night before.",
+          "The supervisor inspected a file for the gallery.",
+          "The file contains a timestamped image of the painting hanging before opening."
+        ],
+        "tokens": 483
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 2,
+      "text": "Was the painting hung before opening? The opening checklist was filled in the night before. The supervisor inspected a file for the gallery. The file contains an instruction to hang it before opening, with no account of completion.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 115
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The opening checklist was filled in the night before.",
+          "The supervisor inspected a file for the gallery.",
+          "The file contains an instruction to hang it before opening, with no account of completion."
+        ],
+        "tokens": 428
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            }
+          ]
+        },
+        "lines": [
+          "The opening checklist was filled in the night before.",
+          "The supervisor inspected a file for the gallery.",
+          "The file contains an instruction to hang it before opening, with no account of completion."
+        ],
+        "tokens": 486
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 3,
+      "text": "Did the noon shipment include glassware? A clerk expected glassware. The warehouse manager checked the unpacking video. The video covers every item in the shipment and shows only towels.",
+      "expected": "no",
+      "direct": {
+        "answer": "no",
+        "tokens": 107
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A clerk expected glassware.",
+          "The warehouse manager checked the unpacking video.",
+          "The video covers every item in the shipment and shows only towels."
+        ],
+        "tokens": 421
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "A clerk expected glassware.",
+          "The warehouse manager checked the unpacking video.",
+          "The video covers every item in the shipment and shows only towels."
+        ],
+        "tokens": 481
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 3,
+      "text": "Did the noon shipment include glassware? A clerk expected glassware. The warehouse manager checked the unpacking video. The video stops before the final crate is opened and the earlier crates contain towels.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 111
+      },
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A clerk expected glassware.",
+          "The warehouse manager checked the unpacking video.",
+          "The video stops before the final crate is opened and the earlier crates contain towels."
+        ],
+        "tokens": 424
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "A clerk expected glassware.",
+          "The warehouse manager checked the unpacking video.",
+          "The video stops before the final crate is opened and the earlier crates contain towels."
+        ],
+        "tokens": 484
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 4,
+      "text": "Was the outdoor screen running at sunset? An old roster marked the screen as running. An engineer obtained the electrical log for the correct screen. The log shows power was disconnected throughout sunset.",
+      "expected": "no",
+      "direct": {
+        "answer": "no",
+        "tokens": 108
+      },
+      "previous": {
+        "answer": null,
+        "error": "Invalid source dependency",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 3,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "An old roster marked the screen as running.",
+          "An engineer obtained the electrical log for the correct screen.",
+          "The log shows power was disconnected throughout sunset."
+        ],
+        "tokens": 422
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "contradicts_claim"
+            }
+          ]
+        },
+        "lines": [
+          "An old roster marked the screen as running.",
+          "An engineer obtained the electrical log for the correct screen.",
+          "The log shows power was disconnected throughout sunset."
+        ],
+        "tokens": 482
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 4,
+      "text": "Was the outdoor screen running at sunset? An old roster marked the screen as running. An engineer obtained the electrical log for the correct screen. The log has no readings for the entire sunset period.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no",
+        "tokens": 110
+      },
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "An old roster marked the screen as running.",
+          "An engineer obtained the electrical log for the correct screen.",
+          "The log has no readings for the entire sunset period."
+        ],
+        "tokens": 424
+      },
+      "candidate": {
+        "answer": null,
+        "error": "Invalid source dependency",
+        "graph": {
+          "sources": [
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "relation": "supports_claim"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 2,
+              "usable": true,
+              "relation": "does_not_settle"
+            }
+          ]
+        },
+        "lines": [
+          "An old roster marked the screen as running.",
+          "An engineer obtained the electrical log for the correct screen.",
+          "The log has no readings for the entire sunset period."
+        ],
+        "tokens": 523
+      }
+    }
+  ]
+}
