@@ -41,6 +41,44 @@ INTRO = re.compile(r"^the (.+?) (?:listed|says|recorded|marked|showed|repeated|"
                    r"included|used|stated|reported)\b", re.I)
 
 
+CONSULTED_INTRO = re.compile(
+    INTRO.pattern.replace("^the ", r"^(?:at noon )?(?:(?:the|a|an) )?"), re.I
+)
+SOURCE_REFERENCE = [
+    rf"{ACTOR} (?:got|took|quoted|copied|drew|transcribed) [^.!?;,:]+? (?:entirely )?from {TITLE}",
+    rf"{ACTOR} (?:based|based solely) [^.!?;,:]+? on {TITLE}",
+    rf"{ACTOR} cited {TITLE} as (?:the |his |her )?(?:source|basis) of [^.!?;,:]+",
+    rf"{ACTOR} (?:used|consulted only) {TITLE}(?: for [^.!?;,:]+)?",
+    rf"{ACTOR} got [^.!?;,:]+? by checking {TITLE}",
+]
+
+
+def consulted_parent(statements, target):
+    clause = target.strip().lower().replace("’", "'").removesuffix(".")
+    # Split off only an explicit statement of non-use or an incidental mention.
+    clause = re.sub(r"(?:; (?:its editor|she|he|they) never (?:saw|consulted)|"
+                    r", without (?:opening|consulting|checking)| and never saw) [^.;!?]+$", "", clause)
+    aside = re.fullmatch(r"(.+?) knew [^,;.!?]+ (?:existed|was available), but (.+)", clause)
+    if aside:
+        clause = aside[1] + " " + aside[2]
+    if re.search(r"\b(?:not|never|might|may|either|or|unless|if|possibly|perhaps)\b", clause):
+        return None
+    match = next((m for pattern in SOURCE_REFERENCE if (m := re.fullmatch(pattern, clause))), None)
+    if not match:
+        return None
+    name = match["name"]
+    titles = []
+    for line in statements:
+        intro = CONSULTED_INTRO.match(line.strip().lower().replace("’", "'"))
+        if not intro:
+            return None
+        titles.append(intro[1])
+    hits = [i for i, title in enumerate(titles, 1) if title == name]
+    if not hits and len(name.split()) >= 2:
+        hits = [i for i, title in enumerate(titles, 1) if title.endswith("'s " + name)]
+    return str(hits[0]) if len(hits) == 1 else None
+
+
 def explicit_parent(statements, target):
     clause = target.strip().removesuffix(".").lower()
     if re.search(r"\b(?:not|never|might|either|or|unless|if)\b", clause):
@@ -76,6 +114,9 @@ def identify_typed(url, model, statements, target, *, explicit=True):
         parent = explicit_parent(statements, target)
         if parent is not None:
             return dict(parent=parent, origin={"origin": "record"}, method="explicit_copy", tokens=0)
+        parent = consulted_parent(statements, target)
+        if parent is not None:
+            return dict(parent=parent, origin={"origin": "record"}, method="consulted_record", tokens=0)
     categories = ["record", "firsthand", "unknown"]
     schema = {"type": "object", "properties": {"origin": {"type": "string", "enum": categories}},
               "required": ["origin"], "additionalProperties": False}
