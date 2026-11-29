@@ -1,0 +1,627 @@
+{
+  "model": "llama3.2:1b",
+  "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1126,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 1,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          147
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1133,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 2,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          145
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1131,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 2,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          152
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1138,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 3,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1130,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 3,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1130,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 4,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          151
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1137,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 4,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          151
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1137,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 5,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          146
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1132,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 5,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          152
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1138,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 6,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          157
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1143,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 6,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          152
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1138,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 7,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          153
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1139,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 7,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          154
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1140,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 8,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          156
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1142,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 8,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          160
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 1146,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 9,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          164
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1150,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 9,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          171
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1157,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 10,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          156
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1142,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 10,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          156
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1142,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 11,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          159
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 1145,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 11,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          159
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1145,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 12,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          160
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 1146,
+          "extraction": {},
+          "extraction_error": "Expected 1 to 20 claims"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 12,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          160
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": null,
+        "errors": [
+          "{\"error\":\"prediction aborted, token repeat limit reached\"}",
+          "{\"error\":\"prediction aborted, token repeat limit reached\"}"
+        ]
+      },
+      "supplied": "no",
+      "flat": "no"
+    }
+  ]
+}
