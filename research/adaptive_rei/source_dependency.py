@@ -6,7 +6,8 @@ from adaptive_rei_benchmark import predict
 from adaptive_rei_engine import Evidence, evaluate
 
 PROMPT = """Extract the sources that assert or directly establish an answer to the question.
-First reason about who actually checked the event and what each later correction says.
+Include each distinct source once. Use the later corrections to set usable on the source they describe.
+Do not create nodes for explanatory sentences or repeated mentions of the same source.
 Return sources in dependency order, original before copies. Each source has an exact
 line number, direction (yes/no/unknown), and kind (original/copy). For a copy,
 parent is the 1-based source index it derives from, including indirect chains.
@@ -56,12 +57,12 @@ def decide(url, model, text):
               "parent": {"type": "integer", "minimum": 0}, "usable": {"type": "boolean"},
               "direction": {"type": "string", "enum": ["yes", "no", "unknown"]}}
     node = dict(type="object", properties=fields, required=list(fields), additionalProperties=False)
-    schema = dict(type="object", properties={"reason": {"type": "string"},
-                  "sources": {"type": "array", "items": node}}, required=["reason", "sources"],
+    schema = dict(type="object", properties={
+                  "sources": {"type": "array", "maxItems": len(lines), "items": node}}, required=["sources"],
                   additionalProperties=False)
     numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(lines, 1))
     graph, tokens = predict(url, model, PROMPT, question + "?\n" + numbered,
-                            max_tokens=540, output_format=schema)
+                            max_tokens=768, output_format=schema)
     try:
         if not isinstance(graph.get("sources"), list):
             raise ValueError("Missing source list")
