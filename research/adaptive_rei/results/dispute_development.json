@@ -1,0 +1,1310 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          136
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The telescope's return ticket reads Friday 18:04.",
+            "link": "The return ticket records the time of return as 18:04 on Friday, which is 6:04 p.m. This is the only direct record of when the telescope was returned, and it is explicitly tied to the event of return.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The telescope's return ticket reads Friday 18:04.",
+          "tokens": 350
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The telescope's return ticket reads Friday 18:04.",
+            "link": "The return ticket records the time of return as 18:04 on Friday, which is 6:04 p.m. This is the only direct record of when the telescope was returned, and it is explicitly tied to the event of return.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The telescope's return ticket reads Friday 18:04.",
+          "tokens": 700,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the telescope returned by the 6 p.m. deadline on Friday?",
+            "surviving_evidence": "The telescope's return ticket reads Friday 18:04. A calibration check at that moment measured the desk clock's error against local time. The desk clock was six minutes fast.",
+            "quote": "The telescope's return ticket reads Friday ",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 350
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 1,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          136
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The telescope's return ticket reads Friday 18:04.",
+            "link": "The return ticket records the time of return as 18:04 on Friday, which is 6:04 p.m. This is the only direct record of when the telescope was returned.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The telescope's return ticket reads Friday 18:04.",
+          "tokens": 339
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The telescope's return ticket reads Friday 18:04.",
+            "link": "The return ticket records the time of return as 18:04 on Friday, which is 6:04 p.m. This is the only direct record of when the telescope was returned.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The telescope's return ticket reads Friday 18:04.",
+          "tokens": 719,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the telescope returned by the 6 p.m. deadline on Friday?",
+            "surviving_evidence": "The telescope's return ticket reads Friday 18:04. A calibration check at that moment measured the desk clock's error against local time. The desk clock was six minutes slow.",
+            "quote": "The telescope's return ticket reads Friday _18:04. A calibration check at that moment measured the desk clock's error against local time. The desk clock was six minutes slow.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": false,
+          "review_tokens": 380
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Noor's detachable seal stub reads 831.",
+            "link": "The seal stub from Noor's box matches the seal on the Oak Street box (seal 831), not the Linden Street box (seal 813). Therefore, Noor's box must have been the one destined for Oak Street, not Linden Street.",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Noor's stub reads 831.",
+          "tokens": 368
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "Noor's detachable seal stub reads 831.",
+            "link": "The seal stub from Noor's box matches the seal on the Oak Street box (seal 831), not the Linden Street box (seal 813). Therefore, Noor's box must have been the one destined for Oak Street, not Linden Street.",
+            "line": 4,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Noor's stub reads 831.",
+          "tokens": 783,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the print shop send Noor's invitations to the Linden Street counter?",
+            "surviving_evidence": "Exactly two invitation boxes left the shop, one for Linden Street and one for Oak Street. A dispatch photograph shows seal 813 on the Linden box and seal 831 on the Oak box. Noor's stub reads 831.",
+            "quote": "Exactly two invitation boxes left the shop, one for Linden Street and one for Oak Street. A dispatch photograph shows seal 813 on the Linden box and seal 8_31 on the Oak box. Noor's stub reads 831.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": false,
+          "review_tokens": 415
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Noor's detachable seal stub reads 813.",
+            "link": "The seal stub from Noor's box matches the seal on the Linden Street box (seal 813), as shown in the dispatch photograph. Since Noor kept the stub from her box, and her stub reads 813, it confirms that her box was the one with seal 813, which was sent to Linden Street.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Noor's stub reads 813.",
+          "tokens": 383
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "Noor's detachable seal stub reads 813.",
+            "link": "The seal stub from Noor's box matches the seal on the Linden Street box (seal 813), as shown in the dispatch photograph. Since Noor kept the stub from her box, and her stub reads 813, it confirms that her box was the one with seal 813, which was sent to Linden Street.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Noor's stub reads 813.",
+          "tokens": 798,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the print shop send Noor's invitations to the Linden Street counter?",
+            "surviving_evidence": "Exactly two invitation boxes left the shop, one for Linden Street and one for Oak Street. A dispatch photograph shows seal 813 on the Linden box and seal 831 on the Oak box. Noor's stub reads 813.",
+            "quote": "Exactly two invitation boxes left the shop, one for Linden Street and one for Oak Street. A dispatch photograph shows seal 813 on the Linden box and seal 8-31 on the Oak box. Noor's stub reads 813.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": false,
+          "review_tokens": 415
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          148
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+            "link": "The display case temperature rose to 10 degrees during a five-minute period, which is above 8 degrees, so it did not stay below 8 degrees throughout the tasting.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+          "tokens": 354
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+            "link": "The display case temperature rose to 10 degrees during a five-minute period, which is above 8 degrees, so it did not stay below 8 degrees throughout the tasting.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+          "tokens": 733,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the display case stay below 8 degrees throughout the tasting?",
+            "surviving_evidence": "A calibrated probe recorded the case temperature continuously. It held at 5 degrees all day except during one five-minute rise to 10 degrees. The technician transcribed the start time of the rise from the probe. The technician wrote 13:12.",
+            "quote": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 379
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          148
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+            "link": "The display case temperature rose to 10 degrees during a five-minute period, which is above 8 degrees, so it did not stay below 8 degrees throughout the tasting.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+          "tokens": 354
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+            "link": "The display case temperature rose to 10 degrees during a five-minute period, which is above 8 degrees, so it did not stay below 8 degrees throughout the tasting.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+          "tokens": 723,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The display case stayed below 8 degrees throughout the tasting.",
+            "surviving_evidence": "It held at 5 degrees all day except during one five-minute rise to 10 degrees. The technician transcribed the start time of the rise from the probe. The technician wrote 12:12.",
+            "quote": "It held at 5 degrees all day except during one five-minute rise to 10 degrees.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 369
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+            "link": "The blue bowl is stamped with the potter's initials and the number 17. The photograph shows a bowl marked JR 17. The blue bowl's initials were hidden by felt and revealed to be EL, not JR. Therefore, the bowl marked JR 17 does not match the blue bowl, which has EL initials. Since the blue bowl is stamped with 17, and the photograph shows a bowl marked JR 17, and the blue bowl's actual initials are EL, it cannot be the JR 17 bowl. Thus, the blue bowl is not among the pieces fired in Tuesday's kiln load as shown in the photograph.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+          "tokens": 452
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+            "link": "The blue bowl is stamped with the potter's initials and the number 17. The photograph shows a bowl marked JR 17. The blue bowl's initials were hidden by felt and revealed to be EL, not JR. Therefore, the bowl marked JR 17 does not match the blue bowl, which has EL initials. Since the blue bowl is stamped with 17, and the photograph shows a bowl marked JR 17, and the blue bowl's actual initials are EL, it cannot be the JR 17 bowl. Thus, the blue bowl is not among the pieces fired in Tuesday's kiln load as shown in the photograph.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+          "tokens": 829,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The blue bowl was among the pieces fired in Tuesday's kiln load.",
+            "surviving_evidence": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71. The initials on the blue bowl were hidden by felt until the potter peeled it back. The initials under the felt are EL.",
+            "quote": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 7-1.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": false,
+          "review_tokens": 377
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+            "link": "The blue bowl is stamped with the potter's initials and the number 17. The photograph shows a bowl marked JR 17, which matches the blue bowl's stamp (JR 17), indicating it was included in the Tuesday kiln load.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+          "tokens": 371
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+            "link": "The blue bowl is stamped with the potter's initials and the number 17. The photograph shows a bowl marked JR 17, which matches the blue bowl's stamp (JR 17), indicating it was included in the Tuesday kiln load.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71.",
+          "tokens": 780,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was the blue bowl among the pieces fired in Tuesday's kiln load?",
+            "surviving_evidence": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71. The initials on the blue bowl were hidden by felt until the potter peeled it back. The initials under the felt are JR.",
+            "quote": "Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71. The initials on the blue bowl were hidden by felt until the potter peeled it back. The initials under the felt are JR.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 409
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          147
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "She watched the crew load the branch on May Court that Monday.",
+            "link": "direct observation of the event: the crew loading the branch at May Court on Monday",
+            "line": 5,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "She watched the crew load the branch on May Court that Monday.",
+          "tokens": 327
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "She watched the crew load the branch on May Court that Monday.",
+            "link": "direct observation of the event: the crew loading the branch at May Court on Monday",
+            "line": 5,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "She watched the crew load the branch on May Court that Monday.",
+          "tokens": 706,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the park crew collect the fallen branch from May Court on Monday?",
+            "surviving_evidence": "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left. A neighborhood bulletin also says the branch was collected. Its editor explained where that statement came from. She watched the crew load the branch on May Court that Monday.",
+            "quote": "She watched the crew load the branch on May Court that Monday.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 379
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          147
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left.",
+            "link": "This directly addresses whether the crew actually collected the branch, by explaining that the job was marked complete before the truck departed \u2014 indicating the action was not performed in reality, but only recorded in assignment. This contradicts the claim that the branch was collected on Monday.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left.",
+          "tokens": 370
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left.",
+            "link": "This directly addresses whether the crew actually collected the branch, by explaining that the job was marked complete before the truck departed \u2014 indicating the action was not performed in reality, but only recorded in assignment. This contradicts the claim that the branch was collected on Monday.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left.",
+          "tokens": 738,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the park crew collect the fallen branch from May Court on Monday?",
+            "surviving_evidence": "The dispatcher's status board says it did. A neighborhood bulletin also says the branch was collected. Its editor explained where that statement came from. She copied the May Court entry from the dispatcher's status board.",
+            "quote": "She copied the May Court entry from the dispatcher's status board.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 368
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          153
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "Her sister could make out the name Talia on a badge, but the wearer's face was behind a raised arm.",
+            "link": "The badge shows the name 'Talia' was visible, indicating someone named Talia was present in the room; however, the face is obscured by a raised arm, so we cannot confirm whether the person with the badge is Talia herself.",
+            "line": 4,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "Her sister could make out the name Talia on a badge, but the wearer's face was behind a raised arm.",
+          "tokens": 374
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "Her sister could make out the name Talia on a badge, but the wearer's face was behind a raised arm.",
+            "link": "The badge shows the name 'Talia' was visible, indicating someone named Talia was present in the room; however, the face is obscured by a raised arm, so we cannot confirm whether the person with the badge is Talia herself.",
+            "line": 4,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "Her sister could make out the name Talia on a badge, but the wearer's face was behind a raised arm.",
+          "tokens": 374
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The instructor took an attendance photo in the room, and Talia's sister examined it.",
+            "link": "Talia's sister examined the attendance photo and could see the badge wearer's face and recognized her sister Talia.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The instructor took an attendance photo in the room, and Talia's sister examined it.",
+          "tokens": 333
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The instructor took an attendance photo in the room, and Talia's sister examined it.",
+            "link": "Talia's sister examined the attendance photo and could see the badge wearer's face and recognized her sister Talia.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The instructor took an attendance photo in the room, and Talia's sister examined it.",
+          "tokens": 679,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Was Talia at the first aid class in person?",
+            "surviving_evidence": "Talia's sister examined the attendance photo and could see the badge wearer's face and recognized her sister Talia.",
+            "quote": "Her sister could see the badge wearer's face and recognized her sister Talia.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 346
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+            "link": "The van was physically present on the ferry's vehicle deck at 11 p.m. on April 9, as recorded by the dash camera, which is a direct observation of the van's location at a specific time and date.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+          "tokens": 366
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+            "link": "The van was physically present on the ferry's vehicle deck at 11 p.m. on April 9, as recorded by the dash camera, which is a direct observation of the van's location at a specific time and date.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+          "tokens": 770,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the overnight ferry carry the orange survey van on April 9?",
+            "surviving_evidence": "The van's dash camera shows it parked on that ferry's vehicle deck at 11 p.m. The camera's date field was examined afterward. It read April -9 and had stayed synchronized to the navigation unit throughout the recording.",
+            "quote": "The van's dash camera shows it parked on that ferry's vehicle deck at 11 p.m. The camera's date field was examined afterward. It read April 9 and had stayed synchronized to the navigation unit throughout the recording.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": false,
+          "review_tokens": 404
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The van's dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+            "link": "The dash camera footage directly records the van's presence on the ferry's vehicle deck at 11 p.m. on April 9, providing a visual and temporal link to the event in question.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+          "tokens": 361
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The van's dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+            "link": "The dash camera footage directly records the van's presence on the ferry's vehicle deck at 11 p.m. on April 9, providing a visual and temporal link to the event in question.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m.",
+          "tokens": 765,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the overnight ferry carry the orange survey van on April 9?",
+            "surviving_evidence": "The van's dash camera shows it parked on that ferry's vehicle deck at 11 p.m. The camera's date field was examined afterward. It read April -9 and had stayed frozen on that date for the entire month.",
+            "quote": "The van's dash camera shows it parked on that ferry's vehicle deck at 11 p.m. The camera's date field was examined afterward. It read April 9 and had stayed frozen on that date for the entire month.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": false,
+          "review_tokens": 404
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          149
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The caretaker's log says the bolt was drawn back at that same instant.",
+            "link": "The caretaker was beside the door and saw the bolt drawn back when the bell rang, as explained in his statement.",
+            "line": 2,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The caretaker's log says the bolt was drawn back at that same instant.",
+          "tokens": 337
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The caretaker's log says the bolt was drawn back at that same instant.",
+            "link": "The caretaker was beside the door and saw the bolt drawn back when the bell rang, as explained in his statement.",
+            "line": 2,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The caretaker's log says the bolt was drawn back at that same instant.",
+          "tokens": 337
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          148
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The caretaker's log says the bolt was drawn back at that same instant.",
+            "link": "The log records the bolt position at the moment the noon bell rang, directly addressing the question of whether the bolt was bolted at that time.",
+            "line": 2,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The caretaker's log says the bolt was drawn back at that same instant.",
+          "tokens": 341
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The caretaker's log says the bolt was drawn back at that same instant.",
+            "link": "The log records the bolt position at the moment the noon bell rang, directly addressing the question of whether the bolt was bolted at that time.",
+            "line": 2,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The caretaker's log says the bolt was drawn back at that same instant.",
+          "tokens": 341
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          143
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+            "link": "This observation directly addresses the state of the register when it closed on Sunday, showing that the total matched expectations after a full, independent count.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+          "tokens": 336
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+            "link": "This observation directly addresses the state of the register when it closed on Sunday, showing that the total matched expectations after a full, independent count.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+          "tokens": 697,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The cashier's register was short when it closed on Sunday.",
+            "surviving_evidence": "A supervisor then counted every compartment of a closed register and found exactly its expected total. The count slip identifies the register by serial number. The serial number belongs to the cashier's register.",
+            "quote": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 361
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          145
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+            "link": "This observation directly addresses the state of the register when it closed on Sunday, showing that the total matched expectations after a full count.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+          "tokens": 336
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+            "link": "This observation directly addresses the state of the register when it closed on Sunday, showing that the total matched expectations after a full count.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+          "tokens": 701,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "The cashier's register was short when it closed on Sunday.",
+            "surviving_evidence": "A supervisor then counted every compartment of a closed register and found exactly its expected total. The count slip identifies the register by serial number. The serial number belongs to the register at the next counter.",
+            "quote": "A supervisor then counted every compartment of a closed register and found exactly its expected total.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 365
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          149
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+            "link": "This directly shows the signed donation letter was not shredded, as it was found intact in the filing cabinet after the shredding event. The presence of the original letter in the filing cabinet contradicts the claim that it was shredded on Wednesday.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+          "tokens": 364
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+            "link": "This directly shows the signed donation letter was not shredded, as it was found intact in the filing cabinet after the shredding event. The presence of the original letter in the filing cabinet contradicts the claim that it was shredded on Wednesday.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+          "tokens": 732,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the library shred the signed donation letter on Wednesday?",
+            "surviving_evidence": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet. The archive had kept a photocopy as well as the signed original. Its paper examiner inspected the sheet. The examiner identified toner throughout, including in the signature.",
+            "quote": "The examiner identified toner throughout, including in the signature.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 368
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          150
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+            "link": "This directly shows the signed donation letter was not shredded, as it was found intact in the filing cabinet after the shredding event. The presence of the original document in the archive contradicts the claim that it was shredded on Wednesday.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+          "tokens": 364
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+            "link": "This directly shows the signed donation letter was not shredded, as it was found intact in the filing cabinet after the shredding event. The presence of the original document in the archive contradicts the claim that it was shredded on Wednesday.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet.",
+          "tokens": 774,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did the library shred the signed donation letter on Wednesday?",
+            "surviving_evidence": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet. The archive had kept a photocopy as well as the signed original. Its paper examiner inspected the sheet. The examiner identified the donor's original pen strokes in the signature.",
+            "quote": "On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet. The archive had kept a photocopy as well as the signed original. Its paper examiner inspected the sheet. The examiner identified the donor's original pen strokes in the signature.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 410
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          146
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The race marshal's notebook says she went under it.",
+            "link": "The canoe is identified by its distinctive painted number, and the marshal's notebook records her passage under Alder Bridge, which matches the description of the canoe.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The race marshal's notebook says she went under it.",
+          "tokens": 332
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The race marshal's notebook says she went under it.",
+            "link": "The canoe is identified by its distinctive painted number, and the marshal's notebook records her passage under Alder Bridge, which matches the description of the canoe.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The race marshal's notebook says she went under it.",
+          "tokens": 703,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "The yellow canoe passed under Alder Bridge during Saturday's race.",
+            "surviving_evidence": "The race marshal's notebook says she went under it. The marshal explained how he made his entry. He transcribed the canoe's assigned route before the race and never saw it at the bridge.",
+            "quote": "The marshal's notebook says she went under it. He transcribed the canoe's assigned route before the race and never saw it at the bridge.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": false,
+          "review_tokens": 371
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          146
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The race marshal's notebook says she went under it.",
+            "link": "The canoe is identified by its distinctive painted number, and the marshal's notebook records that she went under Alder Bridge during the race.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The race marshal's notebook says she went under it.",
+          "tokens": 328
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The race marshal's notebook says she went under it.",
+            "link": "The canoe is identified by its distinctive painted number, and the marshal's notebook records that she went under Alder Bridge during the race.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The race marshal's notebook says she went under it.",
+          "tokens": 682,
+          "initial_answer": "yes",
+          "review": {
+            "challenged_premise": "Did the yellow canoe pass under Alder Bridge during Saturday's race?",
+            "surviving_evidence": "The race marshal's notebook says she went under it. He read the painted number himself as the canoe came out from under the bridge during the race.",
+            "quote": "He read the painted number himself as the canoe came out from under the bridge during the race.",
+            "situation": "independent_evidence",
+            "verdict": "yes"
+          },
+          "grounded_quote": true,
+          "review_tokens": 354
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          162
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The courtyard rain sensor was disconnected for that hour, and the archive writes zero whenever the sensor is disconnected.",
+            "link": "The sensor's reading is zero during the hour in question because it was disconnected, not because no rain fell. The sensor does not detect rain when disconnected, so a zero reading does not indicate absence of rain; it only indicates the sensor was off.",
+            "line": 5,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The sensor was disconnected for that hour, and the archive writes zero whenever the sensor is disconnected.",
+          "tokens": 384
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The courtyard rain sensor was disconnected for that hour, and the archive writes zero whenever the sensor is disconnected.",
+            "link": "The sensor's reading is zero during the hour in question because it was disconnected, not because no rain fell. The sensor does not detect rain when disconnected, so a zero reading does not indicate absence of rain; it only indicates the sensor was off.",
+            "line": 5,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The sensor was disconnected for that hour, and the archive writes zero whenever the sensor is disconnected.",
+          "tokens": 384
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          153
+        ],
+        "errors": []
+      },
+      "original": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle. Its archived reading for the hour is zero.",
+            "link": "The sensor is positioned beyond the sprinklers' reach and is designed to detect even light drizzle. If rain had fallen, it would have registered a non-zero reading. The archived reading for the hour is zero, indicating no detected precipitation. This is a direct physical measurement from the sensor, which is independently placed and functional.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle.",
+          "tokens": 395
+        },
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle. Its archived reading for the hour is zero.",
+            "link": "The sensor is positioned beyond the sprinklers' reach and is designed to detect even light drizzle. If rain had fallen, it would have registered a non-zero reading. The archived reading for the hour is zero, indicating no detected precipitation. This is a direct physical measurement from the sensor, which is independently placed and functional.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle.",
+          "tokens": 828,
+          "initial_answer": "no",
+          "review": {
+            "challenged_premise": "Did rain fall in the school courtyard between 2 and 3 p.m. on Tuesday?",
+            "surviving_evidence": "Students found wet paving at 3 p.m., shortly after a sprinkler test. The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle. Its archived reading for the hour is zero. The maintenance log records the sensor's status. The sensor was connected and functioning throughout that hour.",
+            "quote": "The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle. Its archived reading for the hour is zero. The maintenance log records the sensor's status. The sensor was connected and functioning throughout that hour.",
+            "situation": "independent_evidence",
+            "verdict": "no"
+          },
+          "grounded_quote": true,
+          "review_tokens": 433
+        },
+        "errors": []
+      }
+    }
+  ]
+}

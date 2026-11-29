@@ -497,11 +497,16 @@ if __name__ == "__main__":
                        help="Classify a single supplied passage as evidence for one question.")
     modes.add_argument("--evidence-link-audit", metavar="QUESTION",
                        help="Audit whether the cited observation applies to the question.")
+    modes.add_argument("--source-dispute-review", metavar="QUESTION", help="Review surviving evidence after a source challenge.")
     args = parser.parse_args()
     try:
         cases = {"original": CASES, "fresh": FRESH_CASES, "chain": [(CHAIN_CASE, "uncertain")],
                  "all": CASES + FRESH_CASES + [(CHAIN_CASE, "uncertain")] + REGRESSION_CASES}[args.suite]
         url = args.url.rstrip("/")
+        if args.source_dispute_review is not None:
+            from source_dispute_review import decide_reviewed
+            print(json.dumps(decide_reviewed(url, args.model, args.source_dispute_review)))
+            raise SystemExit(0)
         if args.evidence_link_audit is not None:
             from evidence_link_audit import decide
             print(json.dumps(decide(url, args.model, args.evidence_link_audit)))
