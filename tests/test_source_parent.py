@@ -26,3 +26,19 @@ class ParentTests(unittest.TestCase):
 
     def test_duplicate_title_defers(self):
         self.assertIsNone(explicit_parent(["The note listed A.", "The note listed B."], "He copied his words from the note."))
+
+    def test_cited_title_survives_incidental_mention(self):
+        from source_parent import consulted_parent
+        lines = ["The train log listed a delay.", "A depot notice reported a delay."]
+        for target in ("The editor used the depot notice; she never consulted the train log.",
+                       "The editor knew the train log existed, but got her time from the depot notice."):
+            self.assertEqual(consulted_parent(lines, target), "2")
+            self.assertEqual(consulted_parent(lines[::-1], target), "1")
+
+    def test_ambiguous_and_conflicting_attributions_defer(self):
+        from source_parent import consulted_parent
+        lines = ["The train log listed a delay.", "A depot notice reported a delay."]
+        for target in ("She might have used the train log.", "She used the log.",
+                       "She used the train log; she never consulted the train log.",
+                       "She used the train log and the depot notice."):
+            self.assertIsNone(consulted_parent(lines, target))
