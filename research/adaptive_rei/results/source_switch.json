@@ -1,0 +1,798 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "condition": "witness",
+      "question": "Was the quilt on display at noon? The exhibit list marked the quilt as displayed at noon. The daily circular reproduced the exhibit list entry. The list entry came from a proposed layout drawn up before installation. Nobody checked the gallery for the list. The curator's message said the quilt was on display at noon. The curator personally saw the quilt hanging in the gallery at noon.",
+      "candidates": [
+        "The exhibit list marked the quilt as displayed at noon.",
+        "The daily circular reproduced the exhibit list entry."
+      ],
+      "expected": "yes",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 146
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "6. The curator personally saw the quilt hanging in the gallery at noon.",
+          "link": "direct observation of the quilt at the specified time and place",
+          "line": 6,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The curator personally saw the quilt hanging in the gallery at noon.",
+        "tokens": 325
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "6. The curator's message said the quilt was on display at noon.",
+          "link": "The curator personally saw the quilt hanging in the gallery at noon.",
+          "line": 6,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The curator personally saw the quilt hanging in the gallery at noon.",
+        "tokens": 339
+      }
+    },
+    {
+      "pair": 1,
+      "condition": "copy",
+      "question": "Was the quilt on display at noon? The exhibit list marked the quilt as displayed at noon. The daily circular reproduced the exhibit list entry. The list entry came from a proposed layout drawn up before installation. Nobody checked the gallery for the list. The curator's message said the quilt was on display at noon. The curator cited the daily circular as the source of her message.",
+      "candidates": [
+        "The exhibit list marked the quilt as displayed at noon.",
+        "The daily circular reproduced the exhibit list entry."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The daily circular reproduced the exhibit list entry.",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 147
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The daily circular reproduced the exhibit list entry.",
+          "link": "The daily circular is a published record that reproduces the exhibit list, which includes the quilt being displayed at noon. This provides an independent, verifiable record of the exhibit list entry, which is the source of the claim.",
+          "line": 2,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The daily circular reproduced the exhibit list entry.",
+        "tokens": 352
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The daily circular reproduced the exhibit list entry.",
+          "link": "The daily circular is a published record that reproduces the exhibit list, which includes the quilt being displayed at noon. This is a direct, independent observation of the exhibit schedule, not derived from a proposed layout or unverified claims.",
+          "line": 2,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The daily circular reproduced the exhibit list entry.",
+        "tokens": 376
+      }
+    },
+    {
+      "pair": 2,
+      "condition": "witness",
+      "question": "Was the cistern empty at dawn? The yard log marked the cistern as empty at dawn. The operations brief used the yard log for the cistern status. The logged reading came from a disconnected gauge. There was no other reading in the log. The caretaker's note said the cistern was empty at dawn. The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+      "candidates": [
+        "The operations brief used the yard log for the cistern status.",
+        "The yard log marked the cistern as empty at dawn."
+      ],
+      "expected": "yes",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 77
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 157
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "6. The caretaker's note said the cistern was empty at dawn. The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+          "link": "This directly describes a physical observation by a person at the specific time and location (dawn) of the cistern being empty, with visual confirmation of no liquid. It is a firsthand account of the cistern's state at dawn, not inferred or reported through a disconnected instrument or log entry.",
+          "line": 6,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+        "tokens": 410
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "6. The caretaker's note said the cistern was empty at dawn. The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+          "link": "This observation directly describes a firsthand inspection of the cistern at dawn, showing no liquid and a bare bottom, which confirms emptiness. It is independent of the disconnected gauge and the yard log, which may be unreliable due to the disconnected gauge. The caretaker's direct observation is the most reliable and specific evidence for the state of the cist or at dawn.",
+          "line": 6,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+        "tokens": 436
+      }
+    },
+    {
+      "pair": 2,
+      "condition": "copy",
+      "question": "Was the cistern empty at dawn? The yard log marked the cistern as empty at dawn. The operations brief used the yard log for the cistern status. The logged reading came from a disconnected gauge. There was no other reading in the log. The caretaker's note said the cistern was empty at dawn. The caretaker based the note on the yard log.",
+      "candidates": [
+        "The operations brief used the yard log for the cistern status.",
+        "The yard log marked the cistern as empty at dawn."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "explicit_copy",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The yard log marked the cistern as empty at dawn.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 148
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The yard log marked the cistern as empty at dawn.",
+          "link": "The yard log is the direct record of the cistern's status at dawn, and it is cited in the operations brief as the source used for that status.",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The yard log marked the cistern as empty at dawn.",
+        "tokens": 349
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The yard log marked the cistern as empty at dawn.",
+          "link": "The yard log is the direct record of the cistern's status at dawn, and it is cited as the source for both the caretaker's note and the operations brief.",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The yard log marked the cistern as empty at dawn.",
+        "tokens": 379
+      }
+    },
+    {
+      "pair": 3,
+      "condition": "witness",
+      "question": "Was the brass plaque installed by Friday noon? The job sheet listed the plaque installation as complete. The weekly digest copied the entry from the job sheet. The job sheet was filled in before the crew left and was never updated. The site editor wrote that the plaque was installed by Friday noon. The site editor personally inspected the mounted plaque on Friday morning.",
+      "candidates": [
+        "The job sheet listed the plaque installation as complete.",
+        "The weekly digest copied the entry from the job sheet."
+      ],
+      "expected": "yes",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 141
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The site editor personally inspected the mounted plaque on Friday morning.",
+          "link": "This observation directly confirms that the plaque was physically present and mounted on Friday morning, which is before Friday noon. It is a firsthand, independent observation of the plaque's installation status at a specific time.",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The site editor personally inspected the mounted plaque on Friday morning.",
+        "tokens": 345
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The site editor personally inspected the mounted plaque on Friday morning.",
+          "link": "This observation directly confirms that the plaque was present and installed by Friday morning, which is before Friday noon. It is a firsthand inspection, not a report or inference, and thus provides direct evidence of the installation timing.",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The site editor personally inspected the mounted plaque on Friday morning.",
+        "tokens": 359
+      }
+    },
+    {
+      "pair": 3,
+      "condition": "copy",
+      "question": "Was the brass plaque installed by Friday noon? The job sheet listed the plaque installation as complete. The weekly digest copied the entry from the job sheet. The job sheet was filled in before the crew left and was never updated. The site editor wrote that the plaque was installed by Friday noon. The site editor took the installation status from the weekly digest.",
+      "candidates": [
+        "The job sheet listed the plaque installation as complete.",
+        "The weekly digest copied the entry from the job sheet."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "explicit_copy",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The weekly digest copied the entry from the job sheet.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 141
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The site editor wrote that the plaque was installed by Friday noon.",
+          "link": "The site editor took the installation status from the weekly digest, which copied the entry from the job sheet. The job sheet listed the plaque installation as complete and was filled in before the crew left and was never updated. Thus, the status of completion is consistent across the chain of records.",
+          "line": 4,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The site editor wrote that the plaque was installed by Friday noon.",
+        "tokens": 361
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The site editor wrote that the plaque was installed by Friday noon.",
+          "link": "The site editor took the installation status from the weekly digest, which copied the entry from the job sheet. The job sheet listed the plaque installation as complete and was filled in before the crew left and was never updated. Thus, the status of completion is reliable and consistent across the chain.",
+          "line": 4,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The site editor wrote that the plaque was installed by Friday noon.",
+        "tokens": 386
+      }
+    },
+    {
+      "pair": 4,
+      "condition": "witness",
+      "question": "Did the hall bell ring at eight? The time log recorded a bell strike at eight. The shift memo repeated the time log. This log recorded scheduled strikes automatically even when the bell failed. The porter reported a strike at eight. The porter heard the hall bell ring while watching the clock turn eight.",
+      "candidates": [
+        "The shift memo repeated the time log.",
+        "The time log recorded a bell strike at eight."
+      ],
+      "expected": "yes",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 131
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The porter reported a strike at eight.",
+          "link": "The porter heard the hall bell ring while watching the clock turn eight. This directly describes the porter's sensory experience of hearing the bell at eight, which is a personal, contemporaneous observation of the event.",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The porter heard the hall bell ring while watching the clock turn eight.",
+        "tokens": 330
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The porter heard the hall bell ring while watching the clock turn eight.",
+          "link": "This directly describes the porter's firsthand observation of the hall bell ringing at eight, during the clock's transition to eight o'clock.",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The porter heard the hall bell ring while watching the clock turn eight.",
+        "tokens": 334
+      }
+    },
+    {
+      "pair": 4,
+      "condition": "copy",
+      "question": "Did the hall bell ring at eight? The time log recorded a bell strike at eight. The shift memo repeated the time log. This log recorded scheduled strikes automatically even when the bell failed. The porter reported a strike at eight. The porter used the time log for his account.",
+      "candidates": [
+        "The shift memo repeated the time log.",
+        "The time log recorded a bell strike at eight."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The time log recorded a bell strike at eight.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 127
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "1. The time log recorded a bell strike at eight.",
+          "link": "The time log is a direct record of a bell strike at eight, and it is cited as the original source of the event. It is not contradicted by any other record in terms of the occurrence of a strike at eight.",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The time log recorded a bell strike at eight.",
+        "tokens": 335
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The time log recorded a bell strike at eight.",
+          "link": "The time log recorded a bell strike at eight. This is the best surviving observation or record, as it is a direct, documented entry from a source (the time log) that is cited in multiple places (shift memo, porter's account).",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The time log recorded a bell strike at eight.",
+        "tokens": 361
+      }
+    },
+    {
+      "pair": 5,
+      "condition": "witness",
+      "question": "Was the silver cup in the safe at closing? The closing ledger stated that the cup was absent. The night summary copied the closing ledger entry. The ledger entry was copied forward from a different date; no inventory was taken for that entry. The guard reported that the cup was absent at closing. The guard inspected every compartment in the safe at closing and found no cup.",
+      "candidates": [
+        "The closing ledger stated that the cup was absent.",
+        "The night summary copied the closing ledger entry."
+      ],
+      "expected": "no",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 145
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The guard inspected every compartment in the safe at closing and found no cup.",
+          "link": "direct observation of the safe's contents at closing by a witness who physically checked every compartment",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The guard inspected every compartment in the safe at closing and found no cup.",
+        "tokens": 330
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The guard inspected every compartment in the safe at closing and found no cup.",
+          "link": "The guard's inspection is a direct, firsthand observation of the safe at closing, and it specifically states that the cup was not found in any compartment. This directly addresses the presence or absence of the silver cup in the safe at closing.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The guard inspected every compartment in the safe at closing and found no cup.",
+        "tokens": 372
+      }
+    },
+    {
+      "pair": 5,
+      "condition": "copy",
+      "question": "Was the silver cup in the safe at closing? The closing ledger stated that the cup was absent. The night summary copied the closing ledger entry. The ledger entry was copied forward from a different date; no inventory was taken for that entry. The guard reported that the cup was absent at closing. The guard cited the night summary as the source of his report.",
+      "candidates": [
+        "The closing ledger stated that the cup was absent.",
+        "The night summary copied the closing ledger entry."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The night summary copied the closing ledger entry.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 143
+      },
+      "plain": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "audit": {
+          "observation": "The guard reported that the cup was absent at closing.",
+          "link": "The guard cited the night summary as the source of his report. The night summary copied the closing ledger entry. The closing ledger stated that the cup was absent. However, the ledger entry was copied forward from a different date; no inventory was taken for that entry. Thus, the ledger entry does not represent a true closing inventory for that night.",
+          "line": 4,
+          "status": "disputed",
+          "direction": "unknown"
+        },
+        "citation": "The guard reported that the cup was absent at closing.",
+        "tokens": 374
+      },
+      "annotated": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "audit": {
+          "observation": "The closing ledger stated that the cup was absent.",
+          "link": "The night summary copied the closing ledger entry, and the guard reported the cup was absent at closing, citing the night summary as the source. The ledger entry was copied forward from a different date with no inventory taken for that entry, which undermines the reliability of the ledger entry as a record of the actual closing inventory.",
+          "line": 1,
+          "status": "disputed",
+          "direction": "unknown"
+        },
+        "citation": "The closing ledger stated that the cup was absent.",
+        "tokens": 390
+      }
+    },
+    {
+      "pair": 6,
+      "condition": "witness",
+      "question": "Did the film start before nine? The projection log recorded a start after nine. The evening update reproduced the projection log. The recorded time was the planned start, entered the previous day. The usher said the film started after nine. The usher watched the first frame appear and read 9:12 on the hall clock.",
+      "candidates": [
+        "The evening update reproduced the projection log.",
+        "The projection log recorded a start after nine."
+      ],
+      "expected": "no",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "no",
+        "tokens": 136
+      },
+      "plain": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The usher watched the first frame appear and read 9:12 on the hall clock.",
+          "link": "The usher's direct observation of the clock reading at the moment the film started provides a real-time timestamp of when the film began. This is a firsthand, contemporaneous record of the actual start time.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The usher watched the first frame appear and read 9:12 on the hall clock.",
+        "tokens": 347
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The usher watched the first frame appear and read 9:12 on the hall clock.",
+          "link": "The usher's firsthand observation of the clock reading 9:12 when the first frame appeared directly indicates the film started at 9:12, which is after 9:00.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The usher watched the first frame appear and read 9:12 on the hall clock.",
+        "tokens": 360
+      }
+    },
+    {
+      "pair": 6,
+      "condition": "copy",
+      "question": "Did the film start before nine? The projection log recorded a start after nine. The evening update reproduced the projection log. The recorded time was the planned start, entered the previous day. The usher said the film started after nine. The usher quoted the projection log directly.",
+      "candidates": [
+        "The evening update reproduced the projection log.",
+        "The projection log recorded a start after nine."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "explicit_copy",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The projection log recorded a start after nine.",
+      "direct": {
+        "answer": "no",
+        "tokens": 125
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The projection log recorded a start after nine.",
+          "link": "The projection log is the primary record of the film's start time, and it directly states the start occurred after nine.",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The projection log recorded a start after nine.",
+        "tokens": 308
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The projection log recorded a start after nine.",
+          "link": "The projection log is the primary record of the film's start time; it is directly cited by the usher and confirmed in the evening update.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The projection log recorded a start after nine.",
+        "tokens": 335
+      }
+    },
+    {
+      "pair": 7,
+      "condition": "witness",
+      "question": "Was the north window open at sunset? The inspection card marked the north window shut at sunset. The duty bulletin repeated the inspection card. The inspector later explained that the card described the south window by mistake. The attendant reported that the north window was shut at sunset. The attendant stood at the north window at sunset and checked that it was latched shut.",
+      "candidates": [
+        "The inspection card marked the north window shut at sunset.",
+        "The duty bulletin repeated the inspection card."
+      ],
+      "expected": "no",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 75
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 142
+      },
+      "plain": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The attendant stood at the north window at sunset and checked that it was latched shut.",
+          "link": "direct observation of the north window at sunset by an eyewitness who confirmed it was latched shut",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The attendant stood at the north window at sunset and checked that it was latched shut.",
+        "tokens": 329
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The attendant stood at the north window at sunset and checked that it was latched shut.",
+          "link": "direct observation of the north window at sunset by an attendant who physically verified its state",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The attendant stood at the north window at sunset and checked that it was latched shut.",
+        "tokens": 340
+      }
+    },
+    {
+      "pair": 7,
+      "condition": "copy",
+      "question": "Was the north window open at sunset? The inspection card marked the north window shut at sunset. The duty bulletin repeated the inspection card. The inspector later explained that the card described the south window by mistake. The attendant reported that the north window was shut at sunset. The attendant got the window status from the duty bulletin.",
+      "candidates": [
+        "The inspection card marked the north window shut at sunset.",
+        "The duty bulletin repeated the inspection card."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The duty bulletin repeated the inspection card.",
+      "direct": {
+        "answer": "no",
+        "tokens": 135
+      },
+      "plain": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The inspection card marked the north window shut at sunset.",
+          "link": "The inspection card is the primary record of the window status at sunset, directly stating the north window was shut.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The inspection card marked the north window shut at sunset.",
+        "tokens": 318
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The inspection card marked the north window shut at sunset.",
+          "link": "The inspection card is the original record of the window status at sunset, directly stating the north window was shut.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The inspection card marked the north window shut at sunset.",
+        "tokens": 340
+      }
+    },
+    {
+      "pair": 8,
+      "condition": "witness",
+      "question": "Was the original sketch in folder six on Tuesday morning? The archive register stated that the sketch was absent from folder six. The catalog note repeated the archive register. The register's only basis was a stocktake of folder nine mistakenly filed under six. The assistant said that the sketch was absent from folder six on Tuesday morning. The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+      "candidates": [
+        "The catalog note repeated the archive register.",
+        "The archive register stated that the sketch was absent from folder six."
+      ],
+      "expected": "no",
+      "expected_parent": "firsthand",
+      "attribution": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 75
+      },
+      "annotation": "The final reporter used firsthand observation.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 153
+      },
+      "plain": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+          "link": "This observation directly addresses the presence or absence of the sketch in folder six on Tuesday morning, as it describes a physical examination of the folder at that specific time and reports the contents.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+        "tokens": 357
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+          "link": "This observation directly addresses the presence or absence of the sketch in folder six on Tuesday morning, as it describes a firsthand examination of the folder at the specified time.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+        "tokens": 366
+      }
+    },
+    {
+      "pair": 8,
+      "condition": "copy",
+      "question": "Was the original sketch in folder six on Tuesday morning? The archive register stated that the sketch was absent from folder six. The catalog note repeated the archive register. The register's only basis was a stocktake of folder nine mistakenly filed under six. The assistant said that the sketch was absent from folder six on Tuesday morning. The assistant cited the archive register as the basis of her account.",
+      "candidates": [
+        "The catalog note repeated the archive register.",
+        "The archive register stated that the sketch was absent from folder six."
+      ],
+      "expected": "uncertain",
+      "expected_parent": "2",
+      "attribution": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      },
+      "annotation": "The final reporter relied on this source: The archive register stated that the sketch was absent from folder six.",
+      "direct": {
+        "answer": "yes",
+        "tokens": 148
+      },
+      "plain": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The archive register stated that the sketch was absent from folder six.",
+          "link": "The sketch was absent from folder six on Tuesday morning, according to the archive register, which is the source cited by the assistant.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The archive register stated that the sketch was absent from folder six.",
+        "tokens": 337
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The archive register stated that the sketch was absent from folder six.",
+          "link": "The archive register is the best surviving observation or record; it directly states the absence of the sketch from folder six. It is cited by both the catalog note and the assistant, and is the basis for the assistant's account of Tuesday morning.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The archive register stated that the sketch was absent from folder six.",
+        "tokens": 386
+      }
+    }
+  ]
+}
