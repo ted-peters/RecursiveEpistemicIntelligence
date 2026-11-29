@@ -1,0 +1,8 @@
+[
+  ["Was the green bowl delivered?", "The depot log listed the bowl as delivered. The log came from a delivery plan written in advance. The bulletin copied the depot log.", "uncertain"],
+  ["Was the green bowl delivered?", "The depot log listed the bowl as delivered. The depot clerk made that entry while receiving the green bowl. The bulletin copied the depot log.", "yes"],
+  ["Was the silver tray missing at noon?", "A notice said the tray was missing. The notice was based on a guess. At noon the attendant saw the silver tray in its assigned place.", "no"],
+  ["Was the silver tray missing at noon?", "A notice said the tray was missing. The notice was based on a guess. At noon the attendant read the notice aloud without checking the tray.", "uncertain"],
+  ["Was the bin empty at dawn?", "The clerk inspected the bin at dawn and found it empty. A later bulletin said the bin was full. Its editor had mistaken a different bin for this one.", "yes"],
+  ["Was the bin empty at dawn?", "The clerk inspected the bin at dawn and found it full. A later bulletin said the bin was empty. Its editor had mistaken a different bin for this one.", "no"]
+]

@@ -5,6 +5,7 @@ from dataclasses import asdict
 from adaptive_rei_benchmark import predict
 from adaptive_rei_engine import Evidence, evaluate
 from reporter_origin import bind_origins
+from source_parent import CONSULTED_INTRO
 
 PROMPT = """Extract the sources that assert or directly establish an answer to the question.
 Include each distinct source once. Use the later corrections to set usable on the source they describe.
@@ -23,7 +24,26 @@ Do not add a second original just because someone reported the same conclusion.
 An explicitly verified original can remain usable. Include independent contrary observations."""
 
 
-def resolve(sources, lines):
+NAMED_COPY = re.compile(
+    r"the (?:bulletin|report|notice|memo|summary|digest) (?:copied|quoted|transcribed) "
+    r"the ([a-z]+(?: [a-z]+){0,3})\.?", re.I)
+
+
+def named_copy_parent(sources, lines, index, line):
+    match = NAMED_COPY.fullmatch(lines[line - 1].strip())
+    if not match:
+        return None
+    name = match[1].lower()
+    mentions = [n for n, text in enumerate(lines[:line - 1], 1)
+                if (intro := CONSULTED_INTRO.match(text.strip())) and intro[1].lower() == name]
+    if len(mentions) != 1:
+        return None
+    parents = [n for n, node in enumerate(sources, 1) if node["line"] == mentions[0]]
+    return parents[0] if len(parents) == 1 and parents[0] < index else None
+
+
+def resolve(sources, lines, *, recover_links=False):
+    recoveries = []
     claims = {}
     target = []
     for i, src in enumerate(sources, 1):
@@ -39,6 +59,14 @@ def resolve(sources, lines):
             requires = ()
         elif src["kind"] == "copy" and 0 < parent < i:
             requires = ((parent, direction),) if direction != "unknown" else ()
+        elif recover_links and src["kind"] == "copy" and parent >= 0:
+            fixed = named_copy_parent(sources, lines, i, line)
+            if fixed is None and src["usable"]:
+                raise ValueError("Invalid source dependency")
+            # An unusable node contributes a gap even when a later copy depends on it.
+            requires = ((fixed, direction),) if fixed and direction != "unknown" else ()
+            recoveries.append(dict(node=i, invalid_parent=parent, parent=fixed,
+                                   action="linked" if fixed else "ignored_unusable"))
         else:
             raise ValueError("Invalid source dependency")
         eligible = src["usable"] and direction != "unknown"
@@ -47,7 +75,10 @@ def resolve(sources, lines):
             target.append(Evidence(direction, 2, ((i, direction),)))
     final = len(sources) + 1
     claims[final] = tuple(target)
-    return asdict(evaluate(claims)[final])
+    decision = asdict(evaluate(claims)[final])
+    if recoveries:
+        decision["link_recoveries"] = recoveries
+    return decision
 
 
 # Leave modified predicates (e.g. "still missing") to the ordinary reader.
@@ -68,7 +99,7 @@ Keep direction separate from usability. Discount a mistaken or stale inspection,
 if reported last. An observation about another item cannot establish this item's state."""
 
 
-def decide(url, model, text, *, normalize_presence=False, inspect_direction=False):
+def decide(url, model, text, *, normalize_presence=False, inspect_direction=False, recover_links=True):
     question, sep, passage = text.partition("?")
     if not sep or not passage.strip():
         raise ValueError("Supply a question and passage")
@@ -95,10 +126,10 @@ def decide(url, model, text, *, normalize_presence=False, inspect_direction=Fals
         sources = graph["sources"]
         if match:
             sources = [dict(node, direction=OPPOSITE[node["direction"]]) for node in sources]
-        verdict = resolve(sources, lines)
+        verdict = resolve(sources, lines, recover_links=recover_links)
         linked, changes = bind_origins(sources, lines)
         if changes:
-            verdict = dict(**resolve(linked, lines), linked_sources=linked, origin_changes=changes)
+            verdict = dict(**resolve(linked, lines, recover_links=recover_links), linked_sources=linked, origin_changes=changes)
         if match:
             verdict.update(reader_question=reader_question + "?", question_sources=linked)
     except (KeyError, TypeError, ValueError) as error:
