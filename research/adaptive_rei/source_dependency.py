@@ -4,6 +4,7 @@ from dataclasses import asdict
 
 from adaptive_rei_benchmark import predict
 from adaptive_rei_engine import Evidence, evaluate
+from reporter_origin import bind_origins
 
 PROMPT = """Extract the sources that assert or directly establish an answer to the question.
 Include each distinct source once. Use the later corrections to set usable on the source they describe.
@@ -68,7 +69,11 @@ def decide(url, model, text):
     try:
         if not isinstance(graph.get("sources"), list):
             raise ValueError("Missing source list")
-        verdict = resolve(graph["sources"], lines)
+        sources = graph["sources"]
+        verdict = resolve(sources, lines)
+        linked, changes = bind_origins(sources, lines)
+        if changes:
+            verdict = dict(**resolve(linked, lines), linked_sources=linked, origin_changes=changes)
     except (KeyError, TypeError, ValueError) as error:
         verdict = dict(answer=None, error=str(error))
     return dict(**verdict, graph=graph, lines=lines, tokens=tokens)
