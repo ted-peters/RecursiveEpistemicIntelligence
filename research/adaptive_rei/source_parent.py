@@ -23,3 +23,38 @@ def identify(url, model, statements, target, *, trace=True):
                              max_tokens=128 if trace else 32, output_format=schema)
     parent = answer.get("parent")
     return dict(parent=parent if parent in choices else None, raw=answer, tokens=tokens)
+
+
+def identify_typed(url, model, statements, target):
+    """Decide how the report was obtained before offering any candidate records."""
+    if not statements or not target.strip() or any(not s.strip() for s in statements):
+        raise ValueError("Provide nonempty source statements and a target report")
+    categories = ["record", "firsthand", "unknown"]
+    schema = {"type": "object", "properties": {"origin": {"type": "string", "enum": categories}},
+              "required": ["origin"], "additionalProperties": False}
+    origin, tokens = predict(url, model,
+        "How did the author obtain the target information? Choose record for repeating "
+        "an identified source, firsthand for personally observing the event, or unknown "
+        "if the origin is unstated or forgotten. Judge only this target.", target,
+        max_tokens=24, output_format=schema)
+    kind = origin.get("origin")
+    result = dict(parent=kind if kind in ("firsthand", "unknown") else None,
+                  origin=origin, tokens=tokens)
+    if kind != "record":
+        return result
+    options = sorted(set(statements))
+    schema = {"type": "object", "properties": {"source": {"type": "string", "enum": options + ["unknown"]}},
+              "required": ["source"], "additionalProperties": False}
+    selected, extra = predict(url, model,
+        "Select the statement introducing the specific record consulted by the target "
+        "author. A report based on another record is itself the source when the target "
+        "consulted that report. Return unknown if the source cannot be identified.",
+        "Candidate records:\n" + "\n".join(options) + "\nTarget: " + target,
+        max_tokens=128, output_format=schema)
+    source = selected.get("source")
+    if source in statements and statements.count(source) == 1:
+        result["parent"] = str(statements.index(source) + 1)
+    elif source == "unknown" or source in statements:
+        result["parent"] = "unknown"
+    result.update(selection=selected, tokens=tokens + extra)
+    return result
