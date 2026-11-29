@@ -36,14 +36,11 @@ COPY_PATTERNS = [
     rf"{ACTOR} (?:used|consulted) (?:only )?{TITLE} as (?:the |her |his )?(?:sole )?basis (?:of|for) [^.!?;,:]+",
     rf"{ACTOR} (?:quoted|relayed) {TITLE} (?:directly|word for word)",
 ]
-INTRO = re.compile(r"^the (.+?) (?:listed|says|recorded|marked|showed|repeated|"
-                   r"displayed|transferred|reproduced|imported|summarized|took|copied|"
-                   r"included|used|stated|reported)\b", re.I)
-
-
-CONSULTED_INTRO = re.compile(
-    INTRO.pattern.replace("^the ", r"^(?:at noon )?(?:(?:the|a|an) )?"), re.I
-)
+RECORD_INTRO = (r"(.+?) (?:listed|says|recorded|marked|showed|repeated|displayed|"
+                r"transferred|reproduced|imported|summarized|took|copied|included|used|"
+                r"stated|reported)\b")
+INTRO = re.compile(r"^the " + RECORD_INTRO, re.I)
+CONSULTED_INTRO = re.compile(r"^(?:at noon )?(?:(?:the|a|an) )?" + RECORD_INTRO, re.I)
 SOURCE_REFERENCE = [
     rf"{ACTOR} (?:got|took|quoted|copied|drew|transcribed) [^.!?;,:]+? (?:entirely )?from {TITLE}",
     rf"{ACTOR} (?:based|based solely) [^.!?;,:]+? on {TITLE}",
@@ -56,8 +53,10 @@ SOURCE_REFERENCE = [
 def consulted_parent(statements, target):
     clause = target.strip().lower().replace("’", "'").removesuffix(".")
     # Split off only an explicit statement of non-use or an incidental mention.
-    clause = re.sub(r"(?:; (?:its editor|she|he|they) never (?:saw|consulted)|"
-                    r", without (?:opening|consulting|checking)| and never saw) [^.;!?]+$", "", clause)
+    excluded = re.search(r"(?:; (?:its editor|she|he|they) never (?:saw|consulted)|"
+                    r", without (?:opening|consulting|checking)| and never saw) (?P<unused>[^.;!?]+)$", clause)
+    if excluded:
+        clause = clause[:excluded.start()]
     aside = re.fullmatch(r"(.+?) knew [^,;.!?]+ (?:existed|was available), but (.+)", clause)
     if aside:
         clause = aside[1] + " " + aside[2]
@@ -67,6 +66,8 @@ def consulted_parent(statements, target):
     if not match:
         return None
     name = match["name"]
+    if excluded and name in excluded["unused"]:
+        return None
     titles = []
     for line in statements:
         intro = CONSULTED_INTRO.match(line.strip().lower().replace("’", "'"))

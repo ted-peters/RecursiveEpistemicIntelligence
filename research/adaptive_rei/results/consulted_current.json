@@ -1,0 +1,1194 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "root",
+      "target": "The newsletter editor based the item on Hal's tally, without opening the shipping brief.",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "root",
+      "target": "The newsletter editor based the item on Hal's tally, without opening the shipping brief.",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "relay",
+      "target": "The newsletter used the shipping brief; its editor never saw Hal's tally.",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "relay",
+      "target": "The newsletter used the shipping brief; its editor never saw Hal's tally.",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "firsthand",
+      "target": "Although the editor had heard of the tally, she opened the crate and counted its contents herself for the newsletter.",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 79
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "firsthand",
+      "target": "Although the editor had heard of the tally, she opened the crate and counted its contents herself for the newsletter.",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 79
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "unknown",
+      "target": "The newsletter gave the mug count. Its editor did not preserve her notes and no one knows what she consulted.",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 78
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 1,
+      "kind": "unknown",
+      "target": "The newsletter gave the mug count. Its editor did not preserve her notes and no one knows what she consulted.",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 78
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "root",
+      "target": "The coach opened the pool log before telling the class whether lane three was available.",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "root",
+      "target": "The coach opened the pool log before telling the class whether lane three was available.",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "relay",
+      "target": "The coach got her information by checking the board near the showers.",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "relay",
+      "target": "The coach got her information by checking the board near the showers.",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "firsthand",
+      "target": "The coach went to the lane and verified in person that it was available.",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "firsthand",
+      "target": "The coach went to the lane and verified in person that it was available.",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "unknown",
+      "target": "The coach said lane three was available; she might have checked either source or visited it herself.",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 2,
+      "kind": "unknown",
+      "target": "The coach said lane three was available; she might have checked either source or visited it herself.",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "root",
+      "target": "The buyer cited the farm invoice as the source of his figure.",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "root",
+      "target": "The buyer cited the farm invoice as the source of his figure.",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "relay",
+      "target": "The buyer knew an invoice existed, but got his number entirely from the order recap.",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "relay",
+      "target": "The buyer knew an invoice existed, but got his number entirely from the order recap.",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "firsthand",
+      "target": "The buyer counted the empty jars on the bench before reporting a dozen.",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "firsthand",
+      "target": "The buyer counted the empty jars on the bench before reporting a dozen.",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "unknown",
+      "target": "The buyer's statement agreed with the order recap. He never explained how he got his figure.",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 3,
+      "kind": "unknown",
+      "target": "The buyer's statement agreed with the order recap. He never explained how he got his figure.",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "root",
+      "target": "The critic got the cue from the prompt book and never saw the evening program.",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "root",
+      "target": "The critic got the cue from the prompt book and never saw the evening program.",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "relay",
+      "target": "The critic quoted the cue from the evening program, which the critic picked up at the door.",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "relay",
+      "target": "The critic quoted the cue from the evening program, which the critic picked up at the door.",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "firsthand",
+      "target": "The critic heard the bell from the third row and described that experience.",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "firsthand",
+      "target": "The critic heard the bell from the third row and described that experience.",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "unknown",
+      "target": "The critic mentioned the bell cue in print. The basis of the comment remains unclear.",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "suite": "source_parent_confirmation",
+      "case": 4,
+      "kind": "unknown",
+      "target": "The critic mentioned the bell cue in print. The basis of the comment remains unclear.",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "root",
+      "target": "The announcer cited the harbor register as the source of her arrival time.",
+      "statements": [
+        "The harbor register logged a late arrival.",
+        "A harbor circular summarized the harbor register."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 169,
+        "selection": {
+          "source": "The harbor register logged a late arrival."
+        }
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "root",
+      "target": "The announcer cited the harbor register as the source of her arrival time.",
+      "statements": [
+        "A harbor circular summarized the harbor register.",
+        "The harbor register logged a late arrival."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 169,
+        "selection": {
+          "source": "The harbor register logged a late arrival."
+        }
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "relay",
+      "target": "The announcer knew about the harbor register, but got her arrival time from the harbor circular.",
+      "statements": [
+        "The harbor register logged a late arrival.",
+        "A harbor circular summarized the harbor register."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "relay",
+      "target": "The announcer knew about the harbor register, but got her arrival time from the harbor circular.",
+      "statements": [
+        "A harbor circular summarized the harbor register.",
+        "The harbor register logged a late arrival."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "firsthand",
+      "target": "The announcer stood on the pier and saw the boat arrive herself.",
+      "statements": [
+        "The harbor register logged a late arrival.",
+        "A harbor circular summarized the harbor register."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "firsthand",
+      "target": "The announcer stood on the pier and saw the boat arrive herself.",
+      "statements": [
+        "A harbor circular summarized the harbor register.",
+        "The harbor register logged a late arrival."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "unknown",
+      "target": "The announcer mentioned the same arrival time; her basis was never disclosed.",
+      "statements": [
+        "The harbor register logged a late arrival.",
+        "A harbor circular summarized the harbor register."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 1,
+      "kind": "unknown",
+      "target": "The announcer mentioned the same arrival time; her basis was never disclosed.",
+      "statements": [
+        "A harbor circular summarized the harbor register.",
+        "The harbor register logged a late arrival."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "root",
+      "target": "The planner used the route card; she never consulted the visitor guide.",
+      "statements": [
+        "A route card showed the new trail length.",
+        "The visitor guide included the distance from the route card."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "root",
+      "target": "The planner used the route card; she never consulted the visitor guide.",
+      "statements": [
+        "The visitor guide included the distance from the route card.",
+        "A route card showed the new trail length."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "relay",
+      "target": "The planner took the distance from the visitor guide, without checking the route card.",
+      "statements": [
+        "A route card showed the new trail length.",
+        "The visitor guide included the distance from the route card."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "relay",
+      "target": "The planner took the distance from the visitor guide, without checking the route card.",
+      "statements": [
+        "The visitor guide included the distance from the route card.",
+        "A route card showed the new trail length."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "firsthand",
+      "target": "The planner measured the trail herself before writing the distance.",
+      "statements": [
+        "A route card showed the new trail length.",
+        "The visitor guide included the distance from the route card."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 68
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "firsthand",
+      "target": "The planner measured the trail herself before writing the distance.",
+      "statements": [
+        "The visitor guide included the distance from the route card.",
+        "A route card showed the new trail length."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 68
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "unknown",
+      "target": "The planner said either record might have supplied the distance.",
+      "statements": [
+        "A route card showed the new trail length.",
+        "The visitor guide included the distance from the route card."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 167,
+        "selection": {
+          "source": "The visitor guide included the distance from the route card."
+        }
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 2,
+      "kind": "unknown",
+      "target": "The planner said either record might have supplied the distance.",
+      "statements": [
+        "The visitor guide included the distance from the route card.",
+        "A route card showed the new trail length."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 167,
+        "selection": {
+          "source": "The visitor guide included the distance from the route card."
+        }
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "root",
+      "target": "The tenant got the repair information from the repair docket and never saw the service bulletin.",
+      "statements": [
+        "The repair docket reported a replaced hinge.",
+        "The service bulletin repeated the repair docket."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "root",
+      "target": "The tenant got the repair information from the repair docket and never saw the service bulletin.",
+      "statements": [
+        "The service bulletin repeated the repair docket.",
+        "The repair docket reported a replaced hinge."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "relay",
+      "target": "The tenant cited the service bulletin as the basis of his account.",
+      "statements": [
+        "The repair docket reported a replaced hinge.",
+        "The service bulletin repeated the repair docket."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "relay",
+      "target": "The tenant cited the service bulletin as the basis of his account.",
+      "statements": [
+        "The service bulletin repeated the repair docket.",
+        "The repair docket reported a replaced hinge."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "firsthand",
+      "target": "The tenant watched the mechanic replace the hinge and described what he saw.",
+      "statements": [
+        "The repair docket reported a replaced hinge.",
+        "The service bulletin repeated the repair docket."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "firsthand",
+      "target": "The tenant watched the mechanic replace the hinge and described what he saw.",
+      "statements": [
+        "The service bulletin repeated the repair docket.",
+        "The repair docket reported a replaced hinge."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "unknown",
+      "target": "The tenant's note agreed with the docket, but he could not remember where he got the information.",
+      "statements": [
+        "The repair docket reported a replaced hinge.",
+        "The service bulletin repeated the repair docket."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 77
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 3,
+      "kind": "unknown",
+      "target": "The tenant's note agreed with the docket, but he could not remember where he got the information.",
+      "statements": [
+        "The service bulletin repeated the repair docket.",
+        "The repair docket reported a replaced hinge."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 77
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "root",
+      "target": "The organizer consulted only the grower's receipt for her note.",
+      "statements": [
+        "The grower's receipt listed four seedlings.",
+        "A planting memo copied the quantity from the grower's receipt."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "root",
+      "target": "The organizer consulted only the grower's receipt for her note.",
+      "statements": [
+        "A planting memo copied the quantity from the grower's receipt.",
+        "The grower's receipt listed four seedlings."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "relay",
+      "target": "The organizer used the planting memo for her count, without consulting the receipt.",
+      "statements": [
+        "The grower's receipt listed four seedlings.",
+        "A planting memo copied the quantity from the grower's receipt."
+      ],
+      "expected": "2",
+      "result": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "relay",
+      "target": "The organizer used the planting memo for her count, without consulting the receipt.",
+      "statements": [
+        "A planting memo copied the quantity from the grower's receipt.",
+        "The grower's receipt listed four seedlings."
+      ],
+      "expected": "1",
+      "result": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "method": "consulted_record",
+        "tokens": 0
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "firsthand",
+      "target": "The organizer counted the seedlings in the tray personally.",
+      "statements": [
+        "The grower's receipt listed four seedlings.",
+        "A planting memo copied the quantity from the grower's receipt."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 68
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "firsthand",
+      "target": "The organizer counted the seedlings in the tray personally.",
+      "statements": [
+        "A planting memo copied the quantity from the grower's receipt.",
+        "The grower's receipt listed four seedlings."
+      ],
+      "expected": "firsthand",
+      "result": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 68
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "unknown",
+      "target": "The organizer did not say how she obtained the count.",
+      "statements": [
+        "The grower's receipt listed four seedlings.",
+        "A planting memo copied the quantity from the grower's receipt."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 67
+      }
+    },
+    {
+      "suite": "consulted_record_cases",
+      "case": 4,
+      "kind": "unknown",
+      "target": "The organizer did not say how she obtained the count.",
+      "statements": [
+        "A planting memo copied the quantity from the grower's receipt.",
+        "The grower's receipt listed four seedlings."
+      ],
+      "expected": "unknown",
+      "result": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 67
+      }
+    }
+  ]
+}
