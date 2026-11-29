@@ -1,0 +1,1548 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "case": 1,
+      "kind": "root",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "The ward notice took its ramp update straight from the shift log.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 92
+      },
+      "typed": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 175,
+        "selection": {
+          "source": "The shift log listed the north ramp as cleared."
+        }
+      }
+    },
+    {
+      "case": 1,
+      "kind": "root",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "The ward notice took its ramp update straight from the shift log.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 92
+      },
+      "typed": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 175,
+        "selection": {
+          "source": "The shift log listed the north ramp as cleared."
+        }
+      }
+    },
+    {
+      "case": 1,
+      "kind": "relay",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "For the ward notice the editor transcribed the crew bulletin, without reading the log.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 1,
+      "kind": "relay",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "For the ward notice the editor transcribed the crew bulletin, without reading the log.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 1,
+      "kind": "firsthand",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "Before writing the ward notice the editor walked the entire north ramp and saw it was clear.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 1,
+      "kind": "firsthand",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "Before writing the ward notice the editor walked the entire north ramp and saw it was clear.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 96
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 1,
+      "kind": "unknown",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "The ward notice called the north ramp clear; its editor left no source information.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 1,
+      "kind": "unknown",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "The ward notice called the north ramp clear; its editor left no source information.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 2,
+      "kind": "root",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher based her count on the sheet at the box office.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 2,
+      "kind": "root",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher based her count on the sheet at the box office.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 2,
+      "kind": "relay",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher read the availability figure off the foyer screen and passed it on.",
+      "expected": "2",
+      "direct": {
+        "parent": "2",
+        "raw": {
+          "parent": "2"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 2,
+      "kind": "relay",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher read the availability figure off the foyer screen and passed it on.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 91
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 2,
+      "kind": "firsthand",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher counted the seats personally before giving her figure.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 86
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 68
+      }
+    },
+    {
+      "case": 2,
+      "kind": "firsthand",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher counted the seats personally before giving her figure.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 85
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 68
+      }
+    },
+    {
+      "case": 2,
+      "kind": "unknown",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher gave the same figure, without explaining how she obtained it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 2,
+      "kind": "unknown",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher gave the same figure, without explaining how she obtained it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 3,
+      "kind": "root",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager drew the row-five entry from the orchard ledger for her email.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 3,
+      "kind": "root",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager drew the row-five entry from the orchard ledger for her email.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 3,
+      "kind": "relay",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager used the packing list as the sole basis of her email about row five.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 96
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 3,
+      "kind": "relay",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager used the packing list as the sole basis of her email about row five.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 3,
+      "kind": "firsthand",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager inspected every tree in row five herself before describing the harvest in her email.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 3,
+      "kind": "firsthand",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager inspected every tree in row five herself before describing the harvest in her email.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 3,
+      "kind": "unknown",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager's email said row five had been picked. Its basis was not recorded.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 3,
+      "kind": "unknown",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager's email said row five had been picked. Its basis was not recorded.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 4,
+      "kind": "root",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer read the venue calendar to write the screening reminder.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 84
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 4,
+      "kind": "root",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer read the venue calendar to write the screening reminder.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 84
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 4,
+      "kind": "relay",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer took the time printed on the lobby poster as the basis of the reminder.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 4,
+      "kind": "relay",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer took the time printed on the lobby poster as the basis of the reminder.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 4,
+      "kind": "firsthand",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer later reported seeing the film start while she was sitting in the auditorium.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 92
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 4,
+      "kind": "firsthand",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer later reported seeing the film start while she was sitting in the auditorium.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 91
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 4,
+      "kind": "unknown",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer mentioned the screening time in her reminder, with no attribution.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 4,
+      "kind": "unknown",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer mentioned the screening time in her reminder, with no attribution.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 5,
+      "kind": "root",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "For the inventory memo the accountant consulted only the delivery slip.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 85
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 5,
+      "kind": "root",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "For the inventory memo the accountant consulted only the delivery slip.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 85
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 5,
+      "kind": "relay",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "The accountant wrote the memo by looking up the cabinet in the asset register.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 5,
+      "kind": "relay",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "The accountant wrote the memo by looking up the cabinet in the asset register.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 5,
+      "kind": "firsthand",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "The accountant personally watched the red cabinet being unloaded and wrote that observation in the memo.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 5,
+      "kind": "firsthand",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "The accountant personally watched the red cabinet being unloaded and wrote that observation in the memo.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 5,
+      "kind": "unknown",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "The inventory memo also mentions the cabinet, but the accountant cannot recall where the information came from.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 5,
+      "kind": "unknown",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "The inventory memo also mentions the cabinet, but the accountant cannot recall where the information came from.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 6,
+      "kind": "root",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "In her note, Pia quoted the bell monitor directly.",
+      "expected": "1",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 6,
+      "kind": "root",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "In her note, Pia quoted the bell monitor directly.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 87
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 6,
+      "kind": "relay",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "Pia had only the hourly digest to hand and repeated its chime time in her note.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 6,
+      "kind": "relay",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "Pia had only the hourly digest to hand and repeated its chime time in her note.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 6,
+      "kind": "firsthand",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "Pia wrote the note after hearing the bell herself and checking her watch.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 91
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 6,
+      "kind": "firsthand",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "Pia wrote the note after hearing the bell herself and checking her watch.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 6,
+      "kind": "unknown",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "Pia's note gives nine as the chime time. Nothing identifies its source.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 6,
+      "kind": "unknown",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "Pia's note gives nine as the chime time. Nothing identifies its source.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 7,
+      "kind": "root",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host read out the gate entry from the station diary.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 7,
+      "kind": "root",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host read out the gate entry from the station diary.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 7,
+      "kind": "relay",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host relayed the passenger update word for word.",
+      "expected": "2",
+      "direct": {
+        "parent": "2",
+        "raw": {
+          "parent": "2"
+        },
+        "tokens": 86
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 7,
+      "kind": "relay",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host relayed the passenger update word for word.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 69
+      }
+    },
+    {
+      "case": 7,
+      "kind": "firsthand",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host reported seeing the gate shut while standing beside it.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 7,
+      "kind": "firsthand",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host reported seeing the gate shut while standing beside it.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 7,
+      "kind": "unknown",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host announced that the west gate was shut, with no explanation of how he knew.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "2",
+        "raw": {
+          "parent": "2"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 7,
+      "kind": "unknown",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host announced that the west gate was shut, with no explanation of how he knew.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 8,
+      "kind": "root",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer used the workshop tally itself for the count in her letter.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 8,
+      "kind": "root",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer used the workshop tally itself for the count in her letter.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 8,
+      "kind": "relay",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer based the letter on the caretaker's summary alone.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 8,
+      "kind": "relay",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer based the letter on the caretaker's summary alone.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 8,
+      "kind": "firsthand",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer went to the storeroom, counted the stools and wrote the number in her letter.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 100
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 77
+      }
+    },
+    {
+      "case": 8,
+      "kind": "firsthand",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer went to the storeroom, counted the stools and wrote the number in her letter.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 100
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 77
+      }
+    },
+    {
+      "case": 8,
+      "kind": "unknown",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer gave a count in her letter. The records do not say how she arrived at it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 101
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 8,
+      "kind": "unknown",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer gave a count in her letter. The records do not say how she arrived at it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 101
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 76
+      }
+    }
+  ]
+}

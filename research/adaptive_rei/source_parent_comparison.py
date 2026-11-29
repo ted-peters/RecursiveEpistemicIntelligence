@@ -22,7 +22,7 @@ def main():
                 key = {"root": str(order.index(root) + 1), "relay": str(order.index(relay) + 1)}.get(kind, kind)
                 rows.append(dict(case=i, kind=kind, statements=order, target=target, expected=key,
                                  direct=identify(URL, model, order, target, trace=False),
-                                 typed=identify_typed(URL, model, order, target)))
+                                 typed=identify_typed(URL, model, order, target, explicit=False)))
     print(json.dumps(dict(model=model, digest=MODELS[model], rows=rows), indent=2))
 
 
