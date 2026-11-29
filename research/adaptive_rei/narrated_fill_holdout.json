@@ -1,0 +1,26 @@
+[
+  {
+    "claim": "The jug holds at least 900 mL.",
+    "yes": "I emptied three 300 mL bottles into the dry jug. The water reached the brim just as the third bottle ran dry.",
+    "no": "I poured from a full litre bottle into the empty jug. The jug reached the brim with 200 mL still in the bottle.",
+    "uncertain": "I poured 700 mL into the empty jug. There was still some space above the water."
+  },
+  {
+    "claim": "The travel mug holds more than two cups.",
+    "yes": "Two cups of tea went into the empty mug. I stirred in a tablespoon of milk, and it all stayed in the mug.",
+    "no": "I tipped two level cups of water into the empty mug. The last drop brought the water exactly to the rim.",
+    "uncertain": "I poured half a cup into the empty mug, then another half cup. The water was still below the rim."
+  },
+  {
+    "claim": "The stockpot holds at least six litres.",
+    "yes": "I poured four full 1.5-litre pitchers of broth into the empty pot. There was still room to stir.",
+    "no": "I poured five litres into the empty pot, then topped it up from a one-litre jug. When the pot reached the brim, a quarter litre remained in the jug.",
+    "uncertain": "I tipped seven litres of water into the empty pot. Some ran over the sides before I could stop pouring."
+  },
+  {
+    "claim": "The flask holds less than 16 US fluid ounces.",
+    "yes": "I filled the empty flask to the brim from a measuring jug. The reading on the jug fell from 20 to 5 US fluid ounces.",
+    "no": "I poured a full US pint into the empty flask and put the cap on. Nothing spilled.",
+    "uncertain": "I poured 12 US fluid ounces into the empty flask. I could see a gap between the water and the lip."
+  }
+]
