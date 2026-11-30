@@ -51,7 +51,36 @@ def observation_minutes(event, passage):
     return observations, filings
 
 
-def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False):
+PARITY = re.compile(
+    r"(?:both (?:were equally (?:reliable|credible)|clocks had equal standing)|"
+    r"neither (?:witness|observer|source) had (?:better|stronger) evidence)[.!]?", re.I)
+FILING_ONLY = re.compile(rf"(?:the|a|an) (?:[a-z]+ )?{DOCUMENT} was {FILING} at "
+                         rf"{MINUTE.pattern}[.!]?", re.I)
+
+
+def explicit_rivalry(lines, event, boundary):
+    # Require an explicit reliability judgment immediately after two observed readings.
+    end = len(lines)
+    while end and FILING_ONLY.fullmatch(lines[end - 1]):
+        end -= 1
+    if end != 2 or not PARITY.fullmatch(lines[end - 1]):
+        return None
+    report = lines[end - 2]
+    minutes, _ = observation_minutes(event, report)
+    shared_action = re.search(rf"\bat {MINUTE.pattern}(?: and |, (?:the )?(?:other|second) at ){MINUTE.pattern}[.!]?$",
+                              report, re.I)
+    if not shared_action or len(minutes) != 2 or not re.search(r"\b(?:sensor|sensors|witnesses|observers|recorders)\b", report, re.I):
+        return None
+    if re.search(r"\b(?:another|different|planned|forecast|rehearsal|respectively for)\b", report, re.I):
+        return None
+    early, late = sorted(minutes)
+    if early < boundary <= late:
+        return dict(readings=[early, late], report_line=end - 1, reliability_line=end)
+    return None
+
+
+def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False,
+                    compare_observations=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
@@ -60,6 +89,12 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     context = f"Event: {event}\n{numbered}"
     trace = {}
     assessment_tokens = 0
+    timestamp_roles = timestamp_roles or compare_observations
+    if compare_observations:
+        rival = explicit_rivalry(lines, event, boundary)
+        if rival:
+            return dict(evidence_status="conflict", rivalry=rival, finding={"line": 0, "time": "unknown"},
+                        answers=["uncertain", "uncertain"], tokens=0)
     if assess_evidence or timestamp_roles:
         assessment, assessment_tokens = predict(url, model, STATUS_PROMPT, context, output_format=STATUS_SCHEMA)
         trace["assessment"] = assessment
@@ -117,6 +152,7 @@ if __name__ == "__main__":
         parser.add_argument("--" + field, required=True)
     parser.add_argument("--assess-evidence", action="store_true")
     parser.add_argument("--timestamp-roles", action="store_true", help="Assess evidence and identify explicit filing times")
+    parser.add_argument("--compare-observations", action="store_true", help="Recognize explicit unresolved rival observations")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))

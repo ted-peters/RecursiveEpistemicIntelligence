@@ -1,0 +1,10 @@
+the shutter opened|11:00|conflict|One calibrated sensor timed the opening at 10:59, the other at 11:02. Both were equally reliable. The inspection report was filed at 11:34.
+the shutter opened|11:00|10:59|One sensor timed the opening at 10:59, the other at 11:02. Calibration established that the first clock was accurate and the second was three minutes fast. The inspection report was filed at 11:34.
+the gong sounded|09:30|conflict|Two witnesses independently recorded the same strike at 09:29 and 09:32. Neither witness had better evidence. The log was uploaded at 09:44.
+the gong sounded|09:30|09:32|Two witnesses recorded the strike at 09:29 and 09:32. The first clock was three minutes slow, and the second matched the official clock. The log was uploaded at 09:44.
+the wagon departed|14:00|conflict|One camera recorded the departure at 13:58. Another captured the same departure at 14:01. Both clocks had equal standing. The ticket was filed at 14:01.
+the wagon departed|14:00|14:01|One camera recorded a departure at 13:58. Its operator confirmed that wagon was a different one. Another camera captured the requested departure at 14:01 on a checked clock. The ticket was filed at 14:01.
+the gong stopped|12:00|conflict|The clerk submitted the event report at 12:20. The microphone and camera placed the final sound at 11:59 and 12:01, respectively. An audit found no basis for preferring either reading.
+the gong stopped|12:00|11:59|The clerk submitted the event report at 12:20. The microphone and camera placed the final sound at 11:59 and 12:01, respectively. An audit established that the camera ran two minutes fast and the microphone was on time.
+the turnstile unlocked|17:00|17:00|A camera showed the turnstile unlocking at 17:00. The log was submitted at 17:09. An earlier 16:53 forecast was based on a schedule.
+the radio fell silent|18:00|missing|A memo was filed at 17:54 and the report was uploaded at 18:07. Neither recorded the time the radio fell silent.
