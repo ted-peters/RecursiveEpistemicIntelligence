@@ -1,0 +1,8 @@
+the bell sounded|09:00|09:03|The bell clock was six minutes fast before repair. It displayed 09:03 when the bell sounded. The repair restored accurate time before the bell sounded.
+the bell sounded|09:00|08:57|The bell clock was six minutes fast before repair. It displayed 09:03 when the bell sounded. The repair restored accurate time after the bell sounded.
+the valve opened|14:00|13:57|The valve logger was four minutes slow until it was reset to reference time. It showed 13:57 at opening. The reset happened before the opening.
+the valve opened|14:00|14:01|The valve logger was four minutes slow until it was reset to reference time. It showed 13:57 at opening. The reset happened after the opening.
+the wheel stopped|noon|12:00|The camera clock ran two minutes fast until the repair. It showed 12:00 when the wheel stopped. The wheel stopped only after the clock was repaired and verified.
+the wheel stopped|noon|11:58|The camera clock ran two minutes fast until the repair. It showed 12:00 when the wheel stopped. The wheel stopped just before the clock was repaired and verified.
+the panel closed|15:00|unknown|The panel clock was seven minutes slow before its reset. It displayed 14:55 at closure. Nobody knows whether the reset preceded or followed closure.
+the tram left|10:00|10:02|A synchronized camera showed the tram leaving at 10:02. The office clock was four minutes fast before repair. It never recorded the tram.
