@@ -1,0 +1,2244 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "earlier",
+      "event": "the bell rang",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "no"
+          ],
+          "tokens": 177,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 390,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 776,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 776,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 109,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 169,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "11:53"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized tower recorder caught the only bell strike at 11:53."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the ferry departed",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 160,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 356,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 760,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 760,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 101,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 161,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "12:08"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The harbor camera showed the only departure at 12:08."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the gate opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 172,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 382,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 850,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 850,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 106,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 168,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "11:40"
+        },
+        "tokens": 168,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A schedule put the opening at 11:40."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the lecture began",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 166,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 368,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 766,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 766,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 102,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 164,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The lecturer started at exactly 12:00 on the verified clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the kiln stopped",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 172,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 378,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 770,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 770,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 107,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 166,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "12:04"
+        },
+        "tokens": 166,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that clock was ten minutes fast throughout the day."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the race began",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 180,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 398,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 778,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 778,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 110,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 170,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 170,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Their clocks had equal standing and the dispute was unresolved."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the lantern went out",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 182,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 398,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 780,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 780,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 112,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 171,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "11:56"
+        },
+        "tokens": 171,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "She corrected the entry after checking the verified recording: the lantern went out at 11:56."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the performance ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 174,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 384,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 108,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 168,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "12:17"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The stage manager heard the final note at 12:17 on a checked clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the panel opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 172,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "uncertain"
+          ],
+          "tokens": 381,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 850,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 850,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 106,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            null,
+            null
+          ],
+          "tokens": 164,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 3,
+          "time": "0"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the pump started",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 166,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 366,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 764,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 764,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 101,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 163,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "11:59"
+        },
+        "tokens": 163,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The engineer confirmed this marked the actual start."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the whistle sounded",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 148,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 332,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 748,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 748,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 94,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 155,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 155,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The requested official whistle sounded at precisely noon."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the launch occurred",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 173,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 382,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 852,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 852,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 107,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 170,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "11:30"
+        },
+        "tokens": 170,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A board showed an 11:30 launch."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the meeting ended",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 176,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 388,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 108,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 168,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "11:54"
+        },
+        "tokens": 168,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The chair signed the adjournment record at 11:54 as the meeting ended."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the ribbon was cut",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 168,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 372,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 768,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 900,
+          "calls": 3
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 106,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 165,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 165,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The photographer saw the ribbon cut at 12:03 on the official clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the signal flashed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 166,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 370,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 764,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 764,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 103,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 164,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "12:30"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A witness remembered a flash near noon but could not say on which side of noon it fell."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the train arrived",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "no"
+          ],
+          "tokens": 191,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 416,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 868,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 868,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 115,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 177,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 3,
+          "time": "11:48"
+        },
+        "tokens": 177,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Video of the requested train showed it arriving at 11:48 on the synchronized clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the valve closed",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 168,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 370,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 764,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 764,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 103,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 163,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "12:02"
+        },
+        "tokens": 163,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The dial read 11:57 when the valve closed."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the recital started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 170,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 376,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 768,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 1030,
+          "calls": 4
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 106,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 162,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "tokens": 162,
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the beacon lit",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 160,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 354,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            null
+          ],
+          "tokens": 758,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            null
+          ],
+          "tokens": 758,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 100,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 161,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "12:03"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The operator switched it on for the first time that day three minutes later."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the drawbridge rose",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 172,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 380,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 772,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 772,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 108,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 167,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "11:51"
+        },
+        "tokens": 167,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The bridge rose at 11:51 according to the tested position sensor."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the vault opened",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 189,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 412,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 786,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 786,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 119,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 169,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "08:58"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A door sensor showed the vault opening at 08:58 on the calibrated server."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the press stopped",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 182,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 400,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 782,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 782,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 117,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 167,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "14:30"
+        },
+        "tokens": 167,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly 14:30 the press stopped according to synchronized video."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the van departed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 170,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 376,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 848,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 848,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 105,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 164,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "tokens": 164,
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the film ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 172,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 378,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 770,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 770,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 111,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 161,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "16:02"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that its clock was five minutes slow."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the shutter fell",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 168,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 370,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 766,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 766,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 109,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 159,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 159,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The clock was seven minutes fast."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the doors closed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 176,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "no"
+          ],
+          "tokens": 388,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 108,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 168,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two equally reliable sensors timestamped the doors closing at 11:59 and 12:01 respectively."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the concert began",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 190,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 414,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 788,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 788,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 119,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 170,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "19:03"
+        },
+        "tokens": 170,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The official recording captured the concert beginning at 19:03."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the vessel docked",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 188,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 410,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 786,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "uncertain"
+          ],
+          "tokens": 786,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 120,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 169,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "14:56"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "At 14:56 the pilot signed the berth log as the vessel docked."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the fan stopped",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 174,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 386,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 772,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 772,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 107,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            null,
+            null
+          ],
+          "tokens": 164,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 2,
+          "time": "0"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the oven alarm rang",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 165,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 367,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 766,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "yes"
+          ],
+          "tokens": 766,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 110,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "tokens": 159,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "07:30"
+        },
+        "tokens": 159,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly half past seven in the morning the oven alarm rang."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the lights dimmed",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 172,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 378,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 770,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "yes",
+            "yes"
+          ],
+          "tokens": 770,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 110,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "tokens": 161,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "20:59"
+        },
+        "tokens": 161,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized lighting console recorded the lights dimming at 20:59."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the reel started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "modes": {
+        "direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 176,
+          "calls": 2
+        },
+        "direct_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 390,
+          "calls": 4
+        },
+        "rei": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "rei_checked": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 774,
+          "calls": 2
+        },
+        "paired_direct": {
+          "answers": [
+            "uncertain",
+            "uncertain"
+          ],
+          "tokens": 108,
+          "calls": 1
+        },
+        "shared_time": {
+          "answers": [
+            null,
+            null
+          ],
+          "tokens": 164,
+          "calls": 1
+        }
+      },
+      "extraction": {
+        "finding": {
+          "line": 1,
+          "time": "unknown"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      }
+    }
+  ]
+}
