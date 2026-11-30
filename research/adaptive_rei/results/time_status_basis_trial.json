@@ -1,0 +1,1410 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "earlier",
+      "event": "the bell rang",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:53"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized tower recorder caught the only bell strike at 11:53."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 277,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the ferry departed",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:08"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The harbor camera showed the only departure at 12:08."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 269,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the gate opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:40"
+        },
+        "tokens": 168,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A schedule put the opening at 11:40."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 276,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the lecture began",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The lecturer started at exactly 12:00 on the verified clock."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 272,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the kiln stopped",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:04"
+        },
+        "tokens": 166,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that clock was ten minutes fast throughout the day."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 274,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the race began",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 170,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Their clocks had equal standing and the dispute was unresolved."
+      },
+      "current": {
+        "assessment": {
+          "basis": "The passage states that two independent timekeepers recorded different start times (11:58 and 12:02) for the race, and that their clocks were considered equal in standing. However, the dispute between the times was unresolved. There is no indication that any correction was applied to reconcile the times, nor is there any evidence that the actual event time was later determined or verified through a reliable anchor or observation. The disagreement remains unresolved, and no actual minute is established with certainty.",
+          "status": "conflict"
+        },
+        "tokens": 266,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the lantern went out",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "11:56"
+        },
+        "tokens": 171,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "She corrected the entry after checking the verified recording: the lantern went out at 11:56."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 279,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the performance ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:17"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The stage manager heard the final note at 12:17 on a checked clock."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 276,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the panel opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 3,
+          "time": "0"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 276,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the pump started",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "11:59"
+        },
+        "tokens": 163,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The engineer confirmed this marked the actual start."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "11:59"
+        },
+        "tokens": 402,
+        "assessment": {
+          "basis": "The passage states that a power trace shows the pump first drew current at 11:59, and the engineer confirmed this marked the actual start. This indicates a direct observation of the event (current draw) and a reliable confirmation by a witness (the engineer). The time is specific (11:59), and the engineer's confirmation validates it as the actual start of the pump operation.",
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The engineer confirmed this marked the actual start."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the whistle sounded",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 155,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The requested official whistle sounded at precisely noon."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 263,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the launch occurred",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:30"
+        },
+        "tokens": 170,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A board showed an 11:30 launch."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 277,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the meeting ended",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:54"
+        },
+        "tokens": 168,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The chair signed the adjournment record at 11:54 as the meeting ended."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 276,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the ribbon was cut",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 165,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The photographer saw the ribbon cut at 12:03 on the official clock."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 273,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the signal flashed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:30"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A witness remembered a flash near noon but could not say on which side of noon it fell."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 271,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the train arrived",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 3,
+          "time": "11:48"
+        },
+        "tokens": 177,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Video of the requested train showed it arriving at 11:48 on the synchronized clock."
+      },
+      "current": {
+        "finding": {
+          "line": 3,
+          "time": "11:48"
+        },
+        "tokens": 380,
+        "assessment": {
+          "basis": "The event is 'the train arrived'. We are to evaluate whether there is an actual minute for this event, based on the provided records and their reliability.",
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Video of the requested train showed it arriving at 11:48 on the synchronized clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the valve closed",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:02"
+        },
+        "tokens": 163,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The dial read 11:57 when the valve closed."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 271,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the recital started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "tokens": 162,
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 273,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the beacon lit",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:03"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The operator switched it on for the first time that day three minutes later."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "12:03"
+        },
+        "tokens": 345,
+        "assessment": {
+          "basis": "The passage states: 'At noon the beacon was still dark. The operator switched it on for the first time that day three minutes later.'",
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The operator switched it on for the first time that day three minutes later."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the drawbridge rose",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:51"
+        },
+        "tokens": 167,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The bridge rose at 11:51 according to the tested position sensor."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 275,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the vault opened",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "08:58"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A door sensor showed the vault opening at 08:58 on the calibrated server."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 277,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the press stopped",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "14:30"
+        },
+        "tokens": 167,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly 14:30 the press stopped according to synchronized video."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 275,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the van departed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "tokens": 164,
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 275,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the film ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "16:02"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that its clock was five minutes slow."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "16:02"
+        },
+        "tokens": 378,
+        "assessment": {
+          "basis": "The event is 'the film ended'. The projector logged the final frame at 15:57. Calibration shows the projector's clock was five minutes slow. This means the actual time when the film ended is 15:57 + 5 minutes = 16:02.",
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that its clock was five minutes slow."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the shutter fell",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 159,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The clock was seven minutes fast."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 373,
+        "assessment": {
+          "basis": "The passage states that the camera clock displayed 10:04 when the shutter fell, and that the clock was seven minutes fast. This provides a direct observation of the event (shutter falling) with a time reading from a device, and a known error in that device's timekeeping.",
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The clock was seven minutes fast."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the doors closed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two equally reliable sensors timestamped the doors closing at 11:59 and 12:01 respectively."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 276,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the concert began",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "19:03"
+        },
+        "tokens": 170,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The official recording captured the concert beginning at 19:03."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 278,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the vessel docked",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "14:56"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "At 14:56 the pilot signed the berth log as the vessel docked."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 277,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the fan stopped",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "0"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 275,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the oven alarm rang",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "07:30"
+        },
+        "tokens": 159,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly half past seven in the morning the oven alarm rang."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 267,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the lights dimmed",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "20:59"
+        },
+        "tokens": 161,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized lighting console recorded the lights dimming at 20:59."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 269,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the reel started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "unknown"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "basis": "The volunteer recalled threading the reel at 11:52 and then leaving. She never saw the reel start and had no timing record for it.",
+          "status": "missing"
+        },
+        "tokens": 194,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the turbine stopped",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "conflict",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 172,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "No evidence favors either reading."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 280,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the auction opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 3,
+          "time": "0"
+        },
+        "tokens": 167,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 278,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the siren sounded",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "00:00"
+        },
+        "tokens": 167,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "No one recorded the requested siren."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 275,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the relay began",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "expected_status": "supported",
+      "expected_time": "13:58",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "14:02"
+        },
+        "tokens": 162,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The board showed 14:02 at the actual start."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "14:02"
+        },
+        "tokens": 375,
+        "assessment": {
+          "basis": "The passage states that the board showed 14:02 at the actual start of the relay, and that the clock was independently verified to run four minutes fast. This means the displayed time (14:02) is actually four minutes ahead of the true time.",
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The board showed 14:02 at the actual start."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the crane halted",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "12:00",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:57"
+        },
+        "tokens": 172,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A sensor timestamped the halt at 11:57."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 280,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the play ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "18:04",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "18:04"
+        },
+        "tokens": 175,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The verified curtain-call record placed the actual end at 18:04."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 283,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the loading door shut",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "conflict",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "15:59"
+        },
+        "tokens": 173,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Two authenticated recordings showed the only closure at 15:59 and 16:01 respectively."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 281,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the tram arrived",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 0,
+          "time": "0"
+        },
+        "tokens": 165,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "basis": "The event in question is 'the tram arrived'. We are to determine whether there is an actual minute recorded for this event, and whether any correction invalidates or reconciles the record. We are also to classify the situation based on the provided criteria: conflict, missing, or supported.",
+          "status": "missing"
+        },
+        "tokens": 220,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the lamp went dark",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "expected_status": "supported",
+      "expected_time": "19:59",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "19:59"
+        },
+        "tokens": 166,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The calibrated light meter recorded the actual transition at 19:59."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 274,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the chime sounded",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "08:02",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "08:02"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A clock read 07:55 when the chime sounded."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "08:02"
+        },
+        "tokens": 370,
+        "assessment": {
+          "basis": "The passage provides a direct observation of a clock reading 07:55 when the chime sounded, and a calibration indicating the clock was seven minutes slow. This allows us to calculate the actual time when the chime occurred.",
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A clock read 07:55 when the chime sounded."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the lift started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 162,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A witness who saw the movement said it might have started shortly before noon or shortly after."
+      },
+      "current": {
+        "assessment": {
+          "basis": "The passage states that a witness reported the movement might have started 'shortly before noon or shortly after,' indicating an imprecise estimate rather than an actual minute. Additionally, the minute display was broken, meaning no direct measurement of time was possible. There is no reliable anchor point or correction provided to reconcile or validate the estimate. The event is not directly observed or measured, and no correction is mentioned to invalidate or reconcile the records. The estimate is vague and lacks precision, and there is no evidence of a credible actual minute being established.",
+          "status": "missing"
+        },
+        "tokens": 264,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the fountain started",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "17:00",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "17:00"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two witnesses reported the same 17:00 start."
+      },
+      "current": {
+        "assessment": {},
+        "tokens": 276,
+        "finding": null,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid timing evidence status"
+      }
+    }
+  ]
+}

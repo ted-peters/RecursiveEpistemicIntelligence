@@ -25,3 +25,35 @@ class SharedEventTimeTests(unittest.TestCase):
         for minute, line in (("24:09", 1), ("13:75", 1), ("11:59", 3), ("12:00", True), ("unknown", 1)):
             with self.subTest(minute=minute, line=line):
                 self.assertIn("error", self.run_finding(minute, line))
+
+    def test_unresolved_evidence_skips_timestamp_estimation(self):
+        for status in ("missing", "conflict"):
+            with self.subTest(status=status), patch("shared_event_time.predict",
+                    return_value=({"status": status}, 12)) as calls:
+                result = read_event_time("", "", "the cart moved", "noon", "Two records disagree.", assess_evidence=True)
+                self.assertEqual(result["answers"], ["uncertain", "uncertain"])
+                self.assertEqual(result["assessment"]["status"], status)
+                calls.assert_called_once()
+
+    def test_supported_event_uses_original_reader_and_counts_both_calls(self):
+        with patch("shared_event_time.predict", side_effect=[
+                ({"status": "supported"}, 10), ({"time": "12:01", "line": 1}, 11)]):
+            result = read_event_time("", "", "the cart moved", "noon", "It moved at 12:01.", assess_evidence=True)
+            self.assertEqual(result["answers"], ["no", "yes"])
+            self.assertEqual(result["tokens"], 21)
+
+    def test_invalid_status_is_a_scored_error(self):
+        with patch("shared_event_time.predict", return_value=({}, 8)) as calls:
+            result = read_event_time("", "", "the cart moved", "noon", "No timestamp.", assess_evidence=True)
+            self.assertIn("error", result)
+            calls.assert_called_once()
+
+    def test_rival_minutes_can_block_estimation(self):
+        with patch("shared_event_time.predict", side_effect=[
+                ({"status": "supported"}, 7), ({"comparison": "unresolved"}, 9)]) as calls:
+            result = read_event_time("", "", "the cart moved", "noon",
+                                     "Two clocks record 11:59 and 12:01.", assess_evidence=True)
+            self.assertEqual(result["evidence_status"], "conflict")
+            self.assertEqual(result["answers"], ["uncertain", "uncertain"])
+            self.assertEqual(result["tokens"], 16)
+            self.assertEqual(calls.call_count, 2)
