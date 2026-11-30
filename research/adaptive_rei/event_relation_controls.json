@@ -1,0 +1,6 @@
+[
+ ["Did the alarm sound during the test?", "An email predicted a successful test. The technician recovered the recording.", "The entire recording captures a loud alarm at the test time.", "The entire recording captures the test announcements but no alarm at any point.", "yes", "no"],
+ ["Was the painting hung before opening?", "The opening checklist was filled in the night before. The supervisor inspected a file for the gallery.", "The file contains a timestamped image of the painting hanging before opening.", "The file contains an instruction to hang it before opening, with no account of completion.", "yes", "uncertain"],
+ ["Did the noon shipment include glassware?", "A clerk expected glassware. The warehouse manager checked the unpacking video.", "The video covers every item in the shipment and shows only towels.", "The video stops before the final crate is opened and the earlier crates contain towels.", "no", "uncertain"],
+ ["Was the outdoor screen running at sunset?", "An old roster marked the screen as running. An engineer obtained the electrical log for the correct screen.", "The log shows power was disconnected throughout sunset.", "The log has no readings for the entire sunset period.", "no", "uncertain"]
+]

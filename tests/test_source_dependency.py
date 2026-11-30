@@ -34,3 +34,20 @@ class SourceDependencyTests(unittest.TestCase):
         copy = dict(line=2, kind="copy", parent=1, usable=True, direction="yes")
         self.assertEqual(resolve([root, copy], ["source", "copy"])["answer"], "uncertain")
         self.assertEqual(resolve([dict(root, direction="no"), copy], ["source", "copy"])["answer"], "no")
+
+    def test_reliable_record_can_contradict_event(self):
+        from source_dependency import decide
+        data = dict(sources=[dict(line=1, kind="original", parent=0, usable=True,
+                                  relation="contradicts_claim")])
+        with patch("source_dependency.predict", return_value=(data, 15)):
+            result = decide("", "", "Did the lift run? The video shows it under repair.", event_relation=True)
+        self.assertEqual(result["answer"], "no")
+        self.assertEqual(result["graph"], data)
+
+    def test_missing_record_does_not_vote_no(self):
+        from source_dependency import decide
+        data = dict(sources=[dict(line=1, kind="original", parent=0, usable=True,
+                                  relation="does_not_settle")])
+        with patch("source_dependency.predict", return_value=(data, 10)):
+            result = decide("", "", "Was the gate shut? The footage is missing.", event_relation=True)
+        self.assertEqual(result["answer"], "uncertain")

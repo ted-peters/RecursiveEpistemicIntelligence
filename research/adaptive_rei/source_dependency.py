@@ -49,7 +49,18 @@ def resolve(sources, lines):
     return asdict(evaluate(claims)[final])
 
 
-def decide(url, model, text):
+RELATIONS = {"supports_claim": "yes", "contradicts_claim": "no", "does_not_settle": "unknown"}
+DIRECTION_PROMPT = """Use relation instead of direction. It refers to the event in the question,
+not to whether a document exists or is authentic. Cite the line giving the content of the
+observation, rather than the line merely introducing a document. Read both together if needed.
+Ask: assuming this source were accurate, would the answer be yes, no, or still unknown?
+Supports_claim means yes, contradicts_claim means no, does_not_settle means unknown.
+A record that was retrieved and what that same record shows are one source, not a parent
+and copy. Missing footage, permission and planned activity do not establish the outcome.
+Check usability separately, using the complete passage."""
+
+
+def decide(url, model, text, *, event_relation=False):
     question, sep, passage = text.partition("?")
     if not sep or not passage.strip():
         raise ValueError("Supply a question and passage")
@@ -58,17 +69,25 @@ def decide(url, model, text):
               "kind": {"type": "string", "enum": ["original", "copy"]},
               "parent": {"type": "integer", "minimum": 0}, "usable": {"type": "boolean"},
               "direction": {"type": "string", "enum": ["yes", "no", "unknown"]}}
+    prompt = PROMPT
+    if event_relation:
+        del fields["direction"]
+        fields["relation"] = {"type": "string", "enum": list(RELATIONS)}
+        prompt = PROMPT.replace("direction (yes/no/unknown)", "relation to the event") + "\n" + DIRECTION_PROMPT
     node = dict(type="object", properties=fields, required=list(fields), additionalProperties=False)
     schema = dict(type="object", properties={
                   "sources": {"type": "array", "maxItems": len(lines), "items": node}}, required=["sources"],
                   additionalProperties=False)
     numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(lines, 1))
-    graph, tokens = predict(url, model, PROMPT, question + "?\n" + numbered,
+    graph, tokens = predict(url, model, prompt, question + "?\n" + numbered,
                             max_tokens=768, output_format=schema)
     try:
         if not isinstance(graph.get("sources"), list):
             raise ValueError("Missing source list")
-        verdict = resolve(graph["sources"], lines)
+        sources = graph["sources"]
+        if event_relation:
+            sources = [dict(src, direction=RELATIONS[src["relation"]]) for src in sources]
+        verdict = resolve(sources, lines)
     except (KeyError, TypeError, ValueError) as error:
         verdict = dict(answer=None, error=str(error))
     return dict(**verdict, graph=graph, lines=lines, tokens=tokens)
