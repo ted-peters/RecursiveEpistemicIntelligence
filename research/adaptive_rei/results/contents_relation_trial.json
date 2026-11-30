@@ -1,0 +1,805 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "prior",
+      "container": "tin",
+      "expected": "occupied",
+      "line": 1,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At noon the clerk opened the tin and saw three marbles.",
+          "state": "occupied"
+        },
+        "tokens": 177
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At noon the clerk opened the tin and saw three marbles.",
+          "state": "occupied"
+        },
+        "tokens": 383,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At noon the clerk opened the tin and saw three marbles."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "drawer",
+      "expected": "occupied",
+      "line": 2,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "Two buttons rolled out of it onto the table.",
+          "state": "occupied"
+        },
+        "tokens": 171
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "Two buttons rolled out of it onto the table.",
+          "state": "occupied"
+        },
+        "tokens": 374,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "Two buttons rolled out of it onto the table."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "basket",
+      "expected": "empty",
+      "line": 2,
+      "before": {
+        "state": null,
+        "empty": null,
+        "contains_anything": null,
+        "error": "Missing exact observation",
+        "extraction": {
+          "quote": "The attendant inspected its entire interior and confirmed that there was nothing inside.",
+          "state": "empty"
+        },
+        "tokens": 177
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "The attendant inspected its entire interior and confirmed that there was nothing inside.",
+          "state": "empty"
+        },
+        "tokens": 382,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At closing the attendant inspected its entire interior and confirmed that there was nothing inside."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "carton",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A label on the carton listed four plates.",
+          "state": "unknown"
+        },
+        "tokens": 185
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A label on the carton listed four plates.",
+          "state": "unknown"
+        },
+        "tokens": 185
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "chest",
+      "expected": "occupied",
+      "line": 1,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At noon the keeper opened the chest and counted one scarf inside.",
+          "state": "occupied"
+        },
+        "tokens": 177
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At noon the keeper opened the chest and counted one scarf inside.",
+          "state": "occupied"
+        },
+        "tokens": 382,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At noon the keeper opened the chest and counted one scarf inside."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "pail",
+      "expected": "empty",
+      "line": 1,
+      "before": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "At dusk the inspector looked inside the pail and verified it was completely empty.",
+          "state": "empty"
+        },
+        "tokens": 178
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At dusk the inspector looked inside the pail and verified it was completely empty.",
+          "state": "empty"
+        },
+        "tokens": 375,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At dusk the inspector looked inside the pail and verified it was completely empty."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "case",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At opening a porter saw two medals inside a case.",
+          "state": "occupied"
+        },
+        "tokens": 178
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At opening a porter saw two medals inside a case.",
+          "state": "occupied"
+        },
+        "tokens": 388,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At opening a porter saw two medals inside a case."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "locker",
+      "expected": "occupied",
+      "line": 1,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "A morning roster had labeled the locker vacant.",
+          "state": "occupied"
+        },
+        "tokens": 165
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "A morning roster had labeled the locker vacant.",
+          "state": "occupied"
+        },
+        "tokens": 359,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At closing the caretaker unlocked the locker and lifted out a wool hat."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "crate",
+      "expected": "empty",
+      "line": 1,
+      "before": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "verified there was nothing inside",
+          "state": "empty"
+        },
+        "tokens": 162
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "verified there was nothing inside",
+          "state": "empty"
+        },
+        "tokens": 358,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At dawn the packer opened the crate and verified there was nothing inside."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "satchel",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A packing slip called for a compass in the satchel.",
+          "state": "unknown"
+        },
+        "tokens": 181
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A packing slip called for a compass in the satchel.",
+          "state": "unknown"
+        },
+        "tokens": 181
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "trunk",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "At opening a porter reported finding boots in the trunk. On checking the tag he corrected himself: the boots were in a different trunk. The requested trunk was never opened.",
+          "state": "empty"
+        },
+        "tokens": 199
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At opening a porter reported finding boots in the trunk. On checking the tag he corrected himself: the boots were in a different trunk. The requested trunk was never opened.",
+          "state": "empty"
+        },
+        "tokens": 402,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At opening a porter reported finding boots in the trunk."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "cabinet",
+      "expected": "occupied",
+      "line": 1,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dusk the owner saw two keys hanging inside the cabinet.",
+          "state": "occupied"
+        },
+        "tokens": 171
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dusk the owner saw two keys hanging inside the cabinet.",
+          "state": "occupied"
+        },
+        "tokens": 368,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At dusk the owner saw two keys hanging inside the cabinet."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "hamper",
+      "expected": "empty",
+      "line": 2,
+      "before": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "it was bare",
+          "state": "empty"
+        },
+        "tokens": 169
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "it was bare",
+          "state": "empty"
+        },
+        "tokens": 372,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At noon the attendant tipped it over and examined its entire interior: it was bare."
+        }
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "box",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "One inspector opened the box and reported seeing a coin. Another inspector looking into the same box at the same moment reported that it was completely empty.",
+          "state": "unknown"
+        },
+        "tokens": 198
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "One inspector opened the box and reported seeing a coin. Another inspector looking into the same box at the same moment reported that it was completely empty.",
+          "state": "unknown"
+        },
+        "tokens": 198
+      }
+    },
+    {
+      "suite": "prior",
+      "container": "bucket",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dawn the caretaker saw a stone resting beside the bucket. She did not look inside it.",
+          "state": "occupied"
+        },
+        "tokens": 177
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At dawn the caretaker saw a stone resting beside the bucket. She did not look inside it.",
+          "state": "occupied"
+        },
+        "tokens": 371,
+        "verification": {
+          "line": 0,
+          "relation": "outside_only",
+          "supported": false,
+          "quote": ""
+        }
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "caddy",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "occupied",
+        "extraction": {
+          "quote": "At dawn a brush hung beside the caddy. Its lid stayed shut. No one checked inside.",
+          "state": "occupied"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At dawn a brush hung beside the caddy. Its lid stayed shut. No one checked inside.",
+          "state": "occupied"
+        },
+        "tokens": 361,
+        "verification": {
+          "line": 0,
+          "relation": "outside_only",
+          "supported": false,
+          "quote": ""
+        }
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "urn",
+      "expected": "occupied",
+      "line": 1,
+      "before": {
+        "state": "occupied",
+        "extraction": {
+          "quote": "The tag marked it empty",
+          "state": "occupied"
+        }
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "The tag marked it empty",
+          "state": "occupied"
+        },
+        "tokens": 355,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At dawn a curator opened the urn and retrieved a bead from its interior."
+        }
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "valise",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "unknown",
+        "extraction": {
+          "quote": "A clerk claimed he saw gloves inside the valise at closing.",
+          "state": "unknown"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A clerk claimed he saw gloves inside the valise at closing.",
+          "state": "unknown"
+        },
+        "tokens": 179
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "vat",
+      "expected": "empty",
+      "line": 1,
+      "before": {
+        "state": "empty",
+        "extraction": {
+          "quote": "At opening the inspector examined the entire interior of the vat and found it completely bare.",
+          "state": "empty"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At opening the inspector examined the entire interior of the vat and found it completely bare.",
+          "state": "empty"
+        },
+        "tokens": 368,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At opening the inspector examined the entire interior of the vat and found it completely bare."
+        }
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "carrier",
+      "expected": "empty",
+      "line": 2,
+      "before": {
+        "state": "empty",
+        "extraction": {
+          "quote": "At noon the packer opened the carrier and found nothing inside.",
+          "state": "empty"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At noon the packer opened the carrier and found nothing inside.",
+          "state": "empty"
+        },
+        "tokens": 375,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At noon the packer opened the carrier and found nothing inside."
+        }
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "coffer",
+      "expected": "occupied",
+      "line": 2,
+      "before": {
+        "state": "occupied",
+        "extraction": {
+          "quote": "At dusk its owner unlocked the coffer and counted two rings inside.",
+          "state": "occupied"
+        }
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dusk its owner unlocked the coffer and counted two rings inside.",
+          "state": "occupied"
+        },
+        "tokens": 361,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At dusk its owner unlocked the coffer and counted two rings inside."
+        }
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "barrel",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "unknown",
+        "extraction": {
+          "quote": "At noon one witness inspected the barrel and reported it empty. A second witness inspected the same barrel at the same moment and reported a ball inside.",
+          "state": "unknown"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At noon one witness inspected the barrel and reported it empty. A second witness inspected the same barrel at the same moment and reported a ball inside.",
+          "state": "unknown"
+        },
+        "tokens": 195
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "cupboard",
+      "expected": "occupied",
+      "line": 2,
+      "before": {
+        "state": "occupied",
+        "extraction": {
+          "quote": "When she opened the cupboard at sunset she saw folded towels inside.",
+          "state": "occupied"
+        }
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "When she opened the cupboard at sunset she saw folded towels inside.",
+          "state": "occupied"
+        },
+        "tokens": 364,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "When she opened the cupboard at sunset she saw folded towels inside."
+        }
+      }
+    },
+    {
+      "suite": "confirmation",
+      "container": "hutch",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "occupied",
+        "extraction": {
+          "quote": "At noon the steward found a saucer leaning against the outside of the hutch.",
+          "state": "occupied"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "At noon the steward found a saucer leaning against the outside of the hutch.",
+          "state": "occupied"
+        },
+        "tokens": 369,
+        "verification": {
+          "line": 1,
+          "relation": "outside_only",
+          "supported": false,
+          "quote": "At noon the steward found a saucer leaning against the outside of the hutch."
+        }
+      }
+    },
+    {
+      "suite": "confirmation",
+      "container": "drum",
+      "expected": "occupied",
+      "line": 1,
+      "before": {
+        "state": "occupied",
+        "extraction": {
+          "quote": "At dawn the inspector lifted the lid of the drum and saw a coil of rope within it.",
+          "state": "occupied"
+        }
+      },
+      "after": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dawn the inspector lifted the lid of the drum and saw a coil of rope within it.",
+          "state": "occupied"
+        },
+        "tokens": 383,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": true,
+          "quote": "At dawn the inspector lifted the lid of the drum and saw a coil of rope within it."
+        }
+      }
+    },
+    {
+      "suite": "confirmation",
+      "container": "keepsake box",
+      "expected": "empty",
+      "line": 2,
+      "before": {
+        "state": "empty",
+        "extraction": {
+          "quote": "It contained nothing.",
+          "state": "empty"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "It contained nothing.",
+          "state": "empty"
+        },
+        "tokens": 366,
+        "verification": {
+          "line": 2,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "It contained nothing."
+        }
+      }
+    },
+    {
+      "suite": "confirmation",
+      "container": "bin",
+      "expected": "unknown",
+      "line": 0,
+      "before": {
+        "state": "empty",
+        "extraction": {
+          "quote": "the towel was inside another bin",
+          "state": "empty"
+        }
+      },
+      "after": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "the towel was inside another bin",
+          "state": "empty"
+        },
+        "tokens": 387,
+        "verification": {
+          "line": 1,
+          "relation": "inside_item",
+          "supported": false,
+          "quote": "At closing a worker said she found a towel inside the requested bin."
+        }
+      }
+    }
+  ]
+}

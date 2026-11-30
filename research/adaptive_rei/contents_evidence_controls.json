@@ -1,0 +1,10 @@
+[
+ ["caddy","at dawn","At dawn a brush hung beside the caddy. Its lid stayed shut. No one checked inside.","unknown",0],
+ ["urn","at dawn","At dawn a curator opened the urn and retrieved a bead from its interior. The tag marked it empty but was printed last month.","occupied",1],
+ ["valise","at closing","A clerk claimed he saw gloves inside the valise at closing. He later identified the valise he opened as someone else's. The requested valise remained sealed.","unknown",0],
+ ["vat","at opening","At opening the inspector examined the entire interior of the vat and found it completely bare. Later a worker poured water into it.","empty",1],
+ ["carrier","at noon","A shipping label listed a mug in the carrier. At noon the packer opened the carrier and found nothing inside. The label was prepared before packing.","empty",2],
+ ["coffer","at dusk","A draft manifest called the coffer empty. At dusk its owner unlocked the coffer and counted two rings inside.","occupied",2],
+ ["barrel","at noon","At noon one witness inspected the barrel and reported it empty. A second witness inspected the same barrel at the same moment and reported a ball inside. Neither account could be checked.","unknown",0],
+ ["cupboard","at sunset","The caretaker found a key on top of the cupboard at sunset. When she opened the cupboard at sunset she saw folded towels inside.","occupied",2]
+]
