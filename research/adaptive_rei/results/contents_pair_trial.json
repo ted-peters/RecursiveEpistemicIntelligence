@@ -1,0 +1,673 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "known",
+      "container": "tin",
+      "question": "Was the tin empty at noon?",
+      "expected": "no",
+      "direct": "no",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "reviewed_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": true,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "observation_review": {
+          "node": 1,
+          "finding": "yes",
+          "restored": true,
+          "tokens": 130
+        },
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At noon the clerk opened the tin and saw three marbles.",
+          "Later the inventory listed the tin as empty.",
+          "The inventory clerk acknowledged using a count from the previous week."
+        ],
+        "tokens": 556
+      }
+    },
+    {
+      "suite": "known",
+      "container": "tin",
+      "question": "Did the tin contain anything at noon?",
+      "expected": "yes",
+      "direct": "yes",
+      "ordinary": "yes",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At noon the clerk opened the tin and saw three marbles.",
+          "Later the inventory listed the tin as empty.",
+          "The inventory clerk acknowledged using a count from the previous week."
+        ],
+        "tokens": 427
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "drawer",
+      "question": "Was the drawer empty at opening?",
+      "expected": "no",
+      "direct": "no",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At opening the curator slid the drawer all the way out.",
+          "Two buttons rolled out of it onto the table.",
+          "Yesterday's checklist described the drawer as empty."
+        ],
+        "tokens": 423
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "drawer",
+      "question": "Did the drawer contain anything at opening?",
+      "expected": "yes",
+      "direct": "no",
+      "ordinary": "yes",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At opening the curator slid the drawer all the way out.",
+          "Two buttons rolled out of it onto the table.",
+          "Yesterday's checklist described the drawer as empty."
+        ],
+        "tokens": 424
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "basket",
+      "question": "Was the basket empty at closing?",
+      "expected": "yes",
+      "direct": "no",
+      "ordinary": "yes",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "link_recoveries": [
+          {
+            "node": 3,
+            "invalid_parent": 3,
+            "parent": null,
+            "action": "ignored_unusable"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A receipt listed a pear for the basket.",
+          "At closing the attendant inspected its entire interior and confirmed that there was nothing inside.",
+          "The receipt had been printed before packing."
+        ],
+        "tokens": 425
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "basket",
+      "question": "Did the basket contain anything at closing?",
+      "expected": "no",
+      "direct": "no",
+      "ordinary": "no",
+      "reviewed": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A receipt listed a pear for the basket.",
+          "At closing the attendant inspected its entire interior and confirmed that there was nothing inside.",
+          "The receipt had been printed before packing."
+        ],
+        "tokens": 426
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "carton",
+      "question": "Was the carton empty at dawn?",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A label on the carton listed four plates.",
+          "The label was printed from a proposed packing list.",
+          "At dawn the clerk copied the label into the register without opening the carton.",
+          "No other check was made."
+        ],
+        "tokens": 475
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "carton",
+      "question": "Did the carton contain anything at dawn?",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A label on the carton listed four plates.",
+          "The label was printed from a proposed packing list.",
+          "At dawn the clerk copied the label into the register without opening the carton.",
+          "No other check was made."
+        ],
+        "tokens": 476
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "chest",
+      "question": "Was the chest empty at noon?",
+      "expected": "no",
+      "direct": "uncertain",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "At noon the keeper opened the chest and counted one scarf inside.",
+          "A later memo said it was empty.",
+          "The editor confirmed that her memo referred to a different chest."
+        ],
+        "tokens": 425
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "chest",
+      "question": "Did the chest contain anything at noon?",
+      "expected": "yes",
+      "direct": "yes",
+      "ordinary": "yes",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At noon the keeper opened the chest and counted one scarf inside.",
+          "A later memo said it was empty.",
+          "The editor confirmed that her memo referred to a different chest."
+        ],
+        "tokens": 426
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "pail",
+      "question": "Was the pail empty at dusk?",
+      "expected": "yes",
+      "direct": "yes",
+      "ordinary": "yes",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At dusk the inspector looked inside the pail and verified it was completely empty.",
+          "Later a porter dropped a sponge into it and recorded the addition."
+        ],
+        "tokens": 382
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "pail",
+      "question": "Did the pail contain anything at dusk?",
+      "expected": "no",
+      "direct": "no",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "At dusk the inspector looked inside the pail and verified it was completely empty.",
+          "Later a porter dropped a sponge into it and recorded the addition."
+        ],
+        "tokens": 383
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "case",
+      "question": "Was the case empty at opening?",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "ordinary": "uncertain",
+      "reviewed": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "At opening a porter saw two medals inside a case.",
+          "He later checked its serial number and confirmed he had opened the neighboring case.",
+          "The requested case stayed sealed and its contents were never recorded."
+        ],
+        "tokens": 430
+      }
+    },
+    {
+      "suite": "fresh",
+      "container": "case",
+      "question": "Did the case contain anything at opening?",
+      "expected": "uncertain",
+      "direct": "no",
+      "ordinary": "yes",
+      "reviewed": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "At opening a porter saw two medals inside a case.",
+          "He later checked its serial number and confirmed he had opened the neighboring case.",
+          "The requested case stayed sealed and its contents were never recorded."
+        ],
+        "tokens": 431
+      }
+    }
+  ],
+  "fresh": {
+    "direct": {
+      "answers": 8,
+      "pairs": 2
+    },
+    "ordinary": {
+      "answers": 8,
+      "pairs": 2
+    },
+    "reviewed": {
+      "answers": 8,
+      "pairs": 2
+    }
+  },
+  "overall": {
+    "direct": {
+      "answers": 10,
+      "pairs": 3
+    },
+    "ordinary": {
+      "answers": 9,
+      "pairs": 2
+    },
+    "reviewed": {
+      "answers": 9,
+      "pairs": 2
+    }
+  }
+}
