@@ -498,11 +498,16 @@ if __name__ == "__main__":
     modes.add_argument("--evidence-link-audit", metavar="QUESTION",
                        help="Audit whether the cited observation applies to the question.")
     modes.add_argument("--source-dispute-review", metavar="QUESTION", help="Review surviving evidence after a source challenge.")
+    modes.add_argument("--source-dependencies", metavar="QUESTION", help="Extract and evaluate source dependencies.")
     args = parser.parse_args()
     try:
         cases = {"original": CASES, "fresh": FRESH_CASES, "chain": [(CHAIN_CASE, "uncertain")],
                  "all": CASES + FRESH_CASES + [(CHAIN_CASE, "uncertain")] + REGRESSION_CASES}[args.suite]
         url = args.url.rstrip("/")
+        if args.source_dependencies is not None:
+            from source_dependency import decide
+            print(json.dumps(decide(url, args.model, args.source_dependencies)))
+            raise SystemExit(0)
         if args.source_dispute_review is not None:
             from source_dispute_review import decide_reviewed
             print(json.dumps(decide_reviewed(url, args.model, args.source_dispute_review)))
