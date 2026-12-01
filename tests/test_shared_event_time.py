@@ -159,3 +159,27 @@ class SharedEventTimeTests(unittest.TestCase):
         from clock_calibration import repair_condition
         self.assertIsNone(repair_condition(["The repair took place before the bell sounded."],
                                            "the gate closed", "09:03"))
+
+    def test_note_needs_a_distinct_sequence_statement(self):
+        from clock_calibration import note_order
+        base = ["The clock read 09:02.", "It was five minutes fast until reset."]
+        self.assertIsNone(note_order(base, 2, "09:02"))
+        accurate = "When the bell rang, its clock was already back on reference time."
+        late = "At the sound, it was still awaiting the reset."
+        self.assertEqual(note_order(base + [accurate], 2, "09:02"), ("accurate", 3))
+        self.assertEqual(note_order(base + [late], 2, "09:02"), ("offset_active", 3))
+        self.assertIsNone(note_order(base + [accurate, late], 2, "09:02"))
+        self.assertIsNone(note_order(base + ["The note concerned a different clock.", late], 2, "09:02"))
+        self.assertIsNone(note_order(base + ["When the bell rang it was not already back on reference time."], 2, "09:02"))
+
+    def test_completion_matches_the_event_and_clock(self):
+        from clock_calibration import note_order
+        base = ["The press clock showed 14:01.", "It was four minutes fast until repair."]
+        for progress, expected in (("finished", "accurate"), ("not begun", "offset_active"),
+                                   ("begun but not finished", "indeterminate")):
+            note = f"The technician had {progress} synchronizing the press clock by the time the press halted."
+            with self.subTest(progress=progress):
+                self.assertEqual(note_order(base + [note], 2, "14:01", "the press halted"), (expected, 3))
+                self.assertIsNone(note_order(base + [note.replace("press clock", "pump clock")],
+                                             2, "14:01", "the press halted"))
+                self.assertIsNone(note_order(base + [note], 2, "14:01", "the press started"))
