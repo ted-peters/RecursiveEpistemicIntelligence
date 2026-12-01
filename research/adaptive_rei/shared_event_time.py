@@ -82,7 +82,7 @@ def explicit_rivalry(lines, event, boundary):
 
 
 def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False,
-                    compare_observations=False, calibrate=False, repair_order=False, read_note=False, test_candidates=False):
+                    compare_observations=False, calibrate=False, repair_order=False, read_note=False, test_candidates=False, action_order=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
@@ -91,6 +91,7 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     context = f"Event: {event}\n{numbered}"
     trace = {}
     assessment_tokens = 0
+    test_candidates = test_candidates or action_order
     read_note = read_note or test_candidates
     repair_order = repair_order or read_note
     calibrate = calibrate or repair_order
@@ -142,7 +143,7 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
         observed = re.sub(r"\bcutoff[^.!?\n]{0,40}?\b(?:was|is|at) " + re.escape(boundary)
                           + r"(?=[.!?]|$)", "cutoff", passage, flags=re.I)
         readings, _ = observation_minutes(event, observed)
-        checked, cost = clock_candidates(url, model, context, lines, readings, boundary)
+        checked, cost = clock_candidates(url, model, context, lines, readings, boundary, action_order=action_order)
         assessment_tokens += cost
         if checked is not None:
             return dict(checked, tokens=assessment_tokens, evidence_status=trace.get("evidence_status"))
@@ -181,6 +182,7 @@ if __name__ == "__main__":
     parser.add_argument("--repair-order", action="store_true", help="Assess which calibration applied at the event")
     parser.add_argument("--read-note", action="store_true", help="Read separately described repair chronology")
     parser.add_argument("--test-candidates", action="store_true", help="Test repaired and unrepaired clock hypotheses")
+    parser.add_argument("--action-order", action="store_true", help="Look for the action linking event and repair")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))
