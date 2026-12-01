@@ -1,0 +1,650 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "scores": {
+    "direct": {
+      "exact": 6,
+      "complete_groups": 0,
+      "by_condition": {
+        "offset_active": 2,
+        "accurate": 4,
+        "indeterminate": 0
+      },
+      "tokens": 1458
+    },
+    "previous": {
+      "exact": 5,
+      "complete_groups": 0,
+      "by_condition": {
+        "offset_active": 2,
+        "accurate": 3,
+        "indeterminate": 0
+      },
+      "tokens": 4201
+    },
+    "notes": {
+      "exact": 5,
+      "complete_groups": 0,
+      "by_condition": {
+        "offset_active": 2,
+        "accurate": 3,
+        "indeterminate": 0
+      },
+      "tokens": 4200
+    }
+  },
+  "rows": [
+    {
+      "group": "1",
+      "event": "press stopped",
+      "expected": "08:56",
+      "condition": "offset_active",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "09:03"
+          },
+          "tokens": 115
+        },
+        "previous": {
+          "finding": {
+            "line": 1,
+            "time": "09:03"
+          },
+          "tokens": 346,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Mara copied 09:03 from the shop clock when the press stopped."
+        },
+        "notes": {
+          "finding": {
+            "line": 1,
+            "time": "09:03"
+          },
+          "tokens": 346,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Mara copied 09:03 from the shop clock when the press stopped."
+        }
+      }
+    },
+    {
+      "group": "1",
+      "event": "press stopped",
+      "expected": "09:03",
+      "condition": "accurate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "09:03"
+          },
+          "tokens": 119
+        },
+        "previous": {
+          "finding": {
+            "line": 3,
+            "time": "09:03"
+          },
+          "tokens": 356,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Mara glanced up and entered 09:03 in the log."
+        },
+        "notes": {
+          "finding": {
+            "line": 3,
+            "time": "09:03"
+          },
+          "tokens": 356,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Mara glanced up and entered 09:03 in the log."
+        }
+      }
+    },
+    {
+      "group": "1",
+      "event": "press stopped",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "09:03"
+          },
+          "tokens": 127
+        },
+        "previous": {
+          "finding": {
+            "line": 2,
+            "time": "09:00"
+          },
+          "tokens": 370,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "A separate job card says the mechanic corrected that clock\u2019s seven-minute lead the same day."
+        },
+        "notes": {
+          "finding": {
+            "line": 2,
+            "time": "09:00"
+          },
+          "tokens": 370,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "A separate job card says the mechanic corrected that clock\u2019s seven-minute lead the same day."
+        }
+      }
+    },
+    {
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "14:34",
+      "condition": "offset_active",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "14:34"
+          },
+          "tokens": 117
+        },
+        "previous": {
+          "finding": {
+            "time": "14:34",
+            "line": 2
+          },
+          "tokens": 314,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "calibration": {
+            "reading": "14:28",
+            "correction_minutes": 6,
+            "line": 2,
+            "time": "14:34"
+          },
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "A passenger pointed out that it was six minutes slow, and the gatekeeper fetched a ladder and put it right."
+        },
+        "notes": {
+          "finding": {
+            "time": "14:34",
+            "line": 2
+          },
+          "tokens": 313,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "calibration": {
+            "reading": "14:28",
+            "correction_minutes": 6,
+            "line": 2,
+            "time": "14:34"
+          },
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "A passenger pointed out that it was six minutes slow, and the gatekeeper fetched a ladder and put it right."
+        }
+      }
+    },
+    {
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "14:28",
+      "condition": "accurate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "14:28"
+          },
+          "tokens": 114
+        },
+        "previous": {
+          "finding": {
+            "line": 2,
+            "time": "14:28"
+          },
+          "tokens": 342,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "citation": "The clock showed 14:28 as the gate swung shut."
+        },
+        "notes": {
+          "finding": {
+            "line": 2,
+            "time": "14:28"
+          },
+          "tokens": 342,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "citation": "The clock showed 14:28 as the gate swung shut."
+        }
+      }
+    },
+    {
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "14:34"
+          },
+          "tokens": 119
+        },
+        "previous": {
+          "finding": {
+            "time": "14:34",
+            "line": 2
+          },
+          "tokens": 317,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "calibration": {
+            "reading": "14:28",
+            "correction_minutes": 6,
+            "line": 2,
+            "time": "14:34"
+          },
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "She also remembers correcting it that afternoon because it was six minutes slow, but she cannot recall which job she did first."
+        },
+        "notes": {
+          "finding": {
+            "time": "14:34",
+            "line": 2
+          },
+          "tokens": 317,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "calibration": {
+            "reading": "14:28",
+            "correction_minutes": 6,
+            "line": 2,
+            "time": "14:34"
+          },
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "She also remembers correcting it that afternoon because it was six minutes slow, but she cannot recall which job she did first."
+        }
+      }
+    },
+    {
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "17:58",
+      "condition": "offset_active",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "18:10"
+          },
+          "tokens": 121
+        },
+        "previous": {
+          "finding": {
+            "line": 1,
+            "time": "18:10"
+          },
+          "tokens": 358,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Hearing the choir strike its opening chord, Jules looked at the hall clock and saw 18:10."
+        },
+        "notes": {
+          "finding": {
+            "line": 1,
+            "time": "18:10"
+          },
+          "tokens": 358,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Hearing the choir strike its opening chord, Jules looked at the hall clock and saw 18:10."
+        }
+      }
+    },
+    {
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "18:10",
+      "condition": "accurate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "18:10"
+          },
+          "tokens": 121
+        },
+        "previous": {
+          "finding": {
+            "line": 3,
+            "time": "18:22"
+          },
+          "tokens": 359,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Once they were inside, the choir began rehearsal with the clock showing 18:10."
+        },
+        "notes": {
+          "finding": {
+            "line": 3,
+            "time": "18:22"
+          },
+          "tokens": 359,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Once they were inside, the choir began rehearsal with the clock showing 18:10."
+        }
+      }
+    },
+    {
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "18:10"
+          },
+          "tokens": 138
+        },
+        "previous": {
+          "finding": {
+            "line": 1,
+            "time": "18:10"
+          },
+          "tokens": 394,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "An audio diary opens with the choir beginning rehearsal and Jules reading the hall clock aloud as 18:10."
+        },
+        "notes": {
+          "finding": {
+            "line": 1,
+            "time": "18:10"
+          },
+          "tokens": 394,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "An audio diary opens with the choir beginning rehearsal and Jules reading the hall clock aloud as 18:10."
+        }
+      }
+    },
+    {
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "06:49",
+      "condition": "offset_active",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "06:49"
+          },
+          "tokens": 116
+        },
+        "previous": {
+          "finding": {
+            "time": "06:49",
+            "line": 2
+          },
+          "tokens": 311,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "calibration": {
+            "reading": "06:40",
+            "correction_minutes": 9,
+            "line": 2,
+            "time": "06:49"
+          },
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Only once the tray was cooling did she fix the clock, which was nine minutes slow."
+        },
+        "notes": {
+          "finding": {
+            "time": "06:49",
+            "line": 2
+          },
+          "tokens": 311,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "calibration": {
+            "reading": "06:40",
+            "correction_minutes": 9,
+            "line": 2,
+            "time": "06:49"
+          },
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "citation": "Only once the tray was cooling did she fix the clock, which was nine minutes slow."
+        }
+      }
+    },
+    {
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "06:40",
+      "condition": "accurate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "06:40"
+          },
+          "tokens": 122
+        },
+        "previous": {
+          "finding": {
+            "line": 2,
+            "time": "06:40"
+          },
+          "tokens": 358,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "citation": "She read 06:40 on its face as she lifted the tray out."
+        },
+        "notes": {
+          "finding": {
+            "line": 2,
+            "time": "06:40"
+          },
+          "tokens": 358,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "citation": "She read 06:40 on its face as she lifted the tray out."
+        }
+      }
+    },
+    {
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "modes": {
+        "direct": {
+          "finding": {
+            "time": "06:40"
+          },
+          "tokens": 129
+        },
+        "previous": {
+          "finding": {
+            "line": 1,
+            "time": "06:40"
+          },
+          "tokens": 376,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "citation": "The recipe sheet records 06:40 by the kitchen clock for the moment the first tray left the oven."
+        },
+        "notes": {
+          "finding": {
+            "line": 1,
+            "time": "06:40"
+          },
+          "tokens": 376,
+          "assessment": {
+            "status": "supported"
+          },
+          "filing_times": [],
+          "evidence_status": "supported",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "citation": "The recipe sheet records 06:40 by the kitchen clock for the moment the first tray left the oven."
+        }
+      }
+    }
+  ]
+}
