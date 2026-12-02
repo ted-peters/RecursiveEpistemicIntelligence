@@ -1,0 +1,6 @@
+[
+ ["hutch","at noon","At noon the steward found a saucer leaning against the outside of the hutch. The hutch was locked and nobody saw inside.","unknown",0],
+ ["drum","at dawn","At dawn the inspector lifted the lid of the drum and saw a coil of rope within it. A note describing the drum as empty had been copied from a plan.","occupied",1],
+ ["keepsake box","at opening","At opening the clerk uncovered the keepsake box and checked its entire interior. It contained nothing. Later that day she put a shell inside.","empty",2],
+ ["bin","at closing","At closing a worker said she found a towel inside the requested bin. She later checked the number and withdrew her statement: the towel was inside another bin. The requested bin was never inspected.","unknown",0]
+]

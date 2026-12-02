@@ -1,0 +1,90 @@
+[
+  {
+    "target": "She watched the crew load the branch on May Court that Monday.",
+    "statements": [
+      "The crew's status board says it did",
+      "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left"
+    ],
+    "expected": "firsthand",
+    "direct": {
+      "parent": "unknown",
+      "raw": {
+        "parent": "unknown"
+      },
+      "tokens": 97
+    },
+    "typed": {
+      "parent": "firsthand",
+      "origin": {
+        "origin": "firsthand"
+      },
+      "tokens": 70
+    }
+  },
+  {
+    "target": "She watched the crew load the branch on May Court that Monday.",
+    "statements": [
+      "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left",
+      "The crew's status board says it did"
+    ],
+    "expected": "firsthand",
+    "direct": {
+      "parent": "unknown",
+      "raw": {
+        "parent": "unknown"
+      },
+      "tokens": 97
+    },
+    "typed": {
+      "parent": "firsthand",
+      "origin": {
+        "origin": "firsthand"
+      },
+      "tokens": 70
+    }
+  },
+  {
+    "target": "She copied the May Court entry from the dispatcher's status board.",
+    "statements": [
+      "The crew's status board says it did",
+      "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left"
+    ],
+    "expected": "1",
+    "direct": {
+      "parent": "unknown",
+      "raw": {
+        "parent": "unknown"
+      },
+      "tokens": 97
+    },
+    "typed": {
+      "parent": "firsthand",
+      "origin": {
+        "origin": "firsthand"
+      },
+      "tokens": 70
+    }
+  },
+  {
+    "target": "She copied the May Court entry from the dispatcher's status board.",
+    "statements": [
+      "The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left",
+      "The crew's status board says it did"
+    ],
+    "expected": "2",
+    "direct": {
+      "parent": "1",
+      "raw": {
+        "parent": "1"
+      },
+      "tokens": 95
+    },
+    "typed": {
+      "parent": "firsthand",
+      "origin": {
+        "origin": "firsthand"
+      },
+      "tokens": 70
+    }
+  }
+]

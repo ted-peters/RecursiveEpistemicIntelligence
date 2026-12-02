@@ -1,0 +1,726 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          123
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Two staff members independently reviewed the uninterrupted noon footage of the locker interior. Both saw the blue umbrella hanging inside.",
+            "link": "The footage shows the blue umbrella hanging inside locker 8 at noon, directly addressing the presence of the umbrella in the specified locker at the specified time.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Both saw the blue umbrella hanging inside.",
+          "tokens": 321
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 1,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          130
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Two staff members independently reviewed the uninterrupted noon footage of the locker interior. Both saw an empty locker with a blue handle painted on its back wall.",
+            "link": "The footage shows a locker interior at noon, with a blue handle painted on the back wall, not present in the locker. This directly addresses the presence of a blue umbrella in locker 8 at noon.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Two staff members independently reviewed the uninterrupted noon footage of the locker interior.",
+          "tokens": 346
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          128
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The film shows apples in every carton.",
+            "link": "The film records the contents of each carton during the 9 a.m. delivery and shows apples in every one, indicating no carton contains pears.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The film shows apples in every carton.",
+          "tokens": 315
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          135
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The film shows pears in the last carton and apples in the others.",
+            "link": "The film records the contents of every carton during the 9 a.m. delivery, including the last carton, which contains pears.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The film shows pears in the last carton and apples in the others.",
+          "tokens": 326
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          127
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Exactly at three, an inspector tried the room's only public entrance during an unannounced visit.",
+            "link": "The inspector's attempt to enter the west reading room at 3 p.m. directly addresses whether the room was open to visitors at that time. The fact that she walked straight in indicates the door was accessible and the room was open to visitors.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Exactly at three, an inspector tried the room's only public entrance during an unannounced visit.",
+          "tokens": 343
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          127
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Exactly at three, an inspector tried the room's only public entrance during an unannounced visit.",
+            "link": "The inspector's direct observation of the door being locked and visitors being turned away at 3 p.m. directly addresses whether the west reading room was open to visitors at that time.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Exactly at three, an inspector tried the room's only public entrance during an unannounced visit.",
+          "tokens": 330
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          134
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Tuesday's complete service video shows the technician tuning exactly one piano.",
+            "link": "The video shows a technician tuning a piano on Tuesday, and the serial plate of the tuned piano is legible. The serial number matches the large piano, and the small piano is shown untouched throughout the continuous room recording.",
+            "line": 2,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Tuesday's complete service video shows the technician tuning exactly one piano.",
+          "tokens": 339
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          134
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "Tuesday's complete service video shows the technician tuning exactly one piano.",
+            "link": "The video shows a technician tuning one piano on Tuesday, and the serial number of that piano matches the small piano, while the large piano remains untouched throughout the continuous room recording.",
+            "line": 2,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "Tuesday's complete service video shows the technician tuning exactly one piano.",
+          "tokens": 330
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          133
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The scale camera clearly shows parcel 218 on its platform at four.",
+            "link": "The camera shows parcel 218 on the scale at 4 p.m., directly addressing whether Lin's parcel was on the scale at that time. The parcel number matches the one assigned to Lin, as confirmed by the signed entry.",
+            "line": 1,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The scale camera clearly shows parcel 218 on its platform at four.",
+          "tokens": 344
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The scale camera clearly shows parcel 218 on its platform at four.",
+            "link": "The camera shows the parcel on the scale at 4 p.m., directly addressing whether Lin's parcel was on the scale at that time. The parcel is identified by number 218, and the camera record is a direct visual observation of the scale at 4 p.m.",
+            "line": 1,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The scale camera clearly shows parcel 218 on its platform at four.",
+          "tokens": 359
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The donations officer's signed log says she received the atlas on Monday.",
+            "link": "The log entry is the primary record of the receipt of the atlas, directly stating the date of receipt as Monday.",
+            "line": 1,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The donations officer's signed log says she received the atlas on Monday.",
+          "tokens": 328
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          132
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The notebook identifies the logged date as the actual arrival date and describes the officer unpacking the atlas that Monday.",
+            "link": "The notebook is the original source of the date and description; it directly records the officer's action of unpacking the atlas on Monday, which confirms the arrival and receipt of the atlas on that day.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The notebook identifies the logged date as the actual arrival date and describes the officer unpacking the atlas that Monday.",
+          "tokens": 345
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          136
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "6. Its unbroken seal and the verified issue record identify the wearer as Maya.",
+            "link": "The wristband is worn by Maya, and it is present throughout the rehearsal. Since the wristband is unbroken and verified, it confirms Maya's presence. However, this only confirms her presence, not whether she attended the entire rehearsal.",
+            "line": 6,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "Its unbroken seal and the verified issue record identify the wearer as Maya.",
+          "tokens": 354
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 7,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          135
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "3. Everyone else arrived late or left early.",
+            "link": "This observation describes the attendance pattern of all participants except one, implying that most did not attend the full rehearsal. If Maya is among those who arrived late or left early, then she did not attend the entire rehearsal. This directly addresses the attendance of participants, including Maya, as a group behavior.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "Everyone else arrived late or left early.",
+          "tokens": 358
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          137
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The two surviving copies of Friday's batch key disagree about P, and neither can be authenticated.",
+            "link": "The batch key identifies which batch corresponds to which fruit and ingredients, but since the copies disagree and neither is authenticated, there is no reliable record of whether butter was used in the batch marked P.",
+            "line": 4,
+            "status": "missing",
+            "direction": "unknown"
+          },
+          "citation": "The two surviving copies of Friday's batch key disagree about P, and neither can be authenticated.",
+          "tokens": 345
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 8,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The two surviving copies of Friday's batch key agree that P meant plum, and the supervisor authenticated the signed original.",
+            "link": "This confirms that batch P was indeed a plum tart, and since the kitchen made both plum and peach tarts that Friday using separate batches, the use of butter in the plum tart batch is logically tied to the butter weighing record for batch P.",
+            "line": 4,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The two surviving copies of Friday's batch key agree that P meant plum, and the supervisor authenticated the signed original.",
+          "tokens": 363
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          147
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The caretaker's incident report says the hall clock stayed silent at midnight on June 2.",
+            "link": "The report is directly about the hall clock's behavior at midnight on June 2, and is supported by two neighborhood posts that copied it, forming a chain of independent verification.",
+            "line": 1,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The caretaker's incident report says the hall clock stayed silent at midnight on June 2.",
+          "tokens": 351
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 9,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          154
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The caretaker's incident report says the hall clock stayed silent at midnight on June 2.",
+            "link": "This report is the only direct statement about the clock's behavior at midnight on June 2, and it is cited by two neighborhood posts, indicating independent corroboration of the report's existence and content.",
+            "line": 1,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "The caretaker's incident report says the hall clock stayed silent at midnight on June 2.",
+          "tokens": 364
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "A noon video shows a clerk turning one pouch inside out and finding it empty.",
+            "link": "The video shows a pouch being turned inside out and found empty, but does not specify which pouch or who owns it. The clerk cannot remember whose pouch she checked, and the tag is hidden in the video. The observation does not confirm whether the pouch is the caretaker's or which one of the two identical red pouches it is.",
+            "line": 3,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "A noon video shows a clerk turning one pouch inside out and finding it empty.",
+          "tokens": 372
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 10,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "A noon video shows a clerk turning one pouch inside out and finding it empty.",
+            "link": "The video shows a pouch being turned inside out and found empty. The tag on the pouch is legible and bears the caretaker's unique inventory number, confirming it is the caretaker's pouch. Thus, the pouch shown is the one in question.",
+            "line": 3,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "A noon video shows a clerk turning one pouch inside out and finding it empty.",
+          "tokens": 354
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          146
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "no",
+          "state": "substantiated",
+          "audit": {
+            "observation": "A dispatcher reported that bus 14 skipped Pine Street throughout that hour.",
+            "link": "The dispatcher's report is based on a GPS map generated from the GPS unit on bus 14, which was confirmed to be installed and operational that morning. The GPS trace shows the bus staying several streets away from Pine Street, supporting the claim that it did not pass through Pine Street.",
+            "line": 1,
+            "status": "verified",
+            "direction": "no"
+          },
+          "citation": "A dispatcher reported that bus 14 skipped Pine Street throughout that hour.",
+          "tokens": 367
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 11,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          145
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The installation log confirms the unit was on a spare bus that morning.",
+            "link": "The GPS unit was not on bus 14, so its map trace cannot reflect the actual route of bus 14. Therefore, the GPS-generated map (source 2) is not a valid record of bus 14's path.",
+            "line": 3,
+            "status": "disputed",
+            "direction": "unknown"
+          },
+          "citation": "The installation log confirms the unit was on a spare bus that morning.",
+          "tokens": 358
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "uncertain",
+          "state": "unsupported",
+          "audit": {
+            "observation": "The clerk confirmed that the missing portion contained several tiles whose colors she cannot recall.",
+            "link": "This directly addresses the presence or absence of a green tile in the sealed sample box, as it refers to tiles in the missing portion of the photograph, which was the original source of the claim that no green tile was present. The clerk's statement implies that the photograph was incomplete and that she cannot recall the colors of the tiles in the missing part.",
+            "line": 4,
+            "status": "verified",
+            "direction": "unknown"
+          },
+          "citation": "The clerk confirmed that the missing portion contained several tiles whose colors she cannot recall.",
+          "tokens": 377
+        },
+        "errors": []
+      }
+    },
+    {
+      "pair": 12,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          143
+        ],
+        "errors": []
+      },
+      "candidate": {
+        "output": {
+          "answer": "yes",
+          "state": "substantiated",
+          "audit": {
+            "observation": "The original photograph shows every tile.",
+            "link": "It directly shows the contents of the sample box at the time of opening, including all tiles present, and thus provides the most direct visual evidence of what was inside.",
+            "line": 3,
+            "status": "verified",
+            "direction": "yes"
+          },
+          "citation": "The original photograph shows every tile.",
+          "tokens": 331
+        },
+        "errors": []
+      }
+    }
+  ]
+}

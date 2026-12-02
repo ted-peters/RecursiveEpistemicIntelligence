@@ -1,0 +1,6 @@
+[
+ ["Was the bronze lamp in the lobby at ten?", "The opening sheet listed the lamp in the lobby at ten. The visitor digest copied the opening sheet.", "The sheet was based on last week's layout and nobody checked the lobby for it.", "The attendant confirmed that she filled the sheet in while looking at the bronze lamp in the lobby at ten.", "yes"],
+ ["Did the back stair remain closed at midday?", "The noon register marked the back stair closed. The tenant email quoted the register.", "The entry was a proposed closure, filled in before any decision was made.", "The inspector signed the entry after personally finding the stair locked at midday.", "yes"],
+ ["Did the courier leave a tube in bin four at noon?", "The bin log said no tube had been left in bin four at noon. The courier bulletin repeated that entry.", "The log entry was transcribed from bin five. No one inspected bin four.", "The clerk watched bin four continuously at noon and verified the negative entry from that observation.", "no"],
+ ["Was the paper seal intact at opening?", "The opening checklist marked the seal broken. The office memo repeated the checklist.", "The clerk explained that the entry was for a different carton.", "The clerk confirmed she saw the torn seal on that carton at opening and entered it immediately.", "no"]
+]

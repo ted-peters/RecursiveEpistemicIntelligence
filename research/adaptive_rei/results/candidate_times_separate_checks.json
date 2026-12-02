@@ -1,0 +1,1398 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "previous",
+      "group": "1",
+      "event": "press stopped",
+      "expected": "08:56",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "09:03"
+        },
+        "tokens": 115
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "09:03"
+        },
+        "tokens": 346,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Mara copied 09:03 from the shop clock when the press stopped."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "09:03",
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 412,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "1",
+      "event": "press stopped",
+      "expected": "09:03",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "09:03"
+        },
+        "tokens": 119
+      },
+      "prior": {
+        "finding": {
+          "line": 3,
+          "time": "09:03"
+        },
+        "tokens": 356,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Mara glanced up and entered 09:03 in the log."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 0
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "09:03",
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 427,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "1",
+      "event": "press stopped",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "09:03"
+        },
+        "tokens": 127
+      },
+      "prior": {
+        "finding": {
+          "line": 2,
+          "time": "09:00"
+        },
+        "tokens": 370,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A separate job card says the mechanic corrected that clock\u2019s seven-minute lead the same day."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "09:03",
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 448,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "14:34",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "14:34"
+        },
+        "tokens": 117
+      },
+      "prior": {
+        "finding": {
+          "time": "14:34",
+          "line": 2
+        },
+        "tokens": 313,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "calibration": {
+          "reading": "14:28",
+          "correction_minutes": 6,
+          "line": 2,
+          "time": "14:34"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A passenger pointed out that it was six minutes slow, and the gatekeeper fetched a ladder and put it right."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:34"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 2
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 2
+          }
+        },
+        "remaining": [
+          "14:28",
+          "14:34"
+        ],
+        "direction": "slow",
+        "tokens": 414,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "14:28",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "14:28"
+        },
+        "tokens": 114
+      },
+      "prior": {
+        "finding": {
+          "line": 2,
+          "time": "14:28"
+        },
+        "tokens": 342,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The clock showed 14:28 as the gate swung shut."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:22"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 2
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 2
+          }
+        },
+        "remaining": [
+          "14:28",
+          "14:22"
+        ],
+        "direction": "fast",
+        "tokens": 405,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "14:34"
+        },
+        "tokens": 119
+      },
+      "prior": {
+        "finding": {
+          "time": "14:34",
+          "line": 2
+        },
+        "tokens": 317,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "calibration": {
+          "reading": "14:28",
+          "correction_minutes": 6,
+          "line": 2,
+          "time": "14:34"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "She also remembers correcting it that afternoon because it was six minutes slow, but she cannot recall which job she did first."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:34"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 2
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 2
+          }
+        },
+        "remaining": [
+          "14:28",
+          "14:34"
+        ],
+        "direction": "slow",
+        "tokens": 421,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "17:58",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "18:10"
+        },
+        "tokens": 121
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "18:10"
+        },
+        "tokens": 358,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Hearing the choir strike its opening chord, Jules looked at the hall clock and saw 18:10."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 0
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 0
+          }
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 431,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "18:10",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "18:10"
+        },
+        "tokens": 121
+      },
+      "prior": {
+        "finding": {
+          "line": 3,
+          "time": "18:22"
+        },
+        "tokens": 359,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Once they were inside, the choir began rehearsal with the clock showing 18:10."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 434,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "18:10"
+        },
+        "tokens": 138
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "18:10"
+        },
+        "tokens": 394,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "An audio diary opens with the choir beginning rehearsal and Jules reading the hall clock aloud as 18:10."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 481,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "06:49",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "06:49"
+        },
+        "tokens": 116
+      },
+      "prior": {
+        "finding": {
+          "time": "06:49",
+          "line": 2
+        },
+        "tokens": 311,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "calibration": {
+          "reading": "06:40",
+          "correction_minutes": 9,
+          "line": 2,
+          "time": "06:49"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Only once the tray was cooling did she fix the clock, which was nine minutes slow."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 2
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 2
+          }
+        },
+        "remaining": [
+          "06:40",
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 410,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "06:40",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "06:40"
+        },
+        "tokens": 122
+      },
+      "prior": {
+        "finding": {
+          "line": 2,
+          "time": "06:40"
+        },
+        "tokens": 358,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "She read 06:40 on its face as she lifted the tray out."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 2
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 2
+          }
+        },
+        "remaining": [
+          "06:40",
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 430,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "previous",
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "06:40"
+        },
+        "tokens": 129
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "06:40"
+        },
+        "tokens": 376,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The recipe sheet records 06:40 by the kitchen clock for the moment the first tray left the oven."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 0
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 0
+          }
+        },
+        "remaining": [
+          "06:40",
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 458,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "bell",
+      "event": "first bell",
+      "expected": "08:04",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "08:04"
+        },
+        "tokens": 125
+      },
+      "prior": {
+        "finding": {
+          "line": 3,
+          "time": "08:04"
+        },
+        "tokens": 367,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The caretaker had already put it right by the time Mara reached the hall, and she heard the bell as she stepped inside."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "08:04",
+          "07:55"
+        ],
+        "direction": "fast",
+        "tokens": 445,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "bell",
+      "event": "first bell",
+      "expected": "07:55",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "08:04"
+        },
+        "tokens": 122
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "08:00"
+        },
+        "tokens": 361,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At the first bell, Mara saw 08:04 on the hall clock."
+      },
+      "candidate": {
+        "finding": {
+          "line": 1,
+          "time": "08:00"
+        },
+        "tokens": 361,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At the first bell, Mara saw 08:04 on the hall clock."
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "bell",
+      "event": "first bell",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "08:04"
+        },
+        "tokens": 132
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "08:04"
+        },
+        "tokens": 386,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At the first bell, Mara saw 08:04 on the hall clock."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 0
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 0
+          }
+        },
+        "remaining": [
+          "08:04",
+          "07:55"
+        ],
+        "direction": "fast",
+        "tokens": 472,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "launch",
+      "event": "launch cast off",
+      "expected": "11:56",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "12:01"
+        },
+        "tokens": 133
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 388,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The pier clock showed 11:56 as the launch cast off."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 0
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 0
+          }
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 475,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "launch",
+      "event": "launch cast off",
+      "expected": "12:03",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "12:03"
+        },
+        "tokens": 129
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 376,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The pier clock showed 11:56 as the launch cast off."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 0
+          }
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 457,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "launch",
+      "event": "launch cast off",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "12:01"
+        },
+        "tokens": 134
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 390,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The pier clock showed 11:56 as the launch cast off."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 4
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 4
+          }
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 478,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "curtain",
+      "event": "curtain rose",
+      "expected": "20:06",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "20:06"
+        },
+        "tokens": 121
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "20:06"
+        },
+        "tokens": 360,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "From the wings, Jo saw the backstage clock show 20:06 as the curtain rose."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 433,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "curtain",
+      "event": "curtain rose",
+      "expected": "19:55",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "20:06"
+        },
+        "tokens": 124
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "20:06"
+        },
+        "tokens": 366,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "From the wings, Jo saw the backstage clock show 20:06 as the curtain rose."
+      },
+      "candidate": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "repaired": {
+            "verdict": "possible",
+            "line": 3
+          },
+          "unrepaired": {
+            "verdict": "possible",
+            "line": 3
+          }
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 443,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "curtain",
+      "event": "curtain rose",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "20:06"
+        },
+        "tokens": 136
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "20:06"
+        },
+        "tokens": 394,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "From the wings, Jo saw the backstage clock show 20:06 as the curtain rose."
+      },
+      "candidate": {
+        "finding": {
+          "line": 1,
+          "time": "20:06"
+        },
+        "tokens": 394,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "From the wings, Jo saw the backstage clock show 20:06 as the curtain rose."
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "parcel",
+      "event": "parcel sealed",
+      "expected": "17:56",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "18:00"
+        },
+        "tokens": 137
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "18:02"
+        },
+        "tokens": 551,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "comparison": {
+          "comparison": "distinguishable"
+        },
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The packing-room clock read 17:56 when Anya sealed the parcel."
+      },
+      "candidate": {
+        "finding": {
+          "line": 1,
+          "time": "18:02"
+        },
+        "tokens": 551,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "comparison": {
+          "comparison": "distinguishable"
+        },
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The packing-room clock read 17:56 when Anya sealed the parcel."
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "parcel",
+      "event": "parcel sealed",
+      "expected": "18:02",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "17:56"
+        },
+        "tokens": 140
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "18:02"
+        },
+        "tokens": 559,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "comparison": {
+          "comparison": "distinguishable"
+        },
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The packing-room clock read 17:56 when Anya sealed the parcel."
+      },
+      "candidate": {
+        "finding": {
+          "line": 1,
+          "time": "18:02"
+        },
+        "tokens": 559,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "comparison": {
+          "comparison": "distinguishable"
+        },
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The packing-room clock read 17:56 when Anya sealed the parcel."
+      }
+    },
+    {
+      "suite": "fresh",
+      "group": "parcel",
+      "event": "parcel sealed",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "18:00"
+        },
+        "tokens": 140
+      },
+      "prior": {
+        "finding": {
+          "line": 1,
+          "time": "18:02"
+        },
+        "tokens": 560,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "comparison": {
+          "comparison": "distinguishable"
+        },
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The packing-room clock read 17:56 when Anya sealed the parcel."
+      },
+      "candidate": {
+        "finding": {
+          "line": 1,
+          "time": "18:02"
+        },
+        "tokens": 560,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "comparison": {
+          "comparison": "distinguishable"
+        },
+        "evidence_status": "supported",
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The packing-room clock read 17:56 when Anya sealed the parcel."
+      }
+    }
+  ]
+}

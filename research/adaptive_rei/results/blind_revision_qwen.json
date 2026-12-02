@@ -1,0 +1,1373 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          123
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 415,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The blue umbrella was in locker 8 at noon.",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 3,
+                    "quote": "Both saw the blue umbrella hanging inside.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 1,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          130
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 429,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The blue umbrella was in locker 8 at noon.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "Both saw an empty locker with a blue handle painted on its back wall.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 2,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          128
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 425,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The 9 a.m. delivery contained a carton of pears.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "The film shows apples in every carton.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 2,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          135
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 439,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The 9 a.m. delivery contained a carton of pears.",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The film shows pears in the last carton and apples in the others.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 3,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          127
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 428,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The west reading room was open to visitors at 3 p.m.",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 3,
+                    "quote": "She walked straight in alongside two other visitors who sat down to read.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 3,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          127
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 428,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The west reading room was open to visitors at 3 p.m.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "She found the door locked and watched the attendant turn all visitors away.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 4,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          134
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 456,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The small rehearsal piano was tuned on Tuesday",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "The small piano stays untouched throughout Tuesday's continuous room recording.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "extraction_error": "Invalid evidence for claim 1"
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 4,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          134
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 457,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The small rehearsal piano was tuned on Tuesday.",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "Tuesday's complete service video shows the technician tuning exactly one piano. Its serial plate is legible. The serial number matches the small piano, and the large piano stays untouched throughout Tuesday's continuous room recording.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 5,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          133
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 487,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "Was Lin's parcel on the scale at 4 p.m.?",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The scale camera clearly shows parcel 218 on its platform at four.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The clerk recovered the signed entry assigning 218 to Lin.",
+                    "requires": [
+                      [
+                        1,
+                        "yes"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "extraction_error": "Invalid prerequisite for claim 1"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 5,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 470,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "Was Lin's parcel on the scale at 4 p.m.?",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The scale camera clearly shows parcel 218 on its platform at four.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 6,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 520,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The library received the donated atlas on Monday",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The donations officer's signed log says she received the atlas on Monday.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "no",
+                    "strength": 3,
+                    "quote": "The notebook identifies the logged date as the expected arrival date, copied into the receipt field by mistake. The actual receipt field is blank.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": -1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "extraction_error": "Invalid evidence for claim 1"
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 6,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          132
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 439,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The library received the donated atlas on Monday",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 3,
+                    "quote": "The notebook identifies the logged date as the actual arrival date and describes the officer unpacking the atlas that Monday.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 7,
+      "variant": "a",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          136
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 448,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "Maya attended the entire Saturday choir rehearsal",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 3,
+                    "quote": "The participant's face is hidden. The participant wore a numbered wristband. Its unbroken seal and the verified issue record identify the wearer as Maya.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 7,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          135
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 476,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "Maya attended the entire Saturday choir rehearsal",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "A camera recorded the whole rehearsal without interruption. One participant remained in the same seat throughout. Everyone else arrived late or left early. The participant's face is hidden. The participant wore a numbered wristband. The issue record for that number is missing, and nobody could identify the wearer.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 8,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          137
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 495,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The bakery used butter in Friday's plum tart batch",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The kitchen made both plum and peach tarts that Friday, using separate batches.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "yes",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "yes",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "yes"
+    },
+    {
+      "pair": 8,
+      "variant": "b",
+      "expected": "yes",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "yes",
+          "tokens": 466,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The bakery used butter in Friday's plum tart batch",
+                "evidence": [
+                  {
+                    "answer": "yes",
+                    "strength": 2,
+                    "quote": "The kitchen made both plum and peach tarts that Friday, using separate batches. The two surviving copies of Friday's batch key agree that P meant plum, and the supervisor authenticated the signed original.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "extraction_error": "Invalid evidence for claim 1"
+        },
+        "errors": []
+      },
+      "supplied": "yes",
+      "flat": "yes"
+    },
+    {
+      "pair": 9,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "yes"
+          },
+          147
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 495,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The hall clock struck at midnight on June 2.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 3,
+                    "quote": "The caretaker's incident report says the hall clock stayed silent at midnight on June 2. Two neighborhood posts copied that report. A reviewer examined the audio file on which the caretaker based the report. Its verified timestamp covers the right midnight. Its microphone check is audible, followed by silence where the strikes would be.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 9,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          154
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 520,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The hall clock struck at midnight on June 2",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "The caretaker's incident report says the hall clock stayed silent at midnight on June 2. Two neighborhood posts copied that report.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 10,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 460,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The missing brass key was in the red pouch at noon.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "A noon video shows a clerk turning one pouch inside out and finding it empty. The pouch's tag is hidden in the video, and the clerk cannot remember whose pouch she checked.",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 10,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          140
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 468,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "The missing brass key was in the red pouch at noon.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "A noon video shows a clerk turning one pouch inside out and finding it empty.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 11,
+      "variant": "a",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          146
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 480,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "Bus 14 stopped at Pine Street between 8 and 9 on Monday morning",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 3,
+                    "quote": "A dispatcher reported that bus 14 skipped Pine Street throughout that hour.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    },
+    {
+      "pair": 11,
+      "variant": "b",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          145
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 479,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "Bus 14 stopped at Pine Street between 8 and 9 on Monday morning",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 3,
+                    "quote": "A dispatcher reported that bus 14 skipped Pine Street throughout that hour.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 12,
+      "variant": "a",
+      "expected": "uncertain",
+      "direct": {
+        "output": [
+          {
+            "answer": "uncertain"
+          },
+          144
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "uncertain",
+          "tokens": 512,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "A green tile was included in the sealed sample box when it arrived.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "The receiving clerk wrote that the sample box contained no green tile, based solely on a photograph of the contents spread out at opening.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "uncertain",
+      "flat": "no"
+    },
+    {
+      "pair": 12,
+      "variant": "b",
+      "expected": "no",
+      "direct": {
+        "output": [
+          {
+            "answer": "no"
+          },
+          143
+        ],
+        "errors": []
+      },
+      "rei": {
+        "output": {
+          "case": 1,
+          "expected": "no",
+          "tokens": 557,
+          "extraction": {
+            "claims": [
+              {
+                "claim": "A green tile was included in the sealed sample box when it arrived.",
+                "evidence": [
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "The receiving clerk wrote that the sample box contained no green tile, based solely on a photograph of the contents spread out at opening.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  },
+                  {
+                    "answer": "no",
+                    "strength": 2,
+                    "quote": "Two inspectors independently checked the color-calibrated image and found only white and yellow tiles.",
+                    "requires": []
+                  },
+                  {
+                    "answer": "gap",
+                    "strength": 1,
+                    "quote": "",
+                    "requires": []
+                  }
+                ]
+              }
+            ]
+          },
+          "flat": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "source_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "dependency_only": {
+            "answer": "no",
+            "state": "substantiated"
+          },
+          "recursive": {
+            "answer": "no",
+            "state": "substantiated"
+          }
+        },
+        "errors": []
+      },
+      "supplied": "no",
+      "flat": "no"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+ ["Was the glass jar empty at opening?", "At opening the porter opened the glass jar and found six coins inside. A newsletter described it as empty. The newsletter editor later identified his photograph as a different jar.", "no"],
+ ["Was the glass jar empty at opening?", "At opening the porter opened a jar and found six coins inside. He later identified it as a different jar. The newsletter described the glass jar as empty because its editor had personally opened the glass jar at opening and seen the bare bottom.", "yes"],
+ ["Was the lobby lamp lit at dusk?", "The attendant saw the lobby lamp glowing at dusk. A contrary memo described a dark lamp. The author of the memo had visited a different lobby.", "yes"],
+ ["Was the lobby lamp lit at dusk?", "The attendant saw a lamp glowing at dusk but later discovered she was in a different lobby. A memo described a dark lamp. Its author admitted copying a lighting plan without visiting either lobby.", "uncertain"],
+ ["Was the oak case locked at noon?", "At noon the custodian tested the oak case and opened it without unlocking it. An inspector independently tested the same case at noon and found it locked. Neither observation was withdrawn.", "uncertain"],
+ ["Was the oak case locked at noon?", "At noon the custodian tested a case and opened it without unlocking it. She later realized she had tested the pine case. The inspector independently tested the oak case at noon and found it locked.", "yes"],
+ ["Was the blue drum full at dawn?", "A bulletin said the blue drum was full. Its editor had read a label on the yellow drum. At dawn the mechanic lifted the lid on the blue drum and saw that it was empty.", "no"],
+ ["Was the blue drum full at dawn?", "A bulletin said the blue drum was full. Its editor had read a label on the yellow drum. At dawn the mechanic repeated the bulletin's claim without opening the blue drum.", "uncertain"]
+]

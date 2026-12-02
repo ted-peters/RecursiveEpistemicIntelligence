@@ -1,0 +1,780 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "case": 1,
+      "kind": "root",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "target": "The newsletter editor based the item on Hal's tally, without opening the shipping brief.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "1",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 185,
+        "selection": {
+          "source": "At noon Hal's tally recorded one crate of mugs."
+        }
+      }
+    },
+    {
+      "case": 1,
+      "kind": "root",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "target": "The newsletter editor based the item on Hal's tally, without opening the shipping brief.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "typed": {
+        "parent": "2",
+        "origin": {
+          "origin": "record"
+        },
+        "tokens": 185,
+        "selection": {
+          "source": "At noon Hal's tally recorded one crate of mugs."
+        }
+      }
+    },
+    {
+      "case": 1,
+      "kind": "relay",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "target": "The newsletter used the shipping brief; its editor never saw Hal's tally.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 1,
+      "kind": "relay",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "target": "The newsletter used the shipping brief; its editor never saw Hal's tally.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 1,
+      "kind": "firsthand",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "target": "Although the editor had heard of the tally, she opened the crate and counted its contents herself for the newsletter.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 98
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 79
+      }
+    },
+    {
+      "case": 1,
+      "kind": "firsthand",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "target": "Although the editor had heard of the tally, she opened the crate and counted its contents herself for the newsletter.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 100
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 79
+      }
+    },
+    {
+      "case": 1,
+      "kind": "unknown",
+      "statements": [
+        "At noon Hal's tally recorded one crate of mugs.",
+        "A shipping brief used Hal's tally for its mug count."
+      ],
+      "target": "The newsletter gave the mug count. Its editor did not preserve her notes and no one knows what she consulted.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 101
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 78
+      }
+    },
+    {
+      "case": 1,
+      "kind": "unknown",
+      "statements": [
+        "A shipping brief used Hal's tally for its mug count.",
+        "At noon Hal's tally recorded one crate of mugs."
+      ],
+      "target": "The newsletter gave the mug count. Its editor did not preserve her notes and no one knows what she consulted.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 101
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 78
+      }
+    },
+    {
+      "case": 2,
+      "kind": "root",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "target": "The coach opened the pool log before telling the class whether lane three was available.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 91
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 2,
+      "kind": "root",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "target": "The coach opened the pool log before telling the class whether lane three was available.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 91
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 2,
+      "kind": "relay",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "target": "The coach got her information by checking the board near the showers.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 2,
+      "kind": "relay",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "target": "The coach got her information by checking the board near the showers.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 2,
+      "kind": "firsthand",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "target": "The coach went to the lane and verified in person that it was available.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 2,
+      "kind": "firsthand",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "target": "The coach went to the lane and verified in person that it was available.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 90
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 72
+      }
+    },
+    {
+      "case": 2,
+      "kind": "unknown",
+      "statements": [
+        "The pool log marked lane three available.",
+        "A board near the showers displayed lane availability from the pool log."
+      ],
+      "target": "The coach said lane three was available; she might have checked either source or visited it herself.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 2,
+      "kind": "unknown",
+      "statements": [
+        "A board near the showers displayed lane availability from the pool log.",
+        "The pool log marked lane three available."
+      ],
+      "target": "The coach said lane three was available; she might have checked either source or visited it herself.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 3,
+      "kind": "root",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "target": "The buyer cited the farm invoice as the source of his figure.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 3,
+      "kind": "root",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "target": "The buyer cited the farm invoice as the source of his figure.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 87
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 70
+      }
+    },
+    {
+      "case": 3,
+      "kind": "relay",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "target": "The buyer knew an invoice existed, but got his number entirely from the order recap.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 92
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 3,
+      "kind": "relay",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "target": "The buyer knew an invoice existed, but got his number entirely from the order recap.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 91
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 74
+      }
+    },
+    {
+      "case": 3,
+      "kind": "firsthand",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "target": "The buyer counted the empty jars on the bench before reporting a dozen.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 3,
+      "kind": "firsthand",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "target": "The buyer counted the empty jars on the bench before reporting a dozen.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 89
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 3,
+      "kind": "unknown",
+      "statements": [
+        "The farm invoice showed a dozen empty jars.",
+        "The order recap took its quantity from the farm invoice."
+      ],
+      "target": "The buyer's statement agreed with the order recap. He never explained how he got his figure.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 3,
+      "kind": "unknown",
+      "statements": [
+        "The order recap took its quantity from the farm invoice.",
+        "The farm invoice showed a dozen empty jars."
+      ],
+      "target": "The buyer's statement agreed with the order recap. He never explained how he got his figure.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 75
+      }
+    },
+    {
+      "case": 4,
+      "kind": "root",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "target": "The critic got the cue from the prompt book and never saw the evening program.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 4,
+      "kind": "root",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "target": "The critic got the cue from the prompt book and never saw the evening program.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 4,
+      "kind": "relay",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "target": "The critic quoted the cue from the evening program, which the critic picked up at the door.",
+      "expected": "2",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 97
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 4,
+      "kind": "relay",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "target": "The critic quoted the cue from the evening program, which the critic picked up at the door.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 96
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 76
+      }
+    },
+    {
+      "case": 4,
+      "kind": "firsthand",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "target": "The critic heard the bell from the third row and described that experience.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 92
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 4,
+      "kind": "firsthand",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "target": "The critic heard the bell from the third row and described that experience.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 92
+      },
+      "typed": {
+        "parent": "firsthand",
+        "origin": {
+          "origin": "firsthand"
+        },
+        "tokens": 71
+      }
+    },
+    {
+      "case": 4,
+      "kind": "unknown",
+      "statements": [
+        "The theater's prompt book listed a bell cue.",
+        "The evening program included a bell cue drawn from the prompt book."
+      ],
+      "target": "The critic mentioned the bell cue in print. The basis of the comment remains unclear.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    },
+    {
+      "case": 4,
+      "kind": "unknown",
+      "statements": [
+        "The evening program included a bell cue drawn from the prompt book.",
+        "The theater's prompt book listed a bell cue."
+      ],
+      "target": "The critic mentioned the bell cue in print. The basis of the comment remains unclear.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "typed": {
+        "parent": "unknown",
+        "origin": {
+          "origin": "unknown"
+        },
+        "tokens": 73
+      }
+    }
+  ]
+}

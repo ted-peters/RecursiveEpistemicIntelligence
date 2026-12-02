@@ -1,3 +1,7 @@
+# Adaptive REI 1.1.0
+
+This update integrates the standalone local AI application, Adaptive routing, research scripts, regression tests, and recorded evaluations through the action-citation trial. The graph package retains its existing install name. Research readers can be run separately from the chat application. See the [local application guide](STANDALONE_AI.md) and the [latest trial results](research/adaptive_rei/results/action_citation_trial.md).
+
 # REI-1.0.0 Release Notes
 
 ## Integrated research platform

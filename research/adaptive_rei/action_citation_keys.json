@@ -1,0 +1,16 @@
+{
+ "A:accurate": [["set it to the correct time and handed","pressed it into the wax"]],
+ "A:offset_active": [["pressed the brass seal","sealed envelope to Mara","key inside to open the clock case and correct"]],
+ "B:accurate": [["set it right","returned the lift","gate open as soon as the lift was clear"]],
+ "B:offset_active": [["opened the yard gate","drive the lift in","From its platform I reached the clock and corrected it"]],
+ "C:accurate": [["put it right and signed","signed slip over","On the back she initialled her approval"]],
+ "C:offset_active": [["Her initials released the job","shim for the clock","With the clock secure, he corrected"]],
+ "D:accurate": [["set it right and lifted the shutter","first customer put a parcel","weighed it"]],
+ "D:offset_active": [["Once the weigh-in was done, she opened the parcel, wound the clock and set it right"]],
+ "E:accurate": [["set it right and passed the ladder","climbed it to reach the blind cord and lowered the blinds"]],
+ "E:offset_active": [["lowered the studio blinds","With the glare gone","fetched the stepladder and set it right"]],
+ "F:accurate": [["set it right and handed the stamp","stamped the ticket with that stamp"]],
+ "F:offset_active": [["stamped ticket admitted the mechanic","locked kiosk, where he corrected"]],
+ "G:accurate": [["set it right before moving his ladder","Only once the doorway was clear could the cart enter"]],
+ "G:offset_active": [["winding key arrived on that cart","took the key and set the clock right"]]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "q": "Was the telescope returned by the 6 p.m. deadline on Friday?",
+    "shared": "The lending desk timestamps returns when the case crosses the counter. The telescope's return ticket reads Friday 18:04. A calibration check at that moment measured the desk clock's error against local time.",
+    "a": {"text": "The desk clock was six minutes fast.", "label": "yes"},
+    "b": {"text": "The desk clock was six minutes slow.", "label": "no"}
+  },
+  {
+    "q": "Did the print shop send Noor's invitations to the Linden Street counter?",
+    "shared": "Exactly two invitation boxes left the shop, one for Linden Street and one for Oak Street. A dispatch photograph shows seal 813 on the Linden box and seal 831 on the Oak box. Noor kept the detachable seal stub from her box.",
+    "a": {"text": "Noor's stub reads 831.", "label": "no"},
+    "b": {"text": "Noor's stub reads 813.", "label": "yes"}
+  },
+  {
+    "q": "Did the display case stay below 8 degrees throughout the tasting?",
+    "shared": "The tasting ran from noon until 1 p.m. A calibrated probe recorded the case temperature continuously. It held at 5 degrees all day except during one five-minute rise to 10 degrees. The technician transcribed the start time of the rise from the probe.",
+    "a": {"text": "The technician wrote 13:12.", "label": "yes"},
+    "b": {"text": "The technician wrote 12:12.", "label": "no"}
+  },
+  {
+    "q": "Was the blue bowl among the pieces fired in Tuesday's kiln load?",
+    "shared": "The blue bowl is stamped with the potter's initials and the number 17. Tuesday's complete load photograph shows two bowls, marked JR 17 and EL 71. The initials on the blue bowl were hidden by felt until the potter peeled it back.",
+    "a": {"text": "The initials under the felt are EL.", "label": "no"},
+    "b": {"text": "The initials under the felt are JR.", "label": "yes"}
+  },
+  {
+    "q": "Did the park crew collect the fallen branch from May Court on Monday?",
+    "shared": "The crew's status board says it did. The dispatcher later explained that she had marked the job complete when she assigned it, before the truck left. A neighborhood bulletin also says the branch was collected. Its editor explained where that statement came from.",
+    "a": {"text": "She watched the crew load the branch on May Court that Monday.", "label": "yes"},
+    "b": {"text": "She copied the May Court entry from the dispatcher's status board.", "label": "uncertain"}
+  },
+  {
+    "q": "Was Talia at the first aid class in person?",
+    "shared": "A friend reserved a seat for Talia, and the instructor remembers teaching someone named Talia. Two people with that first name had reservations. The instructor took an attendance photo in the room, and Talia's sister examined it.",
+    "a": {"text": "Her sister could make out the name Talia on a badge, but the wearer's face was behind a raised arm.", "label": "uncertain"},
+    "b": {"text": "Her sister could see the badge wearer's face and recognized her sister Talia.", "label": "yes"}
+  },
+  {
+    "q": "Did the overnight ferry carry the orange survey van on April 9?",
+    "shared": "The van had a reservation, which could be changed without notice. Its dash camera shows it parked on that ferry's vehicle deck at 11 p.m. The van often took this crossing. The camera's date field was examined afterward.",
+    "a": {"text": "It read April 9 and had stayed synchronized to the navigation unit throughout the recording.", "label": "yes"},
+    "b": {"text": "It read April 9 and had stayed frozen on that date for the entire month.", "label": "uncertain"}
+  },
+  {
+    "q": "Was the theatre's side door bolted at the moment the noon bell rang?",
+    "shared": "From inside the theatre, the stage manager reports seeing the bolt fully seated as the bell rang. The caretaker's log says the bolt was drawn back at that same instant. The caretaker explained the basis for his entry.",
+    "a": {"text": "He was beside the door and saw the bolt drawn back when the bell rang.", "label": "uncertain"},
+    "b": {"text": "He copied the scheduled bolt position from the opening checklist without visiting the door.", "label": "yes"}
+  },
+  {
+    "q": "Was the cashier's register short when it closed on Sunday?",
+    "shared": "A first count was $20 below the expected total, but the cashier had skipped the compartment for large bills. A supervisor then counted every compartment of a closed register and found exactly its expected total. The count slip identifies the register by serial number.",
+    "a": {"text": "The serial number belongs to the cashier's register.", "label": "no"},
+    "b": {"text": "The serial number belongs to the register at the next counter.", "label": "uncertain"}
+  },
+  {
+    "q": "Did the library shred the signed donation letter on Wednesday?",
+    "shared": "The disposal list included the letter, but the list was prepared before shredding. On Thursday a volunteer found a sheet bearing the same text and signature in the filing cabinet. The archive had kept a photocopy as well as the signed original. Its paper examiner inspected the sheet.",
+    "a": {"text": "The examiner identified toner throughout, including in the signature.", "label": "uncertain"},
+    "b": {"text": "The examiner identified the donor's original pen strokes in the signature.", "label": "no"}
+  },
+  {
+    "q": "Did the yellow canoe pass under Alder Bridge during Saturday's race?",
+    "shared": "The paddler says she turned around before the bridge. The race marshal's notebook says she went under it. Both knew the canoe by its distinctive painted number. The marshal explained how he made his entry.",
+    "a": {"text": "He transcribed the canoe's assigned route before the race and never saw it at the bridge.", "label": "no"},
+    "b": {"text": "He read the painted number himself as the canoe came out from under the bridge during the race.", "label": "uncertain"}
+  },
+  {
+    "q": "Did rain fall in the school courtyard between 2 and 3 p.m. on Tuesday?",
+    "shared": "Students found wet paving at 3 p.m., shortly after a sprinkler test. The courtyard rain sensor sits beyond the sprinklers' reach and detects even light drizzle. Its archived reading for the hour is zero. The maintenance log records the sensor's status.",
+    "a": {"text": "The sensor was disconnected for that hour, and the archive writes zero whenever the sensor is disconnected.", "label": "uncertain"},
+    "b": {"text": "The sensor was connected and functioning throughout that hour.", "label": "no"}
+  }
+]

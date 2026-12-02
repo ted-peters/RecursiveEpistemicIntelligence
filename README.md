@@ -1,8 +1,8 @@
-# Recursive Epistemic Intelligence (REI)
+# Adaptive REI 1.1.0
 
 REI is a Python research project for reasoning with evidence. Its starting question is philosophical: when one reason depends on another, how far should an inquiry go? The REI-1.0 engine represents claims, sources, and reasons in a graph. It can ask bounded follow-up questions, track which evidence supports or challenges a claim, and revise an assessment when evidence changes.
 
-The default branch (`main`) contains the graph engine, examples, demos, and the Challenge 5 and 6 studies. Later Adaptive REI experiments use an existing language model to test ways of answering and reviewing questions. Those experiments have their own code and results on research branches.
+Adaptive REI 1.1.0 brings the graph engine, local chat application, and Adaptive REI research into one checkout. The local application uses a separately hosted language model. Choose Adaptive mode to let the application route a question. Individual benchmark readers have their own entry points in the [research directory](research/adaptive_rei/). See the [local chat guide](STANDALONE_AI.md) for setup.
 
 ## Try the graph
 
@@ -39,7 +39,9 @@ These states describe the reviewed record. The quality of an assessment depends 
 
 Self-critique led this pilot. The small public sample and differing token use limit what it can establish about general model performance. [Challenge 6 results, failures, and reproduction details](research/challenge6/ACTUAL_RESULTS.md)
 
-**Adaptive REI research branches** explore when a second review or a deterministic rule improves an answer. In one Qwen3 4B comparison on 240 BoolQ questions, budgeted review scored 189/240 using 43,392 tokens. The single-pass prompt scored 159/240 using 50,246 tokens. On 18 targeted controls in that same run, single pass scored 18/18 and budgeted review scored 17/18. These scores apply to those prompts, questions, and model. Later work tests whether REI can identify the relevant observation and preserve its timing when extracting evidence from prose. [Paired benchmark report](https://github.com/ted-peters/RecursiveEpistemicIntelligence/blob/04db61bc2beb0785ce0ee511ed131b5b0197b34a/research/adaptive_rei/review_overlap_results.md) · [Prose time-extraction experiment](https://github.com/ted-peters/RecursiveEpistemicIntelligence/pull/54)
+**Adaptive REI experiments** explore when a second review or a deterministic rule improves an answer. In one Qwen3 4B comparison on 240 BoolQ questions, budgeted review scored 189/240 using 43,392 tokens. The single-pass prompt scored 159/240 using 50,246 tokens. On 18 targeted controls in that same run, single pass scored 18/18 and budgeted review scored 17/18. These scores apply to those prompts, questions, and model. Later work tests whether REI can identify the relevant observation and preserve its timing when extracting evidence from prose. [Paired benchmark report](research/adaptive_rei/review_overlap_results.md)
+
+The latest clock-reading experiment compared two ways of citing evidence. Both readers got 7 of 21 exact answers. The sentence-citation reader covered all required evidence on 12 of 14 determinate passages, but correctly returned unknown on 0 of 7 ambiguous passages. It remains optional. [Scores and reproduction instructions](research/adaptive_rei/results/action_citation_trial.md)
 
 ## Development and research materials
 

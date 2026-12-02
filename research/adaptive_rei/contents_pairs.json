@@ -1,0 +1,9 @@
+[
+  ["known", "tin", "at noon", "At noon the clerk opened the tin and saw three marbles. Later the inventory listed the tin as empty. The inventory clerk acknowledged using a count from the previous week.", "no"],
+  ["fresh", "drawer", "at opening", "At opening the curator slid the drawer all the way out. Two buttons rolled out of it onto the table. Yesterday's checklist described the drawer as empty.", "no"],
+  ["fresh", "basket", "at closing", "A receipt listed a pear for the basket. At closing the attendant inspected its entire interior and confirmed that there was nothing inside. The receipt had been printed before packing.", "yes"],
+  ["fresh", "carton", "at dawn", "A label on the carton listed four plates. The label was printed from a proposed packing list. At dawn the clerk copied the label into the register without opening the carton. No other check was made.", "uncertain"],
+  ["fresh", "chest", "at noon", "At noon the keeper opened the chest and counted one scarf inside. A later memo said it was empty. The editor confirmed that her memo referred to a different chest.", "no"],
+  ["fresh", "pail", "at dusk", "At dusk the inspector looked inside the pail and verified it was completely empty. Later a porter dropped a sponge into it and recorded the addition.", "yes"],
+  ["fresh", "case", "at opening", "At opening a porter saw two medals inside a case. He later checked its serial number and confirmed he had opened the neighboring case. The requested case stayed sealed and its contents were never recorded.", "uncertain"]
+]

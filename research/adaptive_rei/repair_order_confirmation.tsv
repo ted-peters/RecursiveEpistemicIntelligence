@@ -1,0 +1,6 @@
+the alarm sounded|18:00|17:59|The alarm dial ran five minutes slow before its repair. It read 17:59 as the alarm sounded. The repair took place before the alarm sounded.
+the alarm sounded|18:00|18:04|The alarm dial ran five minutes slow before its repair. It read 17:59 as the alarm sounded. The repair took place after the alarm sounded.
+the gate closed|08:00|08:02|The recorder clock was four minutes fast before the reset. It read 08:02 as the gate closed. The reset happened before the closure.
+the gate closed|08:00|07:58|The recorder clock was four minutes fast before the reset. It read 08:02 as the gate closed. The reset happened after the closure.
+the drum stopped|noon|unknown|The drum clock was three minutes fast before repair. Its reading at the stop was 12:02. It is unknown whether the repair came before or after the stop.
+the cart arrived|11:00|10:59|A synchronized camera recorded the arrival at 10:59. An unused lobby clock ran five minutes slow before repair and was never used to time the cart.

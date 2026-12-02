@@ -1,0 +1,2747 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "independent_notes",
+      "group": "1",
+      "event": "press stopped",
+      "expected": "08:56",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "09:03"
+        },
+        "tokens": 115
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "09:03",
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 477,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "quote": "With the press still idle",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 469,
+        "finding": {
+          "time": "08:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "1",
+      "event": "press stopped",
+      "expected": "09:03",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "09:03"
+        },
+        "tokens": 119
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 2
+        },
+        "remaining": [
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 492,
+        "finding": {
+          "time": "08:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "quote": "He had just packed his tools when the press stopped.",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 489,
+        "finding": {
+          "time": "08:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "1",
+      "event": "press stopped",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "09:03"
+        },
+        "tokens": 127
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 2
+        },
+        "remaining": [
+          "09:03",
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 513,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:03",
+          "unrepaired": "08:56"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:03",
+          "08:56"
+        ],
+        "direction": "fast",
+        "tokens": 494,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "14:34",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "14:34"
+        },
+        "tokens": 117
+      },
+      "before": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:34"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "14:28",
+          "14:34"
+        ],
+        "direction": "slow",
+        "tokens": 624,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:34"
+        },
+        "checks": {
+          "quote": "six minutes slow",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:34"
+        ],
+        "direction": "slow",
+        "tokens": 614,
+        "finding": {
+          "time": "14:34"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "14:28",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "14:28"
+        },
+        "tokens": 114
+      },
+      "before": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:22"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "14:22"
+        ],
+        "direction": "fast",
+        "tokens": 470,
+        "finding": {
+          "time": "14:22"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:22"
+        },
+        "checks": {
+          "quote": "before closing",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:28",
+          "14:22"
+        ],
+        "direction": "fast",
+        "tokens": 459,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "2",
+      "event": "ferry gate closed",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "14:34"
+        },
+        "tokens": 119
+      },
+      "before": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:34"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "14:28",
+          "14:34"
+        ],
+        "direction": "slow",
+        "tokens": 632,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:28",
+          "unrepaired": "14:34"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:28",
+          "14:34"
+        ],
+        "direction": "slow",
+        "tokens": 613,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "17:58",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "18:10"
+        },
+        "tokens": 121
+      },
+      "before": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 496,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "quote": "He waited for a break in rehearsal",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 490,
+        "finding": {
+          "time": "17:58"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "18:10",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "18:10"
+        },
+        "tokens": 121
+      },
+      "before": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 2
+        },
+        "remaining": [
+          "18:10"
+        ],
+        "direction": "fast",
+        "tokens": 498,
+        "finding": {
+          "time": "18:10"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 479,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "3",
+      "event": "choir began rehearsal",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "18:10"
+        },
+        "tokens": 138
+      },
+      "before": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 546,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "18:10",
+          "unrepaired": "17:58"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "18:10",
+          "17:58"
+        ],
+        "direction": "fast",
+        "tokens": 527,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "06:49",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "06:49"
+        },
+        "tokens": 116
+      },
+      "before": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 2
+        },
+        "remaining": [
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 618,
+        "finding": {
+          "time": "06:49"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "quote": "Only once",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 607,
+        "finding": {
+          "time": "06:49"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "06:40",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "06:40"
+        },
+        "tokens": 122
+      },
+      "before": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "06:40",
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 495,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "quote": "While the first tray was still in the oven",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 491,
+        "finding": {
+          "time": "06:49"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "independent_notes",
+      "group": "4",
+      "event": "first tray left oven",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "06:40"
+        },
+        "tokens": 129
+      },
+      "before": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "06:40",
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 523,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "06:40",
+          "unrepaired": "06:49"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "06:40",
+          "06:49"
+        ],
+        "direction": "slow",
+        "tokens": 504,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "bell",
+      "event": "first bell",
+      "expected": "08:04",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "08:04"
+        },
+        "tokens": 125
+      },
+      "before": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 3
+        },
+        "remaining": [
+          "08:04"
+        ],
+        "direction": "fast",
+        "tokens": 509,
+        "finding": {
+          "time": "08:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "08:04",
+          "07:55"
+        ],
+        "direction": "fast",
+        "tokens": 490,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "bell",
+      "event": "first bell",
+      "expected": "07:55",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "08:04"
+        },
+        "tokens": 122
+      },
+      "before": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 3
+        },
+        "remaining": [
+          "08:04"
+        ],
+        "direction": "fast",
+        "tokens": 500,
+        "finding": {
+          "time": "08:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "quote": "At the first bell",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "07:55"
+        ],
+        "direction": "fast",
+        "tokens": 491,
+        "finding": {
+          "time": "07:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "bell",
+      "event": "first bell",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "08:04"
+        },
+        "tokens": 132
+      },
+      "before": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "08:04",
+          "07:55"
+        ],
+        "direction": "fast",
+        "tokens": 537,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "08:04",
+          "unrepaired": "07:55"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "08:04",
+          "07:55"
+        ],
+        "direction": "fast",
+        "tokens": 518,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "launch",
+      "event": "launch cast off",
+      "expected": "11:56",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "12:01"
+        },
+        "tokens": 133
+      },
+      "before": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 540,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "quote": "seven minutes slow",
+          "link": "The mechanic set it to the harbor master\u2019s time and handed the skipper the wrench.",
+          "order": "event_first"
+        },
+        "remaining": [
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 540,
+        "finding": {
+          "time": "12:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "launch",
+      "event": "launch cast off",
+      "expected": "12:03",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "12:03"
+        },
+        "tokens": 129
+      },
+      "before": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 522,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "quote": "seven minutes slow",
+          "link": "The mechanic set the clock to the harbor master\u2019s time after the launch cast off.",
+          "order": "event_first"
+        },
+        "remaining": [
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 521,
+        "finding": {
+          "time": "12:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "launch",
+      "event": "launch cast off",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "12:01"
+        },
+        "tokens": 134
+      },
+      "before": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 3
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 543,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "11:56",
+          "unrepaired": "12:03"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "11:56",
+          "12:03"
+        ],
+        "direction": "slow",
+        "tokens": 524,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "curtain",
+      "event": "curtain rose",
+      "expected": "20:06",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "20:06"
+        },
+        "tokens": 121
+      },
+      "before": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 3
+        },
+        "remaining": [
+          "20:06"
+        ],
+        "direction": "fast",
+        "tokens": 498,
+        "finding": {
+          "time": "20:06"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 479,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "curtain",
+      "event": "curtain rose",
+      "expected": "19:55",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "20:06"
+        },
+        "tokens": 124
+      },
+      "before": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 2
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 508,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 489,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "curtain",
+      "event": "curtain rose",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "20:06"
+        },
+        "tokens": 136
+      },
+      "before": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 3
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 549,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "20:06",
+          "unrepaired": "19:55"
+        },
+        "checks": {
+          "quote": "one break fell before the overture and the other during the first interval",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "20:06",
+          "19:55"
+        ],
+        "direction": "fast",
+        "tokens": 550,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "parcel",
+      "event": "parcel sealed",
+      "expected": "17:56",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "18:00"
+        },
+        "tokens": 137
+      },
+      "before": {
+        "candidates": {
+          "repaired": "17:56",
+          "unrepaired": "18:02"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "17:56",
+          "18:02"
+        ],
+        "direction": "slow",
+        "tokens": 706,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "17:56",
+          "unrepaired": "18:02"
+        },
+        "checks": {
+          "quote": "The clock had been six minutes slow.",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "17:56"
+        ],
+        "direction": "slow",
+        "tokens": 700,
+        "finding": {
+          "time": "17:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "parcel",
+      "event": "parcel sealed",
+      "expected": "18:02",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "17:56"
+        },
+        "tokens": 140
+      },
+      "before": {
+        "candidates": {
+          "repaired": "17:56",
+          "unrepaired": "18:02"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "17:56",
+          "18:02"
+        ],
+        "direction": "slow",
+        "tokens": 719,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "17:56",
+          "unrepaired": "18:02"
+        },
+        "checks": {
+          "quote": "waited for her to clear the sealed parcel off the bench",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "18:02"
+        ],
+        "direction": "slow",
+        "tokens": 713,
+        "finding": {
+          "time": "18:02"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_fresh",
+      "group": "parcel",
+      "event": "parcel sealed",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "18:00"
+        },
+        "tokens": 140
+      },
+      "before": {
+        "candidates": {
+          "repaired": "17:56",
+          "unrepaired": "18:02"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "17:56",
+          "18:02"
+        ],
+        "direction": "slow",
+        "tokens": 719,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "17:56",
+          "unrepaired": "18:02"
+        },
+        "checks": {
+          "quote": "",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "17:56",
+          "18:02"
+        ],
+        "direction": "slow",
+        "tokens": 700,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_confirmation",
+      "group": "museum",
+      "event": "last visitor signed out",
+      "expected": "16:34",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "16:34"
+        },
+        "tokens": 137
+      },
+      "before": {
+        "candidates": {
+          "repaired": "16:34",
+          "unrepaired": "16:26"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 4
+        },
+        "remaining": [
+          "16:34",
+          "16:26"
+        ],
+        "direction": "fast",
+        "tokens": 558,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:34",
+          "unrepaired": "16:26"
+        },
+        "checks": {
+          "quote": "As the last visitor signed out",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:26"
+        ],
+        "direction": "fast",
+        "tokens": 551,
+        "finding": {
+          "time": "16:26"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_confirmation",
+      "group": "museum",
+      "event": "last visitor signed out",
+      "expected": "16:26",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "16:34"
+        },
+        "tokens": 148
+      },
+      "before": {
+        "candidates": {
+          "repaired": "16:34",
+          "unrepaired": "16:26"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 5
+        },
+        "remaining": [
+          "16:34",
+          "16:26"
+        ],
+        "direction": "fast",
+        "tokens": 597,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:34",
+          "unrepaired": "16:26"
+        },
+        "checks": {
+          "quote": "She pointed to the desk clock",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "16:34"
+        ],
+        "direction": "fast",
+        "tokens": 590,
+        "finding": {
+          "time": "16:34"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_confirmation",
+      "group": "museum",
+      "event": "last visitor signed out",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "16:34"
+        },
+        "tokens": 151
+      },
+      "before": {
+        "candidates": {
+          "repaired": "16:34",
+          "unrepaired": "16:26"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 4
+        },
+        "remaining": [
+          "16:34"
+        ],
+        "direction": "fast",
+        "tokens": 600,
+        "finding": {
+          "time": "16:34"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:34",
+          "unrepaired": "16:26"
+        },
+        "checks": {
+          "quote": "Nell remembered seeing his coat on the peg when the visitor signed out",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:26"
+        ],
+        "direction": "fast",
+        "tokens": 601,
+        "finding": {
+          "time": "16:26"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_confirmation",
+      "group": "choir",
+      "event": "choir began its first hymn",
+      "expected": "09:57",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "10:02"
+        },
+        "tokens": 135
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:57",
+          "unrepaired": "10:02"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "09:57",
+          "10:02"
+        ],
+        "direction": "slow",
+        "tokens": 547,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:57",
+          "unrepaired": "10:02"
+        },
+        "checks": {
+          "quote": "five minutes slow",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "10:02"
+        ],
+        "direction": "slow",
+        "tokens": 536,
+        "finding": {
+          "time": "10:02"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_confirmation",
+      "group": "choir",
+      "event": "choir began its first hymn",
+      "expected": "10:02",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "09:57"
+        },
+        "tokens": 132
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:57",
+          "unrepaired": "10:02"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "09:57",
+          "10:02"
+        ],
+        "direction": "slow",
+        "tokens": 532,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:57",
+          "unrepaired": "10:02"
+        },
+        "checks": {
+          "quote": "slipped out",
+          "link": "slipped out",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "09:57"
+        ],
+        "direction": "slow",
+        "tokens": 518,
+        "finding": {
+          "time": "09:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_confirmation",
+      "group": "choir",
+      "event": "choir began its first hymn",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "09:57"
+        },
+        "tokens": 146
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:57",
+          "unrepaired": "10:02"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "09:57",
+          "10:02"
+        ],
+        "direction": "slow",
+        "tokens": 580,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:57",
+          "unrepaired": "10:02"
+        },
+        "checks": {
+          "quote": "five minutes slow",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:57",
+          "10:02"
+        ],
+        "direction": "slow",
+        "tokens": 570,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_final",
+      "group": "bakery",
+      "event": "flour sack touched the scale",
+      "expected": "06:33",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "06:27"
+        },
+        "tokens": 142
+      },
+      "before": {
+        "candidates": {
+          "repaired": "06:33",
+          "unrepaired": "06:27"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "06:33",
+          "06:27"
+        ],
+        "direction": "fast",
+        "tokens": 566,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "06:33",
+          "unrepaired": "06:27"
+        },
+        "checks": {
+          "quote": "leave the scale clear",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "06:33"
+        ],
+        "direction": "fast",
+        "tokens": 557,
+        "finding": {
+          "time": "06:33"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_final",
+      "group": "bakery",
+      "event": "flour sack touched the scale",
+      "expected": "06:27",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "06:27"
+        },
+        "tokens": 136
+      },
+      "before": {
+        "candidates": {
+          "repaired": "06:33",
+          "unrepaired": "06:27"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "06:33",
+          "06:27"
+        ],
+        "direction": "fast",
+        "tokens": 549,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "06:33",
+          "unrepaired": "06:27"
+        },
+        "checks": {
+          "quote": "The fitter needed to stand where the scale was",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "06:33"
+        ],
+        "direction": "fast",
+        "tokens": 546,
+        "finding": {
+          "time": "06:33"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_final",
+      "group": "bakery",
+      "event": "flour sack touched the scale",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "06:33"
+        },
+        "tokens": 145
+      },
+      "before": {
+        "candidates": {
+          "repaired": "06:33",
+          "unrepaired": "06:27"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "06:33",
+          "06:27"
+        ],
+        "direction": "fast",
+        "tokens": 582,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "06:33",
+          "unrepaired": "06:27"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "06:33",
+          "06:27"
+        ],
+        "direction": "fast",
+        "tokens": 563,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_final",
+      "group": "laundry",
+      "event": "linen cart reached the ward",
+      "expected": "13:55",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "14:00"
+        },
+        "tokens": 137
+      },
+      "before": {
+        "candidates": {
+          "repaired": "13:55",
+          "unrepaired": "14:04"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "13:55",
+          "14:04"
+        ],
+        "direction": "slow",
+        "tokens": 552,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "13:55",
+          "unrepaired": "14:04"
+        },
+        "checks": {
+          "quote": "held the cart at the fire doors",
+          "link": "the porter had held the cart at the fire doors while a technician set the clock right",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "13:55"
+        ],
+        "direction": "slow",
+        "tokens": 561,
+        "finding": {
+          "time": "13:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_final",
+      "group": "laundry",
+      "event": "linen cart reached the ward",
+      "expected": "14:04",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "14:00"
+        },
+        "tokens": 142
+      },
+      "before": {
+        "candidates": {
+          "repaired": "13:55",
+          "unrepaired": "14:04"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "13:55",
+          "14:04"
+        ],
+        "direction": "slow",
+        "tokens": 567,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "13:55",
+          "unrepaired": "14:04"
+        },
+        "checks": {
+          "quote": "nine minutes slow",
+          "link": "The linen cart reached the ward",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:04"
+        ],
+        "direction": "slow",
+        "tokens": 561,
+        "finding": {
+          "time": "14:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "candidate_times_final",
+      "group": "laundry",
+      "event": "linen cart reached the ward",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "14:00"
+        },
+        "tokens": 149
+      },
+      "before": {
+        "candidates": {
+          "repaired": "13:55",
+          "unrepaired": "14:04"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "13:55",
+          "14:04"
+        ],
+        "direction": "slow",
+        "tokens": 588,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "13:55",
+          "unrepaired": "14:04"
+        },
+        "checks": {
+          "quote": "It had been nine minutes slow.",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:04"
+        ],
+        "direction": "slow",
+        "tokens": 581,
+        "finding": {
+          "time": "14:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "A",
+      "event": "Seal pressed",
+      "expected": "09:14",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "09:14"
+        },
+        "tokens": 117
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 3
+        },
+        "remaining": [
+          "09:14",
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 632,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "quote": "when the clock read 09:14",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 629,
+        "finding": {
+          "time": "09:06"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "A",
+      "event": "Seal pressed",
+      "expected": "09:06",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "09:14"
+        },
+        "tokens": 121
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:22"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "09:14",
+          "09:22"
+        ],
+        "direction": "slow",
+        "tokens": 491,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:22"
+        },
+        "checks": {
+          "quote": "when the records-room clock read 09:14",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:22"
+        ],
+        "direction": "slow",
+        "tokens": 490,
+        "finding": {
+          "time": "09:22"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "A",
+      "event": "Seal pressed",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "09:06"
+        },
+        "tokens": 126
+      },
+      "before": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 2
+        },
+        "remaining": [
+          "09:14",
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 513,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:14",
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 494,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "B",
+      "event": "Gate opened",
+      "expected": "14:24",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "14:24"
+        },
+        "tokens": 131
+      },
+      "before": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 3
+        },
+        "remaining": [
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 687,
+        "finding": {
+          "time": "14:36"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "quote": "as soon as the lift was clear",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 676,
+        "finding": {
+          "time": "14:36"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "B",
+      "event": "Gate opened",
+      "expected": "14:36",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "14:24"
+        },
+        "tokens": 120
+      },
+      "before": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 1
+        },
+        "remaining": [
+          "14:24",
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 502,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:24",
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 482,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "B",
+      "event": "Gate opened",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "14:24"
+        },
+        "tokens": 135
+      },
+      "before": {
+        "finding": {
+          "line": 1,
+          "time": "14:24"
+        },
+        "tokens": 388,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Jo wrote 14:24 on the delivery slip, copying the yard clock as she opened the gate."
+      },
+      "after": {
+        "finding": {
+          "line": 1,
+          "time": "14:24"
+        },
+        "tokens": 388,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Jo wrote 14:24 on the delivery slip, copying the yard clock as she opened the gate."
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "C",
+      "event": "Proof approved",
+      "expected": "16:56",
+      "condition": "accurate",
+      "direct": {
+        "finding": {
+          "time": "16:56"
+        },
+        "tokens": 135
+      },
+      "before": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 4
+        },
+        "remaining": [
+          "16:56",
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 712,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "quote": "16:56",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 699,
+        "finding": {
+          "time": "16:47"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "C",
+      "event": "Proof approved",
+      "expected": "16:47",
+      "condition": "offset_active",
+      "direct": {
+        "finding": {
+          "time": "16:56"
+        },
+        "tokens": 131
+      },
+      "before": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "order": "repair_first",
+          "line": 3
+        },
+        "remaining": [
+          "16:56",
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 529,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:56",
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 510,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      }
+    },
+    {
+      "suite": "action_order_fresh",
+      "group": "C",
+      "event": "Proof approved",
+      "expected": "unknown",
+      "condition": "indeterminate",
+      "direct": {
+        "finding": {
+          "time": "16:56"
+        },
+        "tokens": 127
+      },
+      "before": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "17:05"
+        },
+        "checks": {
+          "order": "event_first",
+          "line": 2
+        },
+        "remaining": [
+          "16:56",
+          "17:05"
+        ],
+        "direction": "slow",
+        "tokens": 515,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "17:05"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:56",
+          "17:05"
+        ],
+        "direction": "slow",
+        "tokens": 496,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      }
+    }
+  ]
+}
