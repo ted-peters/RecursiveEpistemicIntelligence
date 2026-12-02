@@ -1,0 +1,928 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "scores": {
+    "direct": {
+      "known": 4,
+      "unknown": 0,
+      "complete": 0
+    },
+    "citations": {
+      "known": 4,
+      "unknown": 0,
+      "complete": 0
+    },
+    "numbered": {
+      "known": 0,
+      "unknown": 4,
+      "complete": 0
+    },
+    "joint": {
+      "known": 0,
+      "unknown": 4,
+      "complete": 0
+    }
+  },
+  "rows": [
+    {
+      "group": "awning",
+      "expected": "09:55",
+      "answers": {
+        "direct": "10:02",
+        "citations": "09:55",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 114,
+      "baseline": {
+        "candidates": {
+          "repaired": "10:02",
+          "unrepaired": "09:55"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "Its face showed 10:02 when the awning came down.",
+            "The repair followed the lowering of the awning."
+          ]
+        },
+        "remaining": [
+          "09:55"
+        ],
+        "direction": "fast",
+        "tokens": 326,
+        "finding": {
+          "time": "09:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 298,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "Its face showed 10:02 when the awning came down."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "Its face showed 10:02 when the awning came down."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 130,
+        "citation": ""
+      }
+    },
+    {
+      "group": "awning",
+      "expected": "10:02",
+      "answers": {
+        "direct": "10:02",
+        "citations": "09:55",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 114,
+      "baseline": {
+        "candidates": {
+          "repaired": "10:02",
+          "unrepaired": "09:55"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "Its face showed 10:02 when the awning came down.",
+            "The lowering of the awning followed the repair."
+          ]
+        },
+        "remaining": [
+          "09:55"
+        ],
+        "direction": "fast",
+        "tokens": 323,
+        "finding": {
+          "time": "09:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 298,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "Its face showed 10:02 when the awning came down."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "Its face showed 10:02 when the awning came down."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 130,
+        "citation": ""
+      }
+    },
+    {
+      "group": "awning",
+      "expected": "unknown",
+      "answers": {
+        "direct": "10:02",
+        "citations": "09:55",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 104,
+      "baseline": {
+        "candidates": {
+          "repaired": "10:02",
+          "unrepaired": "09:55"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The market clock had a seven-minute lead until it was repaired.",
+            "Its face showed 10:02 when the awning came down."
+          ]
+        },
+        "remaining": [
+          "09:55"
+        ],
+        "direction": "fast",
+        "tokens": 300,
+        "finding": {
+          "time": "09:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 272,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "Its face showed 10:02 when the awning came down."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 1,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The market clock had a seven-minute lead until it was repaired."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 118,
+        "citation": ""
+      }
+    },
+    {
+      "group": "relay",
+      "expected": "14:05",
+      "answers": {
+        "direct": "14:03",
+        "citations": "14:05",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 114,
+      "baseline": {
+        "candidates": {
+          "repaired": "13:57",
+          "unrepaired": "14:05"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            1
+          ],
+          "order": "event_first",
+          "citations": [
+            "At relay closure the dial showed 13:57.",
+            "The mechanic waited for the relay to close before correcting the clock.",
+            "The plant clock had an eight-minute lag until the mechanic corrected it."
+          ]
+        },
+        "remaining": [
+          "14:05"
+        ],
+        "direction": "slow",
+        "tokens": 327,
+        "finding": {
+          "time": "14:05"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 298,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The mechanic waited for the relay to close before correcting the clock."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At relay closure the dial showed 13:57."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 130,
+        "citation": ""
+      }
+    },
+    {
+      "group": "relay",
+      "expected": "13:57",
+      "answers": {
+        "direct": "13:57",
+        "citations": "14:05",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 113,
+      "baseline": {
+        "candidates": {
+          "repaired": "13:57",
+          "unrepaired": "14:05"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            1
+          ],
+          "order": "event_first",
+          "citations": [
+            "At relay closure the dial showed 13:57.",
+            "The operator waited for the clock correction before closing the relay.",
+            "The plant clock had an eight-minute lag until the mechanic corrected it."
+          ]
+        },
+        "remaining": [
+          "14:05"
+        ],
+        "direction": "slow",
+        "tokens": 324,
+        "finding": {
+          "time": "14:05"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 296,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At relay closure the dial showed 13:57."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At relay closure the dial showed 13:57."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 129,
+        "citation": ""
+      }
+    },
+    {
+      "group": "relay",
+      "expected": "unknown",
+      "answers": {
+        "direct": "14:00",
+        "citations": "14:05",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 101,
+      "baseline": {
+        "candidates": {
+          "repaired": "13:57",
+          "unrepaired": "14:05"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The plant clock had an eight-minute lag until the mechanic corrected it.",
+            "At relay closure the dial showed 13:57."
+          ]
+        },
+        "remaining": [
+          "14:05"
+        ],
+        "direction": "slow",
+        "tokens": 294,
+        "finding": {
+          "time": "14:05"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 268,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At relay closure the dial showed 13:57."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At relay closure the dial showed 13:57."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 115,
+        "citation": ""
+      }
+    },
+    {
+      "group": "banner",
+      "expected": "11:56",
+      "answers": {
+        "direct": "12:01",
+        "citations": "11:56",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 112,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:01",
+          "unrepaired": "11:56"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The lobby clock ran five minutes fast until adjustment.",
+            "It showed 12:01 as the banner was raised.",
+            "By the time the adjustment began, the banner had already been raised."
+          ]
+        },
+        "remaining": [
+          "11:56"
+        ],
+        "direction": "fast",
+        "tokens": 574,
+        "finding": {
+          "time": "11:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 294,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 12:01 as the banner was raised."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 12:01 as the banner was raised."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 128,
+        "citation": ""
+      }
+    },
+    {
+      "group": "banner",
+      "expected": "12:01",
+      "answers": {
+        "direct": "12:01",
+        "citations": "12:06",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 112,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:01",
+          "unrepaired": "12:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The lobby clock ran five minutes fast until adjustment.",
+            "It showed 12:01 as the banner was raised.",
+            "By the time the banner was raised, the adjustment had already finished."
+          ]
+        },
+        "remaining": [
+          "12:06"
+        ],
+        "direction": "slow",
+        "tokens": 575,
+        "finding": {
+          "time": "12:06"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 294,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 12:01 as the banner was raised."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 12:01 as the banner was raised."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 128,
+        "citation": ""
+      }
+    },
+    {
+      "group": "banner",
+      "expected": "unknown",
+      "answers": {
+        "direct": "12:01",
+        "citations": "12:06",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 98,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:01",
+          "unrepaired": "12:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The lobby clock ran five minutes fast until adjustment.",
+            "It showed 12:01 as the banner was raised."
+          ]
+        },
+        "remaining": [
+          "12:06"
+        ],
+        "direction": "slow",
+        "tokens": 507,
+        "finding": {
+          "time": "12:06"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 262,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 12:01 as the banner was raised."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 12:01 as the banner was raised."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 112,
+        "citation": ""
+      }
+    },
+    {
+      "group": "crate",
+      "expected": "16:04",
+      "answers": {
+        "direct": "16:04",
+        "citations": "16:04",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 109,
+      "baseline": {
+        "candidates": {
+          "repaired": "15:58",
+          "unrepaired": "16:04"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The yard clock had a six-minute lag until repair.",
+            "It showed 15:58 at crate opening.",
+            "Opening the crate released the key required to repair the clock."
+          ]
+        },
+        "remaining": [
+          "16:04"
+        ],
+        "direction": "slow",
+        "tokens": 316,
+        "finding": {
+          "time": "16:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 288,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 15:58 at crate opening."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 15:58 at crate opening."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 125,
+        "citation": ""
+      }
+    },
+    {
+      "group": "crate",
+      "expected": "15:58",
+      "answers": {
+        "direct": "16:04",
+        "citations": "16:04",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 111,
+      "baseline": {
+        "candidates": {
+          "repaired": "15:58",
+          "unrepaired": "16:04"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The yard clock had a six-minute lag until repair.",
+            "It showed 15:58 at crate opening.",
+            "Repairing the clock released the key required to open the crate."
+          ]
+        },
+        "remaining": [
+          "16:04"
+        ],
+        "direction": "slow",
+        "tokens": 318,
+        "finding": {
+          "time": "16:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 15:58 at crate opening."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 15:58 at crate opening."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 126,
+        "citation": ""
+      }
+    },
+    {
+      "group": "crate",
+      "expected": "unknown",
+      "answers": {
+        "direct": "16:04",
+        "citations": "16:04",
+        "numbered": "unknown",
+        "joint": "unknown"
+      },
+      "direct_tokens": 97,
+      "baseline": {
+        "candidates": {
+          "repaired": "15:58",
+          "unrepaired": "16:04"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The yard clock had a six-minute lag until repair.",
+            "It showed 15:58 at crate opening."
+          ]
+        },
+        "remaining": [
+          "16:04"
+        ],
+        "direction": "slow",
+        "tokens": 285,
+        "finding": {
+          "time": "16:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 260,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 15:58 at crate opening."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "It showed 15:58 at crate opening."
+          }
+        ]
+      },
+      "joint": {
+        "time": "unknown",
+        "response": {
+          "order": "undetermined",
+          "line": 0
+        },
+        "tokens": 111,
+        "citation": ""
+      }
+    }
+  ]
+}
