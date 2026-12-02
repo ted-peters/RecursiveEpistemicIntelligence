@@ -1,8 +1,10 @@
 # Adaptive REI 1.1.0
 
+**Adaptive REI uses Qwen3 4B Instruct as its default language model.** Ollama runs Qwen locally under the model tag `qwen3:4b-instruct`. Qwen generates the chat replies. In Adaptive mode, REI decides whether to ask Qwen for a direct answer or use its evidence graph to guide follow-up questions before Qwen answers. [Qwen model listing](https://ollama.com/library/qwen3:4b-instruct)
+
 REI is a Python research project for reasoning with evidence. Its starting question is philosophical: when one reason depends on another, how far should an inquiry go? The REI-1.0 engine represents claims, sources, and reasons in a graph. It can ask bounded follow-up questions, track which evidence supports or challenges a claim, and revise an assessment when evidence changes.
 
-Adaptive REI 1.1.0 brings the graph engine, local chat application, and Adaptive REI research into one checkout. The local application uses a separately hosted language model. Choose Adaptive mode to let the application route a question. Individual benchmark readers have their own entry points in the [research directory](research/adaptive_rei/). See the [local chat guide](STANDALONE_AI.md) for setup.
+Adaptive REI 1.1.0 brings the graph engine, local chat application, and Adaptive REI research into one checkout. Individual benchmark readers have their own entry points in the [research directory](research/adaptive_rei/). See the [local chat guide](STANDALONE_AI.md) for setup.
 
 ## Try the graph
 

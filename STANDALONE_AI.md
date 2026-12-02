@@ -1,16 +1,8 @@
 # REI Standalone AI — Local, Open-Weight Runtime (Experimental)
 
-This is the first **usable standalone application built around the REI
-research engine**, rather than a scripted showcase. It supplies a browser
-chat UI, a small HTTP API other programs can call, an independent
-open-weight language model served by Ollama, and a bounded REI epistemic
-inquiry pass before each answer.
+The local chat app uses **Qwen3 4B Instruct** for language generation. Ollama downloads the model once and runs it on your machine under the tag `qwen3:4b-instruct`. Local inference requires no paid API key. [Default model on Ollama](https://ollama.com/library/qwen3:4b-instruct)
 
-**REI is an orchestration/reasoning engine, not a trained foundation model.**
-You still need an open-weight model (for example Qwen3 4B Instruct) for text
-generation. Nothing requires ChatGPT, a paid inference API, or access to
-OpenAI's model servers. The model weights download once and run on your own
-machine or server.
+Direct mode sends your question to the configured model in one call. In bounded inquiry mode, REI organizes claims and reasons in an evidence graph and asks the model to draft a response using the inquiry results. Adaptive mode chooses between these paths for each question.
 
 ## Genuine Qwen3 4B end-to-end smoke test — verified
 
