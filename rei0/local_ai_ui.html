@@ -40,7 +40,7 @@
   <header>
     <div class="eyebrow">RECURSIVE EPISTEMIC INTELLIGENCE</div>
     <h1>REI Local AI</h1>
-    <p>A local open-weight language model, guided by the bounded REI inquiry engine. No ChatGPT account or paid model API required.</p>
+    <p>Qwen3 4B Instruct generates replies by default through local Ollama. In Adaptive mode, REI chooses a direct answer or guides the model through an evidence inquiry.</p>
     <small>Research software. REI's self-generated arguments are <strong>not verified facts</strong>. No web browsing or autonomous external actions.</small>
   </header>
   <section id="log" aria-live="polite">
@@ -58,7 +58,7 @@
       <span class="hint">Ctrl/⌘ + Enter to send</span>
     </div>
   </form>
-  <footer>Endpoint: <code>POST /v1/chat/completions</code> · Model: <code>rei-local</code> · Locally hosted inference · No external authentication</footer>
+  <footer>Endpoint: <code>POST /v1/chat/completions</code> · API model ID: <code>rei-local</code> · Locally hosted inference · No external authentication</footer>
 </main>
 <script>
 (function () {
@@ -121,7 +121,7 @@
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Local request failed");
       const body = pending.querySelector(".body");
-      pending.querySelector(".role").textContent = "Model response";
+      pending.querySelector(".role").textContent = "Model response · " + data.model;
       body.textContent = data.answer;
       // The model can claim it verified sources even when it did not.
       // Keep an application-authored evidence notice plainly visible,
