@@ -1,0 +1,2081 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "group": "bell",
+      "suite": "prior",
+      "expected": "11:55",
+      "index": 4,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:03",
+          "unrepaired": "11:55"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The hall clock had an eight-minute lead until the custodian repaired it.",
+            "The display read 12:03 when the bell rang.",
+            "Nobody noted the service minute."
+          ]
+        },
+        "remaining": [
+          "11:55"
+        ],
+        "direction": "fast",
+        "tokens": 347,
+        "finding": {
+          "time": "11:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 294,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 320,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 12:03 when the bell rang."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 12:03 when the bell rang."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "bell",
+      "suite": "prior",
+      "expected": "12:03",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:03",
+          "unrepaired": "11:55"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The hall clock had an eight-minute lead until the custodian repaired it.",
+            "The display read 12:03 when the bell rang.",
+            "The custodian completed the repair, then rang the bell."
+          ]
+        },
+        "remaining": [
+          "11:55"
+        ],
+        "direction": "fast",
+        "tokens": 343,
+        "finding": {
+          "time": "11:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 316,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The custodian completed the repair, then rang the bell."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The custodian completed the repair, then rang the bell."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": true,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": true,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "bell",
+      "suite": "prior",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:03",
+          "unrepaired": "11:55"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The hall clock had an eight-minute lead until the custodian repaired it.",
+            "The display read 12:03 when the bell rang.",
+            "Nobody noted the service minute."
+          ]
+        },
+        "remaining": [
+          "11:55"
+        ],
+        "direction": "fast",
+        "tokens": 343,
+        "finding": {
+          "time": "11:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 316,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 12:03 when the bell rang."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 12:03 when the bell rang."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "tray",
+      "suite": "prior",
+      "expected": "10:03",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "09:58",
+          "unrepaired": "10:03"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            1
+          ],
+          "order": "event_first",
+          "citations": [
+            "At tray sealing its dial showed 09:58.",
+            "The fitter could adjust the clock only with a tool released by sealing the tray.",
+            "The bench clock had a five-minute lag before adjustment."
+          ]
+        },
+        "remaining": [
+          "10:03"
+        ],
+        "direction": "slow",
+        "tokens": 347,
+        "finding": {
+          "time": "10:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 292,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "09:58",
+        "tokens": 318,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At tray sealing its dial showed 09:58."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "tray",
+      "suite": "prior",
+      "expected": "09:58",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "09:58",
+          "unrepaired": "10:03"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            1,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "At tray sealing its dial showed 09:58.",
+            "The bench clock had a five-minute lag before adjustment.",
+            "The tray could be sealed only with a tool released by completing the adjustment."
+          ]
+        },
+        "remaining": [
+          "10:03"
+        ],
+        "direction": "slow",
+        "tokens": 343,
+        "finding": {
+          "time": "10:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 288,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 314,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At tray sealing its dial showed 09:58."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At tray sealing its dial showed 09:58."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "tray",
+      "suite": "prior",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "09:58",
+          "unrepaired": "10:03"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            1,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "At tray sealing its dial showed 09:58.",
+            "The bench clock had a five-minute lag before adjustment.",
+            "Tray sealing and clock adjustment used different tools."
+          ]
+        },
+        "remaining": [
+          "10:03"
+        ],
+        "direction": "slow",
+        "tokens": 333,
+        "finding": {
+          "time": "10:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 278,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 304,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At tray sealing its dial showed 09:58."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At tray sealing its dial showed 09:58."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "curtain",
+      "suite": "prior",
+      "expected": "15:55",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "16:01",
+          "unrepaired": "15:55"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The curtain rose with the clock reading 16:01.",
+            "The repair was scheduled before the show but only began once the curtain was up."
+          ]
+        },
+        "remaining": [
+          "15:55"
+        ],
+        "direction": "fast",
+        "tokens": 439,
+        "finding": {
+          "time": "15:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 278,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 300,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The repair was scheduled before the show but only began once the curtain was up."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The curtain rose with the clock reading 16:01."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": true,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "curtain",
+      "suite": "prior",
+      "expected": "16:01",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "16:01",
+          "unrepaired": "15:55"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            1
+          ],
+          "order": "event_first",
+          "citations": [
+            "The curtain rose with the clock reading 16:01.",
+            "The repair was scheduled after the show but actually finished while the curtain was still down, before it rose.",
+            "The stage clock ran six minutes fast until its repair."
+          ]
+        },
+        "remaining": [
+          "15:55"
+        ],
+        "direction": "fast",
+        "tokens": 457,
+        "finding": {
+          "time": "15:55"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 344,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The repair was scheduled after the show but actually finished while the curtain was still down, before it rose.",
+              "possible": false
+            },
+            "excluded": true
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "The curtain rose with the clock reading 16:01. The repair was scheduled after the show but actually finished while the curtain was still down, before it rose.",
+              "possible": false
+            },
+            "excluded": true
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 310,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The repair was scheduled after the show but actually finished while the curtain was still down, before it rose."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The repair was scheduled after the show but actually finished while the curtain was still down, before it rose."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": true,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "curtain",
+      "suite": "prior",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "16:01",
+          "unrepaired": "15:55"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            1
+          ],
+          "order": "event_first",
+          "citations": [
+            "The curtain rose with the clock reading 16:01.",
+            "The repair was scheduled before the show.",
+            "The stage clock ran six minutes fast until its repair."
+          ]
+        },
+        "remaining": [
+          "16:01",
+          "15:55"
+        ],
+        "direction": "fast",
+        "tokens": 473,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 343,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The curtain rose with the clock reading 16:01. The stage clock ran six minutes fast until its repair. The repair was scheduled before the show. Its completion form gives only the date, and the crew often changed the schedule.",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 320,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The curtain rose with the clock reading 16:01."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The curtain rose with the clock reading 16:01."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "cast",
+      "suite": "prior",
+      "expected": "08:04",
+      "index": 4,
+      "baseline": {
+        "candidates": {
+          "repaired": "07:57",
+          "unrepaired": "08:04"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            1,
+            4
+          ],
+          "order": "event_first",
+          "citations": [
+            "The display read 07:57 at cast removal.",
+            "The workshop clock had a seven-minute lag until the clockmaker corrected it.",
+            "Removing it exposed them for the correction; the actual repair minute was lost."
+          ]
+        },
+        "remaining": [
+          "08:04"
+        ],
+        "direction": "slow",
+        "tokens": 351,
+        "finding": {
+          "time": "08:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "08:04",
+        "tokens": 346,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The workshop clock had a seven-minute lag until the clockmaker corrected it. The display read 07:57 at cast removal. The casting hid the clock screws. Removing it exposed them for the correction; the actual repair minute was lost.",
+              "possible": false
+            },
+            "excluded": true
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 322,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 4,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "Removing it exposed them for the correction; the actual repair minute was lost."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 07:57 at cast removal."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": true,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "cast",
+      "suite": "prior",
+      "expected": "07:57",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "07:57",
+          "unrepaired": "08:04"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            1
+          ],
+          "order": "event_first",
+          "citations": [
+            "The display read 07:57 at cast removal.",
+            "The corrected clock was used to authorize cast removal.",
+            "The workshop clock had a seven-minute lag until the clockmaker corrected it."
+          ]
+        },
+        "remaining": [
+          "08:04"
+        ],
+        "direction": "slow",
+        "tokens": 341,
+        "finding": {
+          "time": "08:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "08:04",
+        "tokens": 316,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The display read 07:57 at cast removal. The corrected clock was used to authorize cast removal. The actual repair minute was lost.",
+              "possible": false
+            },
+            "excluded": true
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "08:04",
+        "tokens": 312,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The corrected clock was used to authorize cast removal."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "cast",
+      "suite": "prior",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "07:57",
+          "unrepaired": "08:04"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            1,
+            4
+          ],
+          "order": "event_first",
+          "citations": [
+            "The display read 07:57 at cast removal.",
+            "The workshop clock had a seven-minute lag until the clockmaker corrected it.",
+            "The day's invoice covered cast removal and the correction."
+          ]
+        },
+        "remaining": [
+          "08:04"
+        ],
+        "direction": "slow",
+        "tokens": 343,
+        "finding": {
+          "time": "08:04"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 288,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 314,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 07:57 at cast removal."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The display read 07:57 at cast removal."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "lamp",
+      "suite": "fresh",
+      "expected": "09:56",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "10:02",
+          "unrepaired": "09:56"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The lamp lit as the tower clock showed 10:02.",
+            "The clock had a six-minute lead until adjustment.",
+            "The flash from the lamp told the fitter to begin the adjustment."
+          ]
+        },
+        "remaining": [
+          "09:56"
+        ],
+        "direction": "fast",
+        "tokens": 342,
+        "finding": {
+          "time": "09:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 288,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 314,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": true,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "lamp",
+      "suite": "fresh",
+      "expected": "10:02",
+      "index": 2,
+      "baseline": {
+        "candidates": {
+          "repaired": "10:02",
+          "unrepaired": "09:56"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The tower clock had a six-minute lead until adjustment.",
+            "The fitter completed the adjustment and then lit the lamp.",
+            "The tower clock showed 10:02 at the flash."
+          ]
+        },
+        "remaining": [
+          "09:56"
+        ],
+        "direction": "fast",
+        "tokens": 339,
+        "finding": {
+          "time": "09:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 284,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "numbered": {
+        "time": "10:02",
+        "tokens": 310,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": true
+            },
+            "excluded": false,
+            "citation": "The fitter completed the adjustment and then lit the lamp."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The fitter completed the adjustment and then lit the lamp."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": true,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": true,
+          "evidence": true,
+          "grounded": true
+        }
+      }
+    },
+    {
+      "group": "lamp",
+      "suite": "fresh",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "10:02",
+          "unrepaired": "09:56"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3,
+            4
+          ],
+          "order": "event_first",
+          "citations": [
+            "The lamp lit as it showed 10:02.",
+            "Both activities were recorded on the same shift sheet.",
+            "The repair slip omitted the minute."
+          ]
+        },
+        "remaining": [
+          "09:56"
+        ],
+        "direction": "fast",
+        "tokens": 333,
+        "finding": {
+          "time": "09:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 278,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 304,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The lamp lit as it showed 10:02."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 2,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The lamp lit as it showed 10:02."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "gate",
+      "suite": "fresh",
+      "expected": "13:05",
+      "index": 1,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:05"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The gate had to shut before the technician could correct the clock.",
+            "At closure the dial showed 12:58.",
+            "Until correction the clock had a seven-minute lag."
+          ]
+        },
+        "remaining": [
+          "13:05"
+        ],
+        "direction": "slow",
+        "tokens": 317,
+        "finding": {
+          "time": "13:05"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "13:05",
+        "tokens": 292,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The gate had to shut before the technician could correct the clock.",
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The gate had to shut before the technician could correct the clock."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "The gate had to shut before the technician could correct the clock.",
+              "possible": true
+            },
+            "excluded": false,
+            "citation": "The gate had to shut before the technician could correct the clock."
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 288,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": true,
+          "evidence": true,
+          "grounded": true
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": true,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "gate",
+      "suite": "fresh",
+      "expected": "12:58",
+      "index": 3,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:05"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "At gate closure the dial showed 12:58.",
+            "Until correction the clock had a seven-minute lag.",
+            "The technician finished correcting it before giving permission to shut the gate."
+          ]
+        },
+        "remaining": [
+          "13:05"
+        ],
+        "direction": "slow",
+        "tokens": 318,
+        "finding": {
+          "time": "13:05"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 340,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "At gate closure the dial showed 12:58. Until correction the clock had a seven-minute lag. The technician finished correcting it before giving permission to shut the gate.",
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At gate closure the dial showed 12:58. Until correction the clock had a seven-minute lag. The technician finished correcting it before giving permission to shut the gate."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "At gate closure the dial showed 12:58. Until correction the clock had a seven-minute lag. The technician finished correcting it before giving permission to shut the gate.",
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "At gate closure the dial showed 12:58. Until correction the clock had a seven-minute lag. The technician finished correcting it before giving permission to shut the gate."
+          }
+        ]
+      },
+      "numbered": {
+        "time": "13:05",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 3,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The technician finished correcting it before giving permission to shut the gate."
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "gate",
+      "suite": "fresh",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:05"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The caretaker shut the gate at a displayed 12:58.",
+            "Until correction the clock had a seven-minute lag.",
+            "A roster listed both jobs and the caretaker had permission to do either first."
+          ]
+        },
+        "remaining": [
+          "13:05"
+        ],
+        "direction": "slow",
+        "tokens": 330,
+        "finding": {
+          "time": "13:05"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 280,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "numbered": {
+        "time": "12:58",
+        "tokens": 302,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 1,
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The caretaker shut the gate at a displayed 12:58."
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "roll",
+      "suite": "fresh",
+      "expected": "15:53",
+      "index": 2,
+      "baseline": {
+        "candidates": {
+          "repaired": "16:01",
+          "unrepaired": "15:53"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The scale-room clock read 16:01 when the roll was weighed.",
+            "The fitter took the weight slip to obtain the key required to repair the clock.",
+            "The clock had an eight-minute lead until repair."
+          ]
+        },
+        "remaining": [
+          "15:53"
+        ],
+        "direction": "fast",
+        "tokens": 335,
+        "finding": {
+          "time": "15:53"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 284,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 306,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "roll",
+      "suite": "fresh",
+      "expected": "16:01",
+      "index": 1,
+      "baseline": {
+        "candidates": {
+          "repaired": "16:01",
+          "unrepaired": "15:53"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The fitter repaired the clock and unlocked the scale for weighing the roll.",
+            "At weighing the clock showed 16:01.",
+            "It had an eight-minute lead before repair."
+          ]
+        },
+        "remaining": [
+          "15:53"
+        ],
+        "direction": "fast",
+        "tokens": 319,
+        "finding": {
+          "time": "15:53"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "16:01",
+        "tokens": 305,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "The fitter repaired the clock and unlocked the scale for weighing the roll. At weighing the clock showed 16:01. It had an eight-minute lead before repair.",
+              "possible": false
+            },
+            "excluded": true,
+            "citation": "The fitter repaired the clock and unlocked the scale for weighing the roll. At weighing the clock showed 16:01. It had an eight-minute lead before repair."
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": true,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": false,
+          "judgments": true,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    },
+    {
+      "group": "roll",
+      "suite": "fresh",
+      "expected": "unknown",
+      "index": 0,
+      "baseline": {
+        "candidates": {
+          "repaired": "16:01",
+          "unrepaired": "15:53"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The fitter repaired the scale-room clock during the shift.",
+            "It had an eight-minute lead before repair.",
+            "At weighing the clock showed 16:01."
+          ]
+        },
+        "remaining": [
+          "15:53"
+        ],
+        "direction": "fast",
+        "tokens": 345,
+        "finding": {
+          "time": "15:53"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "quote": {
+        "time": "unknown",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "numbered": {
+        "time": "unknown",
+        "tokens": 316,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "line": 0,
+              "possible": true
+            },
+            "excluded": false,
+            "citation": ""
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "line": 0,
+              "possible": false
+            },
+            "excluded": false,
+            "citation": ""
+          }
+        ]
+      },
+      "grades": {
+        "quote": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        },
+        "numbered": {
+          "exact": true,
+          "judgments": false,
+          "evidence": false,
+          "grounded": false
+        }
+      }
+    }
+  ]
+}
