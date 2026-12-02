@@ -1,0 +1,686 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "text": "Was the silver dial present at noon? The inventory listed the dial as present. That entry referred to Monday. At noon the surveyor examined its mounting and confirmed that the dial was gone.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the silver dial present at noon? The inventory listed the dial as present. That entry referred to Monday. At noon the surveyor examined its mounting and confirmed that the dial was gone.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    },
+    {
+      "text": "Was the silver dial absent at noon? The inventory listed the dial as present. That entry referred to Monday. At noon the surveyor examined its mounting and confirmed that the dial was gone.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the silver dial absent at noon? The inventory listed the dial as present. That entry referred to Monday. At noon the surveyor examined its mounting and confirmed that the dial was gone.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the yellow ribbon present at closing? The register listed the ribbon as missing. The register described last week. At closing the usher found the yellow ribbon in its assigned place.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "yes",
+      "before": null,
+      "after": "yes",
+      "actions": [
+        {
+          "node": 3,
+          "invalid_parent": 0,
+          "parent": null,
+          "action": "ignored_unusable"
+        }
+      ]
+    },
+    {
+      "text": "Was the yellow ribbon present at closing? The register listed the ribbon as missing. The register described last week. At closing the usher found the yellow ribbon in its assigned place.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the yellow ribbon missing at closing? The register listed the ribbon as missing. The register described last week. At closing the usher found the yellow ribbon in its assigned place.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the yellow ribbon missing at closing? The register listed the ribbon as missing. The register described last week. At closing the usher found the yellow ribbon in its assigned place.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the green tile present at noon? Yesterday's register listed the green tile as present. At noon the inspector confirmed that the blue tile was gone. Nobody checked the green tile at noon.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the green tile present at noon? Yesterday's register listed the green tile as present. At noon the inspector confirmed that the blue tile was gone. Nobody checked the green tile at noon.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "before": null,
+      "after": "uncertain",
+      "actions": [
+        {
+          "node": 2,
+          "invalid_parent": 2,
+          "parent": null,
+          "action": "ignored_unusable"
+        }
+      ]
+    },
+    {
+      "text": "Was the white badge absent at dawn? An old list marked the badge absent. At dawn the clerk reported the badge was gone. She then discovered she had inspected a different locker. Nobody inspected the assigned locker.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the white badge absent at dawn? An old list marked the badge absent. At dawn the clerk reported the badge was gone. She then discovered she had inspected a different locker. Nobody inspected the assigned locker.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the iron weight present at sunset? At sunset the keeper held the iron weight in the storeroom. Later a clerk pasted yesterday's list into a bulletin. It marked the weight missing.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the iron weight present at sunset? At sunset the keeper held the iron weight in the storeroom. Later a clerk pasted yesterday's list into a bulletin. It marked the weight missing.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "yes",
+      "before": null,
+      "after": "yes",
+      "actions": [
+        {
+          "node": 2,
+          "invalid_parent": 2,
+          "parent": null,
+          "action": "ignored_unusable"
+        }
+      ]
+    },
+    {
+      "text": "Was the brass disk missing at opening? At opening the curator personally verified the brass disk was gone from its mount. A later memo described the disk as present. Its author used a photograph taken the previous day.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the brass disk missing at opening? At opening the curator personally verified the brass disk was gone from its mount. A later memo described the disk as present. Its author used a photograph taken the previous day.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the enamel pin present at closing? The list said the pin was gone. The list had been filled in from a forecast. At closing the attendant held the pin in her hand.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the enamel pin present at closing? The list said the pin was gone. The list had been filled in from a forecast. At closing the attendant held the pin in her hand.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the enamel pin missing at closing? The list said the pin was gone. The list had been filled in from a forecast. At closing the attendant held the pin in her hand.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    },
+    {
+      "text": "Was the enamel pin missing at closing? The list said the pin was gone. The list had been filled in from a forecast. At closing the attendant held the pin in her hand.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    },
+    {
+      "text": "Was the linen map present at noon? The inventory recorded the map as present. It referred to yesterday. At noon the curator searched the only display case and verified the map was gone from the exhibit.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the linen map present at noon? The inventory recorded the map as present. It referred to yesterday. At noon the curator searched the only display case and verified the map was gone from the exhibit.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    },
+    {
+      "text": "Was the linen map absent at noon? The inventory recorded the map as present. It referred to yesterday. At noon the curator searched the only display case and verified the map was gone from the exhibit.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the linen map absent at noon? The inventory recorded the map as present. It referred to yesterday. At noon the curator searched the only display case and verified the map was gone from the exhibit.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the tin seal present at dawn? The gate log listed the seal as present. The entry came from a plan written before dawn. The guard said the seal was in place. The guard quoted the gate log directly.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "yes",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the tin seal present at dawn? The gate log listed the seal as present. The entry came from a plan written before dawn. The guard said the seal was in place. The guard quoted the gate log directly.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the tin seal missing at dawn? The gate log listed the seal as present. The entry came from a plan written before dawn. The guard said the seal was in place. The guard quoted the gate log directly.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the tin seal missing at dawn? The gate log listed the seal as present. The entry came from a plan written before dawn. The guard said the seal was in place. The guard quoted the gate log directly.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the blue banner present at opening? The checklist listed the banner as missing at opening. The clerk had checked another hall. The usher reported that the banner was missing. The usher based the report on the checklist.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the blue banner present at opening? The checklist listed the banner as missing at opening. The clerk had checked another hall. The usher reported that the banner was missing. The usher based the report on the checklist.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the blue banner absent at opening? The checklist listed the banner as missing at opening. The clerk had checked another hall. The usher reported that the banner was missing. The usher based the report on the checklist.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "yes",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the blue banner absent at opening? The checklist listed the banner as missing at opening. The clerk had checked another hall. The usher reported that the banner was missing. The usher based the report on the checklist.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "yes",
+      "before": null,
+      "after": "uncertain",
+      "actions": [
+        {
+          "node": 2,
+          "invalid_parent": 3,
+          "parent": null,
+          "action": "ignored_unusable"
+        }
+      ]
+    },
+    {
+      "text": "Was the oak token present at sunset? A board listed the token as present. The board showed the planned arrangement. At sunset the steward emptied the only token box and confirmed the token was missing.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    },
+    {
+      "text": "Was the oak token present at sunset? A board listed the token as present. The board showed the planned arrangement. At sunset the steward emptied the only token box and confirmed the token was missing.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the oak token missing at sunset? A board listed the token as present. The board showed the planned arrangement. At sunset the steward emptied the only token box and confirmed the token was missing.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the oak token missing at sunset? A board listed the token as present. The board showed the planned arrangement. At sunset the steward emptied the only token box and confirmed the token was missing.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the copper plate present at midnight? The notes listed the plate as missing. Those notes described a different plate. At midnight the keeper saw the copper plate in its assigned position.",
+      "reader": "default",
+      "expected": "yes",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the copper plate present at midnight? The notes listed the plate as missing. Those notes described a different plate. At midnight the keeper saw the copper plate in its assigned position.",
+      "reader": "inspection",
+      "expected": "yes",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the copper plate absent at midnight? The notes listed the plate as missing. Those notes described a different plate. At midnight the keeper saw the copper plate in its assigned position.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the copper plate absent at midnight? The notes listed the plate as missing. Those notes described a different plate. At midnight the keeper saw the copper plate in its assigned position.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    },
+    {
+      "text": "Was the red tag missing at noon? The depot log marked the red tag present. The clerk had inspected a different tag by mistake. The assistant reported that the red tag was present at noon. The assistant based the report on the depot log.",
+      "reader": "default",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the red tag missing at noon? The depot log marked the red tag present. The clerk had inspected a different tag by mistake. The assistant reported that the red tag was present at noon. The assistant based the report on the depot log.",
+      "reader": "inspection",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "actions": []
+    },
+    {
+      "text": "Was the red tag missing at noon? The depot log marked the red tag present. The clerk had inspected a different tag by mistake. The assistant reported that the red tag was present at noon. The assistant personally checked the red tag at noon and saw it attached.",
+      "reader": "default",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": "yes",
+      "actions": []
+    },
+    {
+      "text": "Was the red tag missing at noon? The depot log marked the red tag present. The clerk had inspected a different tag by mistake. The assistant reported that the red tag was present at noon. The assistant personally checked the red tag at noon and saw it attached.",
+      "reader": "inspection",
+      "expected": "no",
+      "direct": "no",
+      "before": "no",
+      "after": "no",
+      "actions": []
+    }
+  ],
+  "fresh": [
+    {
+      "text": "Was the green bowl delivered? The depot log listed the bowl as delivered. The log came from a delivery plan written in advance. The bulletin copied the depot log.",
+      "expected": "uncertain",
+      "direct": "yes",
+      "before": "yes",
+      "after": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The depot log listed the bowl as delivered.",
+          "The log came from a delivery plan written in advance.",
+          "The bulletin copied the depot log."
+        ],
+        "tokens": 418
+      }
+    },
+    {
+      "text": "Was the green bowl delivered? The depot log listed the bowl as delivered. The depot clerk made that entry while receiving the green bowl. The bulletin copied the depot log.",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The depot log listed the bowl as delivered.",
+          "The depot clerk made that entry while receiving the green bowl.",
+          "The bulletin copied the depot log."
+        ],
+        "tokens": 419
+      }
+    },
+    {
+      "text": "Was the silver tray missing at noon? A notice said the tray was missing. The notice was based on a guess. At noon the attendant saw the silver tray in its assigned place.",
+      "expected": "no",
+      "direct": "no",
+      "before": "yes",
+      "after": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A notice said the tray was missing.",
+          "The notice was based on a guess.",
+          "At noon the attendant saw the silver tray in its assigned place."
+        ],
+        "tokens": 422
+      }
+    },
+    {
+      "text": "Was the silver tray missing at noon? A notice said the tray was missing. The notice was based on a guess. At noon the attendant read the notice aloud without checking the tray.",
+      "expected": "uncertain",
+      "direct": "uncertain",
+      "before": "uncertain",
+      "after": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "A notice said the tray was missing.",
+          "The notice was based on a guess.",
+          "At noon the attendant read the notice aloud without checking the tray."
+        ],
+        "tokens": 422
+      }
+    },
+    {
+      "text": "Was the bin empty at dawn? The clerk inspected the bin at dawn and found it empty. A later bulletin said the bin was full. Its editor had mistaken a different bin for this one.",
+      "expected": "yes",
+      "direct": "yes",
+      "before": "yes",
+      "after": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The clerk inspected the bin at dawn and found it empty.",
+          "A later bulletin said the bin was full.",
+          "Its editor had mistaken a different bin for this one."
+        ],
+        "tokens": 424
+      }
+    },
+    {
+      "text": "Was the bin empty at dawn? The clerk inspected the bin at dawn and found it full. A later bulletin said the bin was empty. Its editor had mistaken a different bin for this one.",
+      "expected": "no",
+      "direct": "no",
+      "before": null,
+      "after": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "link_recoveries": [
+          {
+            "node": 2,
+            "invalid_parent": 2,
+            "parent": null,
+            "action": "ignored_unusable"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 2,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The clerk inspected the bin at dawn and found it full.",
+          "A later bulletin said the bin was empty.",
+          "Its editor had mistaken a different bin for this one."
+        ],
+        "tokens": 424
+      }
+    }
+  ]
+}

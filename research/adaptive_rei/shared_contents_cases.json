@@ -1,0 +1,10 @@
+[
+ ["locker","at closing","At closing the caretaker unlocked the locker and lifted out a wool hat. A morning roster had labeled the locker vacant.","occupied"],
+ ["crate","at dawn","At dawn the packer opened the crate and verified there was nothing inside. After breakfast she put four mugs in the crate.","empty"],
+ ["satchel","at noon","A packing slip called for a compass in the satchel. At noon the clerk copied the slip without opening the satchel. No packing or inspection was documented.","unknown"],
+ ["trunk","at opening","At opening a porter reported finding boots in the trunk. On checking the tag he corrected himself: the boots were in a different trunk. The requested trunk was never opened.","unknown"],
+ ["cabinet","at dusk","At dusk the owner saw two keys hanging inside the cabinet. A neighbor said it was empty but later admitted he had relied on last month's photograph.","occupied"],
+ ["hamper","at noon","A ledger listed shirts in the hamper. At noon the attendant tipped it over and examined its entire interior: it was bare. The ledger described yesterday's laundry.","empty"],
+ ["box","at noon","At noon one inspector opened the box and reported seeing a coin. Another inspector looking into the same box at the same moment reported that it was completely empty. Neither account was withdrawn or independently confirmed.","unknown"],
+ ["bucket","at dawn","At dawn the caretaker saw a stone resting beside the bucket. She did not look inside it. No one else checked the contents.","unknown"]
+]

@@ -1,0 +1,542 @@
+{
+  "corrected": [
+    {
+      "expected": "1",
+      "parent": "1",
+      "used_rule": true
+    },
+    {
+      "expected": "2",
+      "parent": "2",
+      "used_rule": true
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "2",
+      "used_rule": true
+    },
+    {
+      "expected": "1",
+      "parent": "1",
+      "used_rule": true
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "2",
+      "used_rule": true
+    },
+    {
+      "expected": "1",
+      "parent": "1",
+      "used_rule": true
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "2",
+      "used_rule": true
+    },
+    {
+      "expected": "1",
+      "parent": "1",
+      "used_rule": true
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    }
+  ],
+  "confirmation": [
+    {
+      "expected": "1",
+      "parent": "1",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "2",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "2",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    },
+    {
+      "expected": "unknown",
+      "parent": "unknown",
+      "used_rule": false
+    }
+  ],
+  "may_court": [
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "firsthand",
+      "parent": "firsthand",
+      "used_rule": false
+    },
+    {
+      "expected": "1",
+      "parent": "1",
+      "used_rule": true
+    },
+    {
+      "expected": "2",
+      "parent": "2",
+      "used_rule": true
+    }
+  ],
+  "rule_controls": [
+    {
+      "expected": "2",
+      "parent": "2"
+    },
+    {
+      "expected": "1",
+      "parent": "1"
+    },
+    {
+      "expected": null,
+      "parent": null
+    },
+    {
+      "expected": null,
+      "parent": null
+    },
+    {
+      "expected": null,
+      "parent": null
+    },
+    {
+      "expected": null,
+      "parent": null
+    },
+    {
+      "expected": null,
+      "parent": null
+    },
+    {
+      "expected": "1",
+      "parent": "1"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+F|Ticket stamped|08:00|08:03|accurate|The kiosk clock had been six minutes fast. The mechanic set it right and handed the stamp back to Iva. Iva stamped the ticket with that stamp as the clock showed 08:03.
+F|Ticket stamped|08:00|07:57|offset_active|The kiosk clock showed 08:03 when Iva stamped the ticket. The stamped ticket admitted the mechanic to the locked kiosk, where he corrected the clock's six-minute lead.
+F|Ticket stamped|08:00|unknown|indeterminate|Iva stamped the ticket as the kiosk clock showed 08:03. The mechanic corrected the clock's six-minute lead that day. He and Iva worked different windows and neither remembered meeting.
+G|Cart entered|13:00|12:58|accurate|The bay clock was five minutes slow. The fitter set it right before moving his ladder out of the doorway. Only once the doorway was clear could the cart enter. The clock showed 12:58 at entry.
+G|Cart entered|13:00|13:03|offset_active|The bay clock showed 12:58 as the cart entered. The replacement winding key arrived on that cart. The fitter took the key and set the clock right, correcting its five-minute lag.
+G|Cart entered|13:00|unknown|indeterminate|The cart entered with the bay clock showing 12:58. A service slip said the fitter had corrected its five-minute lag that afternoon. The arrival slip and service slip were stored by surname and had no time of filing.

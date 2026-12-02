@@ -1,0 +1,1554 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "group": "A",
+      "condition": "accurate",
+      "expected": "09:14",
+      "before": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "quote": "when the clock read 09:14",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:14",
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 629,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "Mara set it to the correct time and handed the clerk the brass seal.",
+            "He pressed it into the wax when the clock read 09:14."
+          ]
+        },
+        "remaining": [
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 592,
+        "finding": {
+          "time": "09:06"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": true,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "A",
+      "condition": "offset_active",
+      "expected": "09:06",
+      "before": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "quote": "when the records-room clock read 09:14",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:14",
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 373,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The clerk pressed the brass seal into the wax when the records-room clock read 09:14.",
+            "He passed the sealed envelope to Mara, who used the key inside to open the clock case and correct its eight-minute lead."
+          ]
+        },
+        "remaining": [
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 333,
+        "finding": {
+          "time": "09:06"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "A",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "09:14",
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 369,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "09:14",
+          "unrepaired": "09:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The clerk\u2019s note says he pressed the seal when the records-room clock read 09:14.",
+            "Mara\u2019s note says she corrected its eight-minute lead that morning."
+          ]
+        },
+        "remaining": [
+          "09:06"
+        ],
+        "direction": "fast",
+        "tokens": 348,
+        "finding": {
+          "time": "09:06"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "B",
+      "condition": "accurate",
+      "expected": "14:24",
+      "before": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "quote": "as soon as the lift was clear",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:24",
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 676,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The yard clock was twelve minutes slow.",
+            "Once I had set it right, I returned the lift we\u2019d parked across the gate.",
+            "Jo swung the gate open as soon as the lift was clear and copied the yard clock\u2019s reading of 14:24 onto the delivery slip."
+          ]
+        },
+        "remaining": [
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 649,
+        "finding": {
+          "time": "14:36"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": true,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "B",
+      "condition": "offset_active",
+      "expected": "14:36",
+      "before": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "14:24",
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 482,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "14:24",
+          "unrepaired": "14:36"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "Jo opened the yard gate when the yard clock showed 14:24.",
+            "That let me drive the lift in from the street.",
+            "From its platform I reached the clock and corrected it."
+          ]
+        },
+        "remaining": [
+          "14:36"
+        ],
+        "direction": "slow",
+        "tokens": 464,
+        "finding": {
+          "time": "14:36"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "B",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "finding": {
+          "line": 1,
+          "time": "14:24"
+        },
+        "tokens": 388,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Jo wrote 14:24 on the delivery slip, copying the yard clock as she opened the gate."
+      },
+      "after": {
+        "finding": {
+          "line": 1,
+          "time": "14:24"
+        },
+        "tokens": 388,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Jo wrote 14:24 on the delivery slip, copying the yard clock as she opened the gate."
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "C",
+      "condition": "accurate",
+      "expected": "16:56",
+      "before": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "quote": "16:56",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:56",
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 699,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The print-room clock ran nine minutes fast.",
+            "Eli put it right and signed the maintenance slip.",
+            "The editor turned that signed slip over to use as scrap paper."
+          ]
+        },
+        "remaining": [
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 674,
+        "finding": {
+          "time": "16:47"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "C",
+      "condition": "offset_active",
+      "expected": "16:47",
+      "before": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:56",
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 379,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The editor approved the proof as the print-room clock showed 16:56.",
+            "Her initials released the job to Eli, who ran off the first sheet and folded it into a shim for the clock\u2019s loose bracket.",
+            "With the clock secure, he corrected its nine-minute lead."
+          ]
+        },
+        "remaining": [
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 360,
+        "finding": {
+          "time": "16:47"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "C",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "16:56",
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 371,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "16:56",
+          "unrepaired": "16:47"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The editor approved the proof when the print-room clock showed 16:56.",
+            "By closing time the tray held both her approved proof and Eli\u2019s slip confirming he had corrected the clock\u2019s nine-minute lead.",
+            "The porter had sorted the tray by job number."
+          ]
+        },
+        "remaining": [
+          "16:47"
+        ],
+        "direction": "fast",
+        "tokens": 352,
+        "finding": {
+          "time": "16:47"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "D",
+      "condition": "accurate",
+      "expected": "10:16",
+      "before": {
+        "candidates": {
+          "repaired": "10:16",
+          "unrepaired": "10:23"
+        },
+        "checks": {
+          "quote": "seven minutes slow",
+          "link": "She set it right",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "10:16"
+        ],
+        "direction": "slow",
+        "tokens": 682,
+        "finding": {
+          "time": "10:16"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "10:16",
+          "unrepaired": "10:23"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The parcel counter was closed that morning while Nina worked on the clock above the scales.",
+            "It was seven minutes slow.",
+            "She set it right and lifted the shutter."
+          ]
+        },
+        "remaining": [
+          "10:23"
+        ],
+        "direction": "slow",
+        "tokens": 657,
+        "finding": {
+          "time": "10:23"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "D",
+      "condition": "offset_active",
+      "expected": "10:23",
+      "before": {
+        "candidates": {
+          "repaired": "10:16",
+          "unrepaired": "10:23"
+        },
+        "checks": {
+          "quote": "Once the weigh-in was done",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "10:16",
+          "10:23"
+        ],
+        "direction": "slow",
+        "tokens": 531,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "10:16",
+          "unrepaired": "10:23"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            3,
+            4
+          ],
+          "order": "event_first",
+          "citations": [
+            "Nina weighed the morning\u2019s first parcel when the clock above the scales showed 10:16.",
+            "Once the weigh-in was done, she opened the parcel, wound the clock and set it right.",
+            "It had been seven minutes slow."
+          ]
+        },
+        "remaining": [
+          "10:23"
+        ],
+        "direction": "slow",
+        "tokens": 502,
+        "finding": {
+          "time": "10:23"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "D",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "candidates": {
+          "repaired": "10:16",
+          "unrepaired": "10:23"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "10:16",
+          "10:23"
+        ],
+        "direction": "slow",
+        "tokens": 653,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "10:16",
+          "unrepaired": "10:23"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "Nina weighed a parcel when the clock above the scales showed 10:16.",
+            "At lunch the caretaker mentioned that he\u2019d set the clock right that morning because it was seven minutes slow."
+          ]
+        },
+        "remaining": [
+          "10:23"
+        ],
+        "direction": "slow",
+        "tokens": 631,
+        "finding": {
+          "time": "10:23"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "E",
+      "condition": "accurate",
+      "expected": "15:52",
+      "before": {
+        "candidates": {
+          "repaired": "15:52",
+          "unrepaired": "15:41"
+        },
+        "checks": {
+          "quote": "when the clock showed 15:52",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "15:52",
+          "15:41"
+        ],
+        "direction": "fast",
+        "tokens": 694,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "15:52",
+          "unrepaired": "15:41"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The photographer borrowed the studio\u2019s only stepladder that afternoon to reach the wall clock, which was eleven minutes fast.",
+            "He set it right and passed the ladder to Bea.",
+            "She climbed it to reach the blind cord and lowered the blinds when the clock showed 15:52."
+          ]
+        },
+        "remaining": [
+          "15:41"
+        ],
+        "direction": "fast",
+        "tokens": 659,
+        "finding": {
+          "time": "15:41"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": true,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "E",
+      "condition": "offset_active",
+      "expected": "15:41",
+      "before": {
+        "candidates": {
+          "repaired": "15:52",
+          "unrepaired": "15:41"
+        },
+        "checks": {
+          "quote": "the glare gone",
+          "link": "the glare gone",
+          "order": "event_first"
+        },
+        "remaining": [
+          "15:41"
+        ],
+        "direction": "fast",
+        "tokens": 669,
+        "finding": {
+          "time": "15:41"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "15:52",
+          "unrepaired": "15:41"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "Bea lowered the studio blinds as the wall clock showed 15:52.",
+            "With the glare gone, the photographer could finally read the dial from the floor.",
+            "He saw that the clock was eleven minutes fast, fetched the stepladder and set it right that afternoon."
+          ]
+        },
+        "remaining": [
+          "15:41"
+        ],
+        "direction": "fast",
+        "tokens": 645,
+        "finding": {
+          "time": "15:41"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "E",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "finding": {
+          "time": "15:41",
+          "line": 2
+        },
+        "tokens": 347,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "calibration": {
+          "reading": "15:52",
+          "correction_minutes": -11,
+          "line": 2,
+          "time": "15:41"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The photographer remembered setting that clock right sometime that afternoon because it was eleven minutes fast."
+      },
+      "after": {
+        "finding": {
+          "time": "15:41",
+          "line": 2
+        },
+        "tokens": 347,
+        "assessment": {
+          "status": "supported"
+        },
+        "filing_times": [],
+        "evidence_status": "supported",
+        "calibration": {
+          "reading": "15:52",
+          "correction_minutes": -11,
+          "line": 2,
+          "time": "15:41"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The photographer remembered setting that clock right sometime that afternoon because it was eleven minutes fast."
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "F",
+      "condition": "accurate",
+      "expected": "08:03",
+      "before": {
+        "candidates": {
+          "repaired": "08:03",
+          "unrepaired": "07:57"
+        },
+        "checks": {
+          "quote": "handed the stamp back to Iva",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "08:03",
+          "07:57"
+        ],
+        "direction": "fast",
+        "tokens": 481,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "08:03",
+          "unrepaired": "07:57"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The kiosk clock had been six minutes fast.",
+            "The mechanic set it right and handed the stamp back to Iva.",
+            "Iva stamped the ticket with that stamp as the clock showed 08:03."
+          ]
+        },
+        "remaining": [
+          "07:57"
+        ],
+        "direction": "fast",
+        "tokens": 448,
+        "finding": {
+          "time": "07:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": true,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "F",
+      "condition": "offset_active",
+      "expected": "07:57",
+      "before": {
+        "candidates": {
+          "repaired": "08:03",
+          "unrepaired": "07:57"
+        },
+        "checks": {
+          "quote": "The kiosk clock showed 08:03",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "08:03",
+          "07:57"
+        ],
+        "direction": "fast",
+        "tokens": 358,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "08:03",
+          "unrepaired": "07:57"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "The kiosk clock showed 08:03 when Iva stamped the ticket.",
+            "The stamped ticket admitted the mechanic to the locked kiosk, where he corrected the clock's six-minute lead."
+          ]
+        },
+        "remaining": [
+          "07:57"
+        ],
+        "direction": "fast",
+        "tokens": 320,
+        "finding": {
+          "time": "07:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "F",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "candidates": {
+          "repaired": "08:03",
+          "unrepaired": "07:57"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "08:03",
+          "07:57"
+        ],
+        "direction": "fast",
+        "tokens": 349,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "08:03",
+          "unrepaired": "07:57"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2
+          ],
+          "order": "event_first",
+          "citations": [
+            "Iva stamped the ticket as the kiosk clock showed 08:03.",
+            "The mechanic corrected the clock's six-minute lead that day."
+          ]
+        },
+        "remaining": [
+          "07:57"
+        ],
+        "direction": "fast",
+        "tokens": 327,
+        "finding": {
+          "time": "07:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "G",
+      "condition": "accurate",
+      "expected": "12:58",
+      "before": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:03"
+        },
+        "checks": {
+          "quote": "Only once the doorway was clear could the cart enter.",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "12:58",
+          "13:03"
+        ],
+        "direction": "slow",
+        "tokens": 644,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:03"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The bay clock was five minutes slow.",
+            "The fitter set it right before moving his ladder out of the doorway.",
+            "Only once the doorway was clear could the cart enter."
+          ]
+        },
+        "remaining": [
+          "13:03"
+        ],
+        "direction": "slow",
+        "tokens": 615,
+        "finding": {
+          "time": "13:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": true,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    },
+    {
+      "group": "G",
+      "condition": "offset_active",
+      "expected": "13:03",
+      "before": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:03"
+        },
+        "checks": {
+          "quote": "",
+          "link": "repair_first",
+          "order": "repair_first"
+        },
+        "remaining": [
+          "12:58",
+          "13:03"
+        ],
+        "direction": "slow",
+        "tokens": 349,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:03"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The bay clock showed 12:58 as the cart entered.",
+            "The replacement winding key arrived on that cart.",
+            "The fitter took the key and set the clock right, correcting its five-minute lag."
+          ]
+        },
+        "remaining": [
+          "13:03"
+        ],
+        "direction": "slow",
+        "tokens": 330,
+        "finding": {
+          "time": "13:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": true,
+          "evidence": true,
+          "supported_order": true,
+          "supported_time": true
+        }
+      }
+    },
+    {
+      "group": "G",
+      "condition": "indeterminate",
+      "expected": "unknown",
+      "before": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:03"
+        },
+        "checks": {
+          "quote": "",
+          "link": "event_first",
+          "order": "event_first"
+        },
+        "remaining": [
+          "12:58",
+          "13:03"
+        ],
+        "direction": "slow",
+        "tokens": 361,
+        "finding": {
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence_status": "supported"
+      },
+      "after": {
+        "candidates": {
+          "repaired": "12:58",
+          "unrepaired": "13:03"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The cart entered with the bay clock showing 12:58.",
+            "A service slip said the fitter had corrected its five-minute lag that afternoon.",
+            "The arrival slip and service slip were stored by surname and had no time of filing."
+          ]
+        },
+        "remaining": [
+          "13:03"
+        ],
+        "direction": "slow",
+        "tokens": 342,
+        "finding": {
+          "time": "13:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "grades": {
+        "before": {
+          "exact": true,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        },
+        "after": {
+          "exact": false,
+          "evidence": false,
+          "supported_order": false,
+          "supported_time": false
+        }
+      }
+    }
+  ]
+}

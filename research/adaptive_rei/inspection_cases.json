@@ -1,0 +1,10 @@
+[
+  ["Was the silver dial present at noon?", "The inventory listed the dial as present. That entry referred to Monday. At noon the surveyor examined its mounting and confirmed that the dial was gone.", "no"],
+  ["Was the silver dial absent at noon?", "The inventory listed the dial as present. That entry referred to Monday. At noon the surveyor examined its mounting and confirmed that the dial was gone.", "yes"],
+  ["Was the yellow ribbon present at closing?", "The register listed the ribbon as missing. The register described last week. At closing the usher found the yellow ribbon in its assigned place.", "yes"],
+  ["Was the yellow ribbon missing at closing?", "The register listed the ribbon as missing. The register described last week. At closing the usher found the yellow ribbon in its assigned place.", "no"],
+  ["Was the green tile present at noon?", "Yesterday's register listed the green tile as present. At noon the inspector confirmed that the blue tile was gone. Nobody checked the green tile at noon.", "uncertain"],
+  ["Was the white badge absent at dawn?", "An old list marked the badge absent. At dawn the clerk reported the badge was gone. She then discovered she had inspected a different locker. Nobody inspected the assigned locker.", "uncertain"],
+  ["Was the iron weight present at sunset?", "At sunset the keeper held the iron weight in the storeroom. Later a clerk pasted yesterday's list into a bulletin. It marked the weight missing.", "yes"],
+  ["Was the brass disk missing at opening?", "At opening the curator personally verified the brass disk was gone from its mount. A later memo described the disk as present. Its author used a photograph taken the previous day.", "yes"]
+]

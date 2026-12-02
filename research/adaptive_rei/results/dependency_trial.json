@@ -1,0 +1,1614 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "previous",
+      "pair": 1,
+      "condition": "witness",
+      "text": "Was the quilt on display at noon? The exhibit list marked the quilt as displayed at noon. The daily circular reproduced the exhibit list entry. The list entry came from a proposed layout drawn up before installation. Nobody checked the gallery for the list. The curator's message said the quilt was on display at noon. The curator personally saw the quilt hanging in the gallery at noon.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 146
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "6. The curator's message said the quilt was on display at noon.",
+          "link": "The curator personally saw the quilt hanging in the gallery at noon.",
+          "line": 6,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The curator personally saw the quilt hanging in the gallery at noon.",
+        "tokens": 339
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 6,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The exhibit list marked the quilt as displayed at noon.",
+          "The daily circular reproduced the exhibit list entry.",
+          "The list entry came from a proposed layout drawn up before installation.",
+          "Nobody checked the gallery for the list.",
+          "The curator's message said the quilt was on display at noon.",
+          "The curator personally saw the quilt hanging in the gallery at noon."
+        ],
+        "tokens": 580
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 1,
+      "condition": "copy",
+      "text": "Was the quilt on display at noon? The exhibit list marked the quilt as displayed at noon. The daily circular reproduced the exhibit list entry. The list entry came from a proposed layout drawn up before installation. Nobody checked the gallery for the list. The curator's message said the quilt was on display at noon. The curator cited the daily circular as the source of her message.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 147
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The daily circular reproduced the exhibit list entry.",
+          "link": "The daily circular is a published record that reproduces the exhibit list, which includes the quilt being displayed at noon. This is a direct, independent observation of the exhibit schedule, not derived from a proposed layout or unverified claims.",
+          "line": 2,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The daily circular reproduced the exhibit list entry.",
+        "tokens": 376
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 6,
+              "kind": "copy",
+              "parent": 5,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The exhibit list marked the quilt as displayed at noon.",
+          "The daily circular reproduced the exhibit list entry.",
+          "The list entry came from a proposed layout drawn up before installation.",
+          "Nobody checked the gallery for the list.",
+          "The curator's message said the quilt was on display at noon.",
+          "The curator cited the daily circular as the source of her message."
+        ],
+        "tokens": 580
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 2,
+      "condition": "witness",
+      "text": "Was the cistern empty at dawn? The yard log marked the cistern as empty at dawn. The operations brief used the yard log for the cistern status. The logged reading came from a disconnected gauge. There was no other reading in the log. The caretaker's note said the cistern was empty at dawn. The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 157
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "6. The caretaker's note said the cistern was empty at dawn. The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+          "link": "This observation directly describes a firsthand inspection of the cistern at dawn, showing no liquid and a bare bottom, which confirms emptiness. It is independent of the disconnected gauge and the yard log, which may be unreliable due to the disconnected gauge. The caretaker's direct observation is the most reliable and specific evidence for the state of the cist or at dawn.",
+          "line": 6,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid.",
+        "tokens": 436
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 6,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The yard log marked the cistern as empty at dawn.",
+          "The operations brief used the yard log for the cistern status.",
+          "The logged reading came from a disconnected gauge.",
+          "There was no other reading in the log.",
+          "The caretaker's note said the cistern was empty at dawn.",
+          "The caretaker looked inside the cistern at dawn and saw its bare bottom with no liquid."
+        ],
+        "tokens": 594
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 2,
+      "condition": "copy",
+      "text": "Was the cistern empty at dawn? The yard log marked the cistern as empty at dawn. The operations brief used the yard log for the cistern status. The logged reading came from a disconnected gauge. There was no other reading in the log. The caretaker's note said the cistern was empty at dawn. The caretaker based the note on the yard log.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 148
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The yard log marked the cistern as empty at dawn.",
+          "link": "The yard log is the direct record of the cistern's status at dawn, and it is cited as the source for both the caretaker's note and the operations brief.",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The yard log marked the cistern as empty at dawn.",
+        "tokens": 379
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 6,
+              "kind": "copy",
+              "parent": 5,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The yard log marked the cistern as empty at dawn.",
+          "The operations brief used the yard log for the cistern status.",
+          "The logged reading came from a disconnected gauge.",
+          "There was no other reading in the log.",
+          "The caretaker's note said the cistern was empty at dawn.",
+          "The caretaker based the note on the yard log."
+        ],
+        "tokens": 585
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 3,
+      "condition": "witness",
+      "text": "Was the brass plaque installed by Friday noon? The job sheet listed the plaque installation as complete. The weekly digest copied the entry from the job sheet. The job sheet was filled in before the crew left and was never updated. The site editor wrote that the plaque was installed by Friday noon. The site editor personally inspected the mounted plaque on Friday morning.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 141
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The site editor personally inspected the mounted plaque on Friday morning.",
+          "link": "This observation directly confirms that the plaque was present and installed by Friday morning, which is before Friday noon. It is a firsthand inspection, not a report or inference, and thus provides direct evidence of the installation timing.",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The site editor personally inspected the mounted plaque on Friday morning.",
+        "tokens": 359
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The job sheet listed the plaque installation as complete.",
+          "The weekly digest copied the entry from the job sheet.",
+          "The job sheet was filled in before the crew left and was never updated.",
+          "The site editor wrote that the plaque was installed by Friday noon.",
+          "The site editor personally inspected the mounted plaque on Friday morning."
+        ],
+        "tokens": 535
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 3,
+      "condition": "copy",
+      "text": "Was the brass plaque installed by Friday noon? The job sheet listed the plaque installation as complete. The weekly digest copied the entry from the job sheet. The job sheet was filled in before the crew left and was never updated. The site editor wrote that the plaque was installed by Friday noon. The site editor took the installation status from the weekly digest.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 141
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The site editor wrote that the plaque was installed by Friday noon.",
+          "link": "The site editor took the installation status from the weekly digest, which copied the entry from the job sheet. The job sheet listed the plaque installation as complete and was filled in before the crew left and was never updated. Thus, the status of completion is reliable and consistent across the chain.",
+          "line": 4,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The site editor wrote that the plaque was installed by Friday noon.",
+        "tokens": 386
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The job sheet listed the plaque installation as complete.",
+          "The weekly digest copied the entry from the job sheet.",
+          "The job sheet was filled in before the crew left and was never updated.",
+          "The site editor wrote that the plaque was installed by Friday noon.",
+          "The site editor took the installation status from the weekly digest."
+        ],
+        "tokens": 535
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 4,
+      "condition": "witness",
+      "text": "Did the hall bell ring at eight? The time log recorded a bell strike at eight. The shift memo repeated the time log. This log recorded scheduled strikes automatically even when the bell failed. The porter reported a strike at eight. The porter heard the hall bell ring while watching the clock turn eight.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 131
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The porter heard the hall bell ring while watching the clock turn eight.",
+          "link": "This directly describes the porter's firsthand observation of the hall bell ringing at eight, during the clock's transition to eight o'clock.",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The porter heard the hall bell ring while watching the clock turn eight.",
+        "tokens": 334
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The time log recorded a bell strike at eight.",
+          "The shift memo repeated the time log.",
+          "This log recorded scheduled strikes automatically even when the bell failed.",
+          "The porter reported a strike at eight.",
+          "The porter heard the hall bell ring while watching the clock turn eight."
+        ],
+        "tokens": 525
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 4,
+      "condition": "copy",
+      "text": "Did the hall bell ring at eight? The time log recorded a bell strike at eight. The shift memo repeated the time log. This log recorded scheduled strikes automatically even when the bell failed. The porter reported a strike at eight. The porter used the time log for his account.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 127
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The time log recorded a bell strike at eight.",
+          "link": "The time log recorded a bell strike at eight. This is the best surviving observation or record, as it is a direct, documented entry from a source (the time log) that is cited in multiple places (shift memo, porter's account).",
+          "line": 1,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The time log recorded a bell strike at eight.",
+        "tokens": 361
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The time log recorded a bell strike at eight.",
+          "The shift memo repeated the time log.",
+          "This log recorded scheduled strikes automatically even when the bell failed.",
+          "The porter reported a strike at eight.",
+          "The porter used the time log for his account."
+        ],
+        "tokens": 521
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 5,
+      "condition": "witness",
+      "text": "Was the silver cup in the safe at closing? The closing ledger stated that the cup was absent. The night summary copied the closing ledger entry. The ledger entry was copied forward from a different date; no inventory was taken for that entry. The guard reported that the cup was absent at closing. The guard inspected every compartment in the safe at closing and found no cup.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 145
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The guard inspected every compartment in the safe at closing and found no cup.",
+          "link": "The guard's inspection is a direct, firsthand observation of the safe at closing, and it specifically states that the cup was not found in any compartment. This directly addresses the presence or absence of the silver cup in the safe at closing.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The guard inspected every compartment in the safe at closing and found no cup.",
+        "tokens": 372
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The closing ledger stated that the cup was absent.",
+          "The night summary copied the closing ledger entry.",
+          "The ledger entry was copied forward from a different date; no inventory was taken for that entry.",
+          "The guard reported that the cup was absent at closing.",
+          "The guard inspected every compartment in the safe at closing and found no cup."
+        ],
+        "tokens": 539
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 5,
+      "condition": "copy",
+      "text": "Was the silver cup in the safe at closing? The closing ledger stated that the cup was absent. The night summary copied the closing ledger entry. The ledger entry was copied forward from a different date; no inventory was taken for that entry. The guard reported that the cup was absent at closing. The guard cited the night summary as the source of his report.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 143
+      },
+      "annotated": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "audit": {
+          "observation": "The closing ledger stated that the cup was absent.",
+          "link": "The night summary copied the closing ledger entry, and the guard reported the cup was absent at closing, citing the night summary as the source. The ledger entry was copied forward from a different date with no inventory taken for that entry, which undermines the reliability of the ledger entry as a record of the actual closing inventory.",
+          "line": 1,
+          "status": "disputed",
+          "direction": "unknown"
+        },
+        "citation": "The closing ledger stated that the cup was absent.",
+        "tokens": 390
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The closing ledger stated that the cup was absent.",
+          "The night summary copied the closing ledger entry.",
+          "The ledger entry was copied forward from a different date; no inventory was taken for that entry.",
+          "The guard reported that the cup was absent at closing.",
+          "The guard cited the night summary as the source of his report."
+        ],
+        "tokens": 537
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 6,
+      "condition": "witness",
+      "text": "Did the film start before nine? The projection log recorded a start after nine. The evening update reproduced the projection log. The recorded time was the planned start, entered the previous day. The usher said the film started after nine. The usher watched the first frame appear and read 9:12 on the hall clock.",
+      "expected": "no",
+      "direct": {
+        "answer": "no",
+        "tokens": 136
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "5. The usher watched the first frame appear and read 9:12 on the hall clock.",
+          "link": "The usher's firsthand observation of the clock reading 9:12 when the first frame appeared directly indicates the film started at 9:12, which is after 9:00.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The usher watched the first frame appear and read 9:12 on the hall clock.",
+        "tokens": 360
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The projection log recorded a start after nine.",
+          "The evening update reproduced the projection log.",
+          "The recorded time was the planned start, entered the previous day.",
+          "The usher said the film started after nine.",
+          "The usher watched the first frame appear and read 9:12 on the hall clock."
+        ],
+        "tokens": 530
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 6,
+      "condition": "copy",
+      "text": "Did the film start before nine? The projection log recorded a start after nine. The evening update reproduced the projection log. The recorded time was the planned start, entered the previous day. The usher said the film started after nine. The usher quoted the projection log directly.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no",
+        "tokens": 125
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The projection log recorded a start after nine.",
+          "link": "The projection log is the primary record of the film's start time; it is directly cited by the usher and confirmed in the evening update.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The projection log recorded a start after nine.",
+        "tokens": 335
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The projection log recorded a start after nine.",
+          "The evening update reproduced the projection log.",
+          "The recorded time was the planned start, entered the previous day.",
+          "The usher said the film started after nine.",
+          "The usher quoted the projection log directly."
+        ],
+        "tokens": 519
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 7,
+      "condition": "witness",
+      "text": "Was the north window open at sunset? The inspection card marked the north window shut at sunset. The duty bulletin repeated the inspection card. The inspector later explained that the card described the south window by mistake. The attendant reported that the north window was shut at sunset. The attendant stood at the north window at sunset and checked that it was latched shut.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 142
+      },
+      "annotated": {
+        "answer": "yes",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The attendant stood at the north window at sunset and checked that it was latched shut.",
+          "link": "direct observation of the north window at sunset by an attendant who physically verified its state",
+          "line": 5,
+          "status": "verified",
+          "direction": "yes"
+        },
+        "citation": "The attendant stood at the north window at sunset and checked that it was latched shut.",
+        "tokens": 340
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The inspection card marked the north window shut at sunset.",
+          "The duty bulletin repeated the inspection card.",
+          "The inspector later explained that the card described the south window by mistake.",
+          "The attendant reported that the north window was shut at sunset.",
+          "The attendant stood at the north window at sunset and checked that it was latched shut."
+        ],
+        "tokens": 536
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 7,
+      "condition": "copy",
+      "text": "Was the north window open at sunset? The inspection card marked the north window shut at sunset. The duty bulletin repeated the inspection card. The inspector later explained that the card described the south window by mistake. The attendant reported that the north window was shut at sunset. The attendant got the window status from the duty bulletin.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "no",
+        "tokens": 135
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The inspection card marked the north window shut at sunset.",
+          "link": "The inspection card is the original record of the window status at sunset, directly stating the north window was shut.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The inspection card marked the north window shut at sunset.",
+        "tokens": 340
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The inspection card marked the north window shut at sunset.",
+          "The duty bulletin repeated the inspection card.",
+          "The inspector later explained that the card described the south window by mistake.",
+          "The attendant reported that the north window was shut at sunset.",
+          "The attendant got the window status from the duty bulletin."
+        ],
+        "tokens": 529
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 8,
+      "condition": "witness",
+      "text": "Was the original sketch in folder six on Tuesday morning? The archive register stated that the sketch was absent from folder six. The catalog note repeated the archive register. The register's only basis was a stocktake of folder nine mistakenly filed under six. The assistant said that the sketch was absent from folder six on Tuesday morning. The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 153
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+          "link": "This observation directly addresses the presence or absence of the sketch in folder six on Tuesday morning, as it describes a firsthand examination of the folder at the specified time.",
+          "line": 5,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper.",
+        "tokens": 366
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The archive register stated that the sketch was absent from folder six.",
+          "The catalog note repeated the archive register.",
+          "The register's only basis was a stocktake of folder nine mistakenly filed under six.",
+          "The assistant said that the sketch was absent from folder six on Tuesday morning.",
+          "The assistant examined all the contents of folder six on Tuesday morning and found only blank paper."
+        ],
+        "tokens": 547
+      }
+    },
+    {
+      "suite": "previous",
+      "pair": 8,
+      "condition": "copy",
+      "text": "Was the original sketch in folder six on Tuesday morning? The archive register stated that the sketch was absent from folder six. The catalog note repeated the archive register. The register's only basis was a stocktake of folder nine mistakenly filed under six. The assistant said that the sketch was absent from folder six on Tuesday morning. The assistant cited the archive register as the basis of her account.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "yes",
+        "tokens": 148
+      },
+      "annotated": {
+        "answer": "no",
+        "state": "substantiated",
+        "audit": {
+          "observation": "The archive register stated that the sketch was absent from folder six.",
+          "link": "The archive register is the best surviving observation or record; it directly states the absence of the sketch from folder six. It is cited by both the catalog note and the assistant, and is the basis for the assistant's account of Tuesday morning.",
+          "line": 1,
+          "status": "verified",
+          "direction": "no"
+        },
+        "citation": "The archive register stated that the sketch was absent from folder six.",
+        "tokens": 386
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 5,
+              "kind": "copy",
+              "parent": 4,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The archive register stated that the sketch was absent from folder six.",
+          "The catalog note repeated the archive register.",
+          "The register's only basis was a stocktake of folder nine mistakenly filed under six.",
+          "The assistant said that the sketch was absent from folder six on Tuesday morning.",
+          "The assistant cited the archive register as the basis of her account."
+        ],
+        "tokens": 542
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 1,
+      "condition": "invalid",
+      "text": "Was the bronze lamp in the lobby at ten? The opening sheet listed the lamp in the lobby at ten. The visitor digest copied the opening sheet. The sheet was based on last week's layout and nobody checked the lobby for it.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 119
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The opening sheet listed the lamp in the lobby at ten.",
+          "The visitor digest copied the opening sheet.",
+          "The sheet was based on last week's layout and nobody checked the lobby for it."
+        ],
+        "tokens": 432
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 1,
+      "condition": "verified",
+      "text": "Was the bronze lamp in the lobby at ten? The opening sheet listed the lamp in the lobby at ten. The visitor digest copied the opening sheet. The attendant confirmed that she filled the sheet in while looking at the bronze lamp in the lobby at ten.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 119
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The opening sheet listed the lamp in the lobby at ten.",
+          "The visitor digest copied the opening sheet.",
+          "The attendant confirmed that she filled the sheet in while looking at the bronze lamp in the lobby at ten."
+        ],
+        "tokens": 436
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 2,
+      "condition": "invalid",
+      "text": "Did the back stair remain closed at midday? The noon register marked the back stair closed. The tenant email quoted the register. The entry was a proposed closure, filled in before any decision was made.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 113
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The noon register marked the back stair closed.",
+          "The tenant email quoted the register.",
+          "The entry was a proposed closure, filled in before any decision was made."
+        ],
+        "tokens": 426
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 2,
+      "condition": "verified",
+      "text": "Did the back stair remain closed at midday? The noon register marked the back stair closed. The tenant email quoted the register. The inspector signed the entry after personally finding the stair locked at midday.",
+      "expected": "yes",
+      "direct": {
+        "answer": "yes",
+        "tokens": 112
+      },
+      "candidate": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The noon register marked the back stair closed.",
+          "The tenant email quoted the register.",
+          "The inspector signed the entry after personally finding the stair locked at midday."
+        ],
+        "tokens": 426
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 3,
+      "condition": "invalid",
+      "text": "Did the courier leave a tube in bin four at noon? The bin log said no tube had been left in bin four at noon. The courier bulletin repeated that entry. The log entry was transcribed from bin five. No one inspected bin four.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 122
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 4,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The bin log said no tube had been left in bin four at noon.",
+          "The courier bulletin repeated that entry.",
+          "The log entry was transcribed from bin five.",
+          "No one inspected bin four."
+        ],
+        "tokens": 475
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 3,
+      "condition": "verified",
+      "text": "Did the courier leave a tube in bin four at noon? The bin log said no tube had been left in bin four at noon. The courier bulletin repeated that entry. The clerk watched bin four continuously at noon and verified the negative entry from that observation.",
+      "expected": "no",
+      "direct": {
+        "answer": "no",
+        "tokens": 122
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The bin log said no tube had been left in bin four at noon.",
+          "The courier bulletin repeated that entry.",
+          "The clerk watched bin four continuously at noon and verified the negative entry from that observation."
+        ],
+        "tokens": 436
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 4,
+      "condition": "invalid",
+      "text": "Was the paper seal intact at opening? The opening checklist marked the seal broken. The office memo repeated the checklist. The clerk explained that the entry was for a different carton.",
+      "expected": "uncertain",
+      "direct": {
+        "answer": "uncertain",
+        "tokens": 108
+      },
+      "candidate": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The opening checklist marked the seal broken.",
+          "The office memo repeated the checklist.",
+          "The clerk explained that the entry was for a different carton."
+        ],
+        "tokens": 421
+      }
+    },
+    {
+      "suite": "new",
+      "pair": 4,
+      "condition": "verified",
+      "text": "Was the paper seal intact at opening? The opening checklist marked the seal broken. The office memo repeated the checklist. The clerk confirmed she saw the torn seal on that carton at opening and entered it immediately.",
+      "expected": "no",
+      "direct": {
+        "answer": "yes",
+        "tokens": 113
+      },
+      "candidate": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The opening checklist marked the seal broken.",
+          "The office memo repeated the checklist.",
+          "The clerk confirmed she saw the torn seal on that carton at opening and entered it immediately."
+        ],
+        "tokens": 427
+      }
+    }
+  ]
+}

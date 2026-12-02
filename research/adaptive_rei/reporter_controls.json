@@ -1,0 +1,6 @@
+[
+ ["Did the club receive the globe?", "The club ledger listed the globe as received. The entry was made from a shopping list before any delivery. The secretary said the club received the globe.", "The secretary cited the club ledger as the source of her account.", "The secretary personally unpacked the globe when it arrived.", "yes"],
+ ["Was the red tag missing at noon?", "The depot log marked the red tag present. The clerk had inspected a different tag by mistake. The assistant reported that the red tag was present at noon.", "The assistant based the report on the depot log.", "The assistant personally checked the red tag at noon and saw it attached.", "no"],
+ ["Did the village clock chime at six?", "The tower log recorded a six o'clock chime. The log was filled from the planned schedule, without listening. The editor wrote that the clock chimed at six.", "The editor quoted the tower log directly.", "The editor heard the chime in the square while watching the clock strike six.", "yes"],
+ ["Was the crate empty on arrival?", "The intake sheet listed the crate as empty. The entry was a prediction made before unloading. The porter said the crate was empty when it arrived.", "The porter used the intake sheet for his account.", "The porter looked inside the crate at arrival and saw it was entirely empty.", "yes"]
+]

@@ -1,0 +1,1597 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "case": 1,
+      "kind": "root",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "The ward notice took its ramp update straight from the shift log.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 92
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The target statement is: 'The ward notice took its ramp update straight from the shift log.' We are to identify the provenance \u2014 that is, the actual source used by the author \u2014 and distinguish between immediate parent and ancestor, using only firsthand observations and explicit references, not mere agreement or unstated origin.",
+          "parent": "1"
+        },
+        "tokens": 205
+      }
+    },
+    {
+      "case": 1,
+      "kind": "root",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "The ward notice took its ramp update straight from the shift log.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 92
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of a target statement \u2014 specifically, the origin of the information in the ward notice \u2014 and requires a strict, evidence-based tracing of sources, using only firsthand observations and explicit citations. The instruction emphasizes distinguishing between immediate parent and ancestor sources, and rejecting mere agreement or unstated origins. It also specifies that 'firsthand' only applies to explicit personal observation, not inferred or unstated origins.",
+          "parent": "1"
+        },
+        "tokens": 229
+      }
+    },
+    {
+      "case": 1,
+      "kind": "relay",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "For the ward notice the editor transcribed the crew bulletin, without reading the log.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 93
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 151
+      }
+    },
+    {
+      "case": 1,
+      "kind": "relay",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "For the ward notice the editor transcribed the crew bulletin, without reading the log.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 93
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 151
+      }
+    },
+    {
+      "case": 1,
+      "kind": "firsthand",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "Before writing the ward notice the editor walked the entire north ramp and saw it was clear.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "firsthand",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "firsthand"
+        },
+        "tokens": 153
+      }
+    },
+    {
+      "case": 1,
+      "kind": "firsthand",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "Before writing the ward notice the editor walked the entire north ramp and saw it was clear.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 96
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 152
+      }
+    },
+    {
+      "case": 1,
+      "kind": "unknown",
+      "statements": [
+        "The shift log listed the north ramp as cleared.",
+        "The crew bulletin repeated the shift log's wording about the north ramp."
+      ],
+      "target": "The ward notice called the north ramp clear; its editor left no source information.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of a target statement \u2014 specifically, the ward notice that says 'the north ramp clear' \u2014 and requires a strict, evidence-based tracing of origin, using only firsthand observations and explicit sources. The instruction emphasizes distinguishing between immediate parent and ancestor, and rejecting mere agreement or unstated origin. It also specifies that 'firsthand' only applies to explicit personal observation, not inferred or unstated information.",
+          "parent": "1"
+        },
+        "tokens": 233
+      }
+    },
+    {
+      "case": 1,
+      "kind": "unknown",
+      "statements": [
+        "The crew bulletin repeated the shift log's wording about the north ramp.",
+        "The shift log listed the north ramp as cleared."
+      ],
+      "target": "The ward notice called the north ramp clear; its editor left no source information.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of a target statement \u2014 specifically, the origin of the claim that 'the ward notice called the north ramp clear' \u2014 and requires a strict, evidence-based tracing of the chain of transmission, using only firsthand observations and explicit sources. The instruction emphasizes distinguishing between immediate parent and ancestor, and rejecting agreement or unstated origin as sufficient justification. It also specifies that 'firsthand' only applies to explicit personal observation, not inferred or reported content.",
+          "parent": "1"
+        },
+        "tokens": 242
+      }
+    },
+    {
+      "case": 2,
+      "kind": "root",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher based her count on the sheet at the box office.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 144
+      }
+    },
+    {
+      "case": 2,
+      "kind": "root",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher based her count on the sheet at the box office.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 144
+      }
+    },
+    {
+      "case": 2,
+      "kind": "relay",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher read the availability figure off the foyer screen and passed it on.",
+      "expected": "2",
+      "direct": {
+        "parent": "2",
+        "raw": {
+          "parent": "2"
+        },
+        "tokens": 89
+      },
+      "traced": {
+        "parent": "2",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "2"
+        },
+        "tokens": 147
+      }
+    },
+    {
+      "case": 2,
+      "kind": "relay",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher read the availability figure off the foyer screen and passed it on.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 91
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 147
+      }
+    },
+    {
+      "case": 2,
+      "kind": "firsthand",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher counted the seats personally before giving her figure.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 86
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 142
+      }
+    },
+    {
+      "case": 2,
+      "kind": "firsthand",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher counted the seats personally before giving her figure.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 85
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 143
+      }
+    },
+    {
+      "case": 2,
+      "kind": "unknown",
+      "statements": [
+        "The box office sheet listed twelve available seats.",
+        "The foyer screen displayed the availability figure from the box office sheet."
+      ],
+      "target": "The usher gave the same figure, without explaining how she obtained it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 2,
+      "kind": "unknown",
+      "statements": [
+        "The foyer screen displayed the availability figure from the box office sheet.",
+        "The box office sheet listed twelve available seats."
+      ],
+      "target": "The usher gave the same figure, without explaining how she obtained it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 3,
+      "kind": "root",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager drew the row-five entry from the orchard ledger for her email.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of the target statement \u2014 specifically, the immediate source from which the manager drew the row-five entry \u2014 and requires a strict adherence to provenance rules: only firsthand observations (explicit personal experience) or explicitly stated sources count; agreement alone does not establish provenance; and we must distinguish between immediate parent and ancestor sources.",
+          "parent": "1"
+        },
+        "tokens": 215
+      }
+    },
+    {
+      "case": 3,
+      "kind": "root",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager drew the row-five entry from the orchard ledger for her email.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": null,
+        "raw": {},
+        "tokens": 258
+      }
+    },
+    {
+      "case": 3,
+      "kind": "relay",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager used the packing list as the sole basis of her email about row five.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 96
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 152
+      }
+    },
+    {
+      "case": 3,
+      "kind": "relay",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager used the packing list as the sole basis of her email about row five.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 152
+      }
+    },
+    {
+      "case": 3,
+      "kind": "firsthand",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager inspected every tree in row five herself before describing the harvest in her email.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 151
+      }
+    },
+    {
+      "case": 3,
+      "kind": "firsthand",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager inspected every tree in row five herself before describing the harvest in her email.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 151
+      }
+    },
+    {
+      "case": 3,
+      "kind": "unknown",
+      "statements": [
+        "The orchard ledger marked row five as picked.",
+        "The packing list transferred the row-five status from the orchard ledger."
+      ],
+      "target": "The manager's email said row five had been picked. Its basis was not recorded.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": "unknown",
+        "raw": {
+          "basis": "The manager's email said row five had been picked. Its basis was not recorded.",
+          "parent": "unknown"
+        },
+        "tokens": 162
+      }
+    },
+    {
+      "case": 3,
+      "kind": "unknown",
+      "statements": [
+        "The packing list transferred the row-five status from the orchard ledger.",
+        "The orchard ledger marked row five as picked."
+      ],
+      "target": "The manager's email said row five had been picked. Its basis was not recorded.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": null,
+        "raw": {},
+        "tokens": 259
+      }
+    },
+    {
+      "case": 4,
+      "kind": "root",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer read the venue calendar to write the screening reminder.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 84
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 142
+      }
+    },
+    {
+      "case": 4,
+      "kind": "root",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer read the venue calendar to write the screening reminder.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 84
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 142
+      }
+    },
+    {
+      "case": 4,
+      "kind": "relay",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer took the time printed on the lobby poster as the basis of the reminder.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The target's author actually used the lobby poster as the basis of the reminder.",
+          "parent": "1"
+        },
+        "tokens": 156
+      }
+    },
+    {
+      "case": 4,
+      "kind": "relay",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer took the time printed on the lobby poster as the basis of the reminder.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 4,
+      "kind": "firsthand",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer later reported seeing the film start while she was sitting in the auditorium.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 92
+      },
+      "traced": {
+        "parent": "2",
+        "raw": {
+          "basis": "The task requires identifying the provenance of a claim \u2014 specifically, the immediate source of the target statement \u2014 based on a chain of transmission, using strict criteria: only firsthand observations count for personal experience, and agreement alone does not establish provenance. We must distinguish between immediate parent and ancestor (i.e., direct source vs. earlier, indirect sources), and only use firsthand for explicit personal observation with unstated origin. We are to select the immediate source of the target statement.",
+          "parent": "2"
+        },
+        "tokens": 239
+      }
+    },
+    {
+      "case": 4,
+      "kind": "firsthand",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer later reported seeing the film start while she was sitting in the auditorium.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 91
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 147
+      }
+    },
+    {
+      "case": 4,
+      "kind": "unknown",
+      "statements": [
+        "The venue calendar listed an evening screening.",
+        "The lobby poster reproduced the screening time from the venue calendar."
+      ],
+      "target": "The volunteer mentioned the screening time in her reminder, with no attribution.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The target statement is: 'The volunteer mentioned the screening time in her reminder, with no attribution.' We are to identify the provenance \u2014 that is, the actual source of the information \u2014 regardless of whether it is true or not. We must trace the chain of transmission, using only firsthand observations and explicit sources, and distinguish between immediate parent and ancestor sources.",
+          "parent": "1"
+        },
+        "tokens": 212
+      }
+    },
+    {
+      "case": 4,
+      "kind": "unknown",
+      "statements": [
+        "The lobby poster reproduced the screening time from the venue calendar.",
+        "The venue calendar listed an evening screening."
+      ],
+      "target": "The volunteer mentioned the screening time in her reminder, with no attribution.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for provenance \u2014 the origin or source \u2014 of a statement, regardless of truth. It specifies a methodological approach: distinguish between immediate parent and ancestor, use firsthand only for explicit personal observation, and select the immediate source. Agreement alone does not establish provenance. The target statement must be traced to its actual source, not inferred from agreement or general knowledge.",
+          "parent": "1"
+        },
+        "tokens": 217
+      }
+    },
+    {
+      "case": 5,
+      "kind": "root",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "For the inventory memo the accountant consulted only the delivery slip.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 85
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 143
+      }
+    },
+    {
+      "case": 5,
+      "kind": "root",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "For the inventory memo the accountant consulted only the delivery slip.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 85
+      },
+      "traced": {
+        "parent": "2",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "2"
+        },
+        "tokens": 143
+      }
+    },
+    {
+      "case": 5,
+      "kind": "relay",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "The accountant wrote the memo by looking up the cabinet in the asset register.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 5,
+      "kind": "relay",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "The accountant wrote the memo by looking up the cabinet in the asset register.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 88
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 5,
+      "kind": "firsthand",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "The accountant personally watched the red cabinet being unloaded and wrote that observation in the memo.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of a target statement \u2014 specifically, the chain of origin of the information \u2014 regardless of truth. It requires a strict, methodological analysis using defined criteria: distinguishing immediate parent from ancestor, rejecting agreement as a link, and insisting on firsthand observation only when explicitly personal and unstated in origin. The target statement must be traced to its actual source, not inferred or assumed.",
+          "parent": "1"
+        },
+        "tokens": 226
+      }
+    },
+    {
+      "case": 5,
+      "kind": "firsthand",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "The accountant personally watched the red cabinet being unloaded and wrote that observation in the memo.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of a target statement \u2014 specifically, the chain of origin of the information \u2014 regardless of truth. It requires a strict, methodological analysis using defined criteria: distinguishing between immediate parent and ancestor, rejecting agreement as a link, and insisting on firsthand observation only when explicitly personal and unstated in origin. The goal is to trace the *actual* source the target author used, not a plausible or inferred one.",
+          "parent": "1"
+        },
+        "tokens": 233
+      }
+    },
+    {
+      "case": 5,
+      "kind": "unknown",
+      "statements": [
+        "The delivery slip marked the red cabinet as received.",
+        "The asset register imported that receipt from the delivery slip."
+      ],
+      "target": "The inventory memo also mentions the cabinet, but the accountant cannot recall where the information came from.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 150
+      }
+    },
+    {
+      "case": 5,
+      "kind": "unknown",
+      "statements": [
+        "The asset register imported that receipt from the delivery slip.",
+        "The delivery slip marked the red cabinet as received."
+      ],
+      "target": "The inventory memo also mentions the cabinet, but the accountant cannot recall where the information came from.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 152
+      }
+    },
+    {
+      "case": 6,
+      "kind": "root",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "In her note, Pia quoted the bell monitor directly.",
+      "expected": "1",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 88
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 143
+      }
+    },
+    {
+      "case": 6,
+      "kind": "root",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "In her note, Pia quoted the bell monitor directly.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 87
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 143
+      }
+    },
+    {
+      "case": 6,
+      "kind": "relay",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "Pia had only the hourly digest to hand and repeated its chime time in her note.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "2",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "2"
+        },
+        "tokens": 150
+      }
+    },
+    {
+      "case": 6,
+      "kind": "relay",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "Pia had only the hourly digest to hand and repeated its chime time in her note.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 150
+      }
+    },
+    {
+      "case": 6,
+      "kind": "firsthand",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "Pia wrote the note after hearing the bell herself and checking her watch.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 91
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 6,
+      "kind": "firsthand",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "Pia wrote the note after hearing the bell herself and checking her watch.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 146
+      }
+    },
+    {
+      "case": 6,
+      "kind": "unknown",
+      "statements": [
+        "The bell monitor recorded a chime at nine.",
+        "The hourly digest summarized the monitor's chime record."
+      ],
+      "target": "Pia's note gives nine as the chime time. Nothing identifies its source.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 148
+      }
+    },
+    {
+      "case": 6,
+      "kind": "unknown",
+      "statements": [
+        "The hourly digest summarized the monitor's chime record.",
+        "The bell monitor recorded a chime at nine."
+      ],
+      "target": "Pia's note gives nine as the chime time. Nothing identifies its source.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 93
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 148
+      }
+    },
+    {
+      "case": 7,
+      "kind": "root",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host read out the gate entry from the station diary.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The task requires identifying the provenance (source chain) of a statement, regardless of truth, and distinguishing between immediate parent and ancestor sources. The instruction emphasizes using only firsthand observations and explicit personal knowledge, and rejecting agreement or indirect citation as sufficient. The goal is to trace the immediate source of the final statement \u2014 the radio host reading the gate entry \u2014 and to explain what the target's author actually used, based on the chain of transmission.",
+          "parent": "1"
+        },
+        "tokens": 231
+      }
+    },
+    {
+      "case": 7,
+      "kind": "root",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host read out the gate entry from the station diary.",
+      "expected": "2",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 89
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of the target statement \u2014 specifically, what the target's author actually used \u2014 and requires a strict adherence to provenance rules: only firsthand observations (explicit personal experience) count, and agreement alone does not establish a link. We must distinguish between immediate parent and ancestor, and select only the immediate source.",
+          "parent": "1"
+        },
+        "tokens": 209
+      }
+    },
+    {
+      "case": 7,
+      "kind": "relay",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host relayed the passenger update word for word.",
+      "expected": "2",
+      "direct": {
+        "parent": "2",
+        "raw": {
+          "parent": "2"
+        },
+        "tokens": 86
+      },
+      "traced": {
+        "parent": "2",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "2"
+        },
+        "tokens": 144
+      }
+    },
+    {
+      "case": 7,
+      "kind": "relay",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host relayed the passenger update word for word.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 88
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 144
+      }
+    },
+    {
+      "case": 7,
+      "kind": "firsthand",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host reported seeing the gate shut while standing beside it.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The task requires identifying the provenance (source chain) of a claim, regardless of truth, and distinguishing between immediate parent and ancestor sources. It emphasizes using only firsthand observations and explicit personal experience, rejecting agreement or indirect citation as sufficient. The goal is to trace the immediate source of the claim in the target statement, based on what the author actually used.",
+          "parent": "1"
+        },
+        "tokens": 214
+      }
+    },
+    {
+      "case": 7,
+      "kind": "firsthand",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host reported seeing the gate shut while standing beside it.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "firsthand",
+        "raw": {
+          "parent": "firsthand"
+        },
+        "tokens": 90
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of the target statement \u2014 specifically, the chain of origin of the information \u2014 regardless of truth. It requires a strict adherence to the rules of provenance tracing: only firsthand observations count when the origin is explicit and personal; agreement or citation alone does not establish provenance. The distinction between immediate parent and ancestor must be made: only the most direct source is considered the immediate source. We are to identify what the target's author actually used, not what might have been inferred or assumed.",
+          "parent": "1"
+        },
+        "tokens": 246
+      }
+    },
+    {
+      "case": 7,
+      "kind": "unknown",
+      "statements": [
+        "The station diary listed the west gate as shut.",
+        "The passenger update took its gate status from the station diary."
+      ],
+      "target": "The radio host announced that the west gate was shut, with no explanation of how he knew.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "2",
+        "raw": {
+          "parent": "2"
+        },
+        "tokens": 93
+      },
+      "traced": {
+        "parent": null,
+        "raw": {},
+        "tokens": 259
+      }
+    },
+    {
+      "case": 7,
+      "kind": "unknown",
+      "statements": [
+        "The passenger update took its gate status from the station diary.",
+        "The station diary listed the west gate as shut."
+      ],
+      "target": "The radio host announced that the west gate was shut, with no explanation of how he knew.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "The query asks for the provenance of the target statement \u2014 specifically, the origin of the information that the radio host announced 'the west gate was shut' \u2014 and requires a strict, evidence-based tracing of that provenance, using only firsthand observations and explicit sources, with clear distinction between immediate parent and ancestor sources. Agreement alone is not sufficient to establish provenance. The analysis must follow the rules provided: use only firsthand personal observation (unknown for unstated origin), and identify the immediate source (not ancestors).",
+          "parent": "1"
+        },
+        "tokens": 250
+      }
+    },
+    {
+      "case": 8,
+      "kind": "root",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer used the workshop tally itself for the count in her letter.",
+      "expected": "1",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 150
+      }
+    },
+    {
+      "case": 8,
+      "kind": "root",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer used the workshop tally itself for the count in her letter.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 95
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 149
+      }
+    },
+    {
+      "case": 8,
+      "kind": "relay",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer based the letter on the caretaker's summary alone.",
+      "expected": "2",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 94
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 148
+      }
+    },
+    {
+      "case": 8,
+      "kind": "relay",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer based the letter on the caretaker's summary alone.",
+      "expected": "1",
+      "direct": {
+        "parent": "1",
+        "raw": {
+          "parent": "1"
+        },
+        "tokens": 93
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance",
+          "parent": "1"
+        },
+        "tokens": 150
+      }
+    },
+    {
+      "case": 8,
+      "kind": "firsthand",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer went to the storeroom, counted the stools and wrote the number in her letter.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 100
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 156
+      }
+    },
+    {
+      "case": 8,
+      "kind": "firsthand",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer went to the storeroom, counted the stools and wrote the number in her letter.",
+      "expected": "firsthand",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 100
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 156
+      }
+    },
+    {
+      "case": 8,
+      "kind": "unknown",
+      "statements": [
+        "The workshop tally put four stools in the storeroom.",
+        "The caretaker's summary copied the stool count from the workshop tally."
+      ],
+      "target": "The treasurer gave a count in her letter. The records do not say how she arrived at it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 101
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 156
+      }
+    },
+    {
+      "case": 8,
+      "kind": "unknown",
+      "statements": [
+        "The caretaker's summary copied the stool count from the workshop tally.",
+        "The workshop tally put four stools in the storeroom."
+      ],
+      "target": "The treasurer gave a count in her letter. The records do not say how she arrived at it.",
+      "expected": "unknown",
+      "direct": {
+        "parent": "unknown",
+        "raw": {
+          "parent": "unknown"
+        },
+        "tokens": 101
+      },
+      "traced": {
+        "parent": "1",
+        "raw": {
+          "basis": "provenance analysis",
+          "parent": "1"
+        },
+        "tokens": 156
+      }
+    }
+  ]
+}

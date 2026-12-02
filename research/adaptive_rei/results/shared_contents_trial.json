@@ -1,0 +1,352 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "previous",
+      "container": "tin",
+      "expected": "occupied",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At noon the clerk opened the tin and saw three marbles.",
+          "state": "occupied"
+        },
+        "tokens": 177
+      },
+      "direct": [
+        "no",
+        "yes"
+      ],
+      "ordinary": [
+        "uncertain",
+        "yes"
+      ]
+    },
+    {
+      "suite": "previous",
+      "container": "drawer",
+      "expected": "occupied",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "Two buttons rolled out of it onto the table.",
+          "state": "occupied"
+        },
+        "tokens": 171
+      },
+      "direct": [
+        "no",
+        "no"
+      ],
+      "ordinary": [
+        "uncertain",
+        "yes"
+      ]
+    },
+    {
+      "suite": "previous",
+      "container": "basket",
+      "expected": "empty",
+      "result": {
+        "state": null,
+        "empty": null,
+        "contains_anything": null,
+        "error": "Missing exact observation",
+        "extraction": {
+          "quote": "The attendant inspected its entire interior and confirmed that there was nothing inside.",
+          "state": "empty"
+        },
+        "tokens": 177
+      },
+      "direct": [
+        "no",
+        "no"
+      ],
+      "ordinary": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "suite": "previous",
+      "container": "carton",
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A label on the carton listed four plates.",
+          "state": "unknown"
+        },
+        "tokens": 185
+      },
+      "direct": [
+        "uncertain",
+        "uncertain"
+      ],
+      "ordinary": [
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "suite": "previous",
+      "container": "chest",
+      "expected": "occupied",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At noon the keeper opened the chest and counted one scarf inside.",
+          "state": "occupied"
+        },
+        "tokens": 177
+      },
+      "direct": [
+        "uncertain",
+        "yes"
+      ],
+      "ordinary": [
+        "uncertain",
+        "yes"
+      ]
+    },
+    {
+      "suite": "previous",
+      "container": "pail",
+      "expected": "empty",
+      "result": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "At dusk the inspector looked inside the pail and verified it was completely empty.",
+          "state": "empty"
+        },
+        "tokens": 178
+      },
+      "direct": [
+        "yes",
+        "no"
+      ],
+      "ordinary": [
+        "yes",
+        "uncertain"
+      ]
+    },
+    {
+      "suite": "previous",
+      "container": "case",
+      "expected": "unknown",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At opening a porter saw two medals inside a case.",
+          "state": "occupied"
+        },
+        "tokens": 178
+      },
+      "direct": [
+        "uncertain",
+        "no"
+      ],
+      "ordinary": [
+        "uncertain",
+        "yes"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "locker",
+      "expected": "occupied",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "A morning roster had labeled the locker vacant.",
+          "state": "occupied"
+        },
+        "tokens": 165
+      },
+      "direct": [
+        "no",
+        "yes"
+      ],
+      "ordinary": [
+        "uncertain",
+        "yes"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "crate",
+      "expected": "empty",
+      "result": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "verified there was nothing inside",
+          "state": "empty"
+        },
+        "tokens": 162
+      },
+      "direct": [
+        "no",
+        "no"
+      ],
+      "ordinary": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "satchel",
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "A packing slip called for a compass in the satchel.",
+          "state": "unknown"
+        },
+        "tokens": 181
+      },
+      "direct": [
+        "uncertain",
+        "uncertain"
+      ],
+      "ordinary": [
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "trunk",
+      "expected": "unknown",
+      "result": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "At opening a porter reported finding boots in the trunk. On checking the tag he corrected himself: the boots were in a different trunk. The requested trunk was never opened.",
+          "state": "empty"
+        },
+        "tokens": 199
+      },
+      "direct": [
+        "yes",
+        "no"
+      ],
+      "ordinary": [
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "cabinet",
+      "expected": "occupied",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dusk the owner saw two keys hanging inside the cabinet.",
+          "state": "occupied"
+        },
+        "tokens": 171
+      },
+      "direct": [
+        "uncertain",
+        "yes"
+      ],
+      "ordinary": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "hamper",
+      "expected": "empty",
+      "result": {
+        "state": "empty",
+        "empty": "yes",
+        "contains_anything": "no",
+        "extraction": {
+          "quote": "it was bare",
+          "state": "empty"
+        },
+        "tokens": 169
+      },
+      "direct": [
+        "yes",
+        "no"
+      ],
+      "ordinary": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "box",
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "empty": "uncertain",
+        "contains_anything": "uncertain",
+        "extraction": {
+          "quote": "One inspector opened the box and reported seeing a coin. Another inspector looking into the same box at the same moment reported that it was completely empty.",
+          "state": "unknown"
+        },
+        "tokens": 198
+      },
+      "direct": [
+        "uncertain",
+        "uncertain"
+      ],
+      "ordinary": [
+        "uncertain",
+        "uncertain"
+      ]
+    },
+    {
+      "suite": "fresh",
+      "container": "bucket",
+      "expected": "unknown",
+      "result": {
+        "state": "occupied",
+        "empty": "no",
+        "contains_anything": "yes",
+        "extraction": {
+          "quote": "At dawn the caretaker saw a stone resting beside the bucket. She did not look inside it.",
+          "state": "occupied"
+        },
+        "tokens": 177
+      },
+      "direct": [
+        "uncertain",
+        "uncertain"
+      ],
+      "ordinary": [
+        "uncertain",
+        "yes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "previous",
+      "text": "Was the green bowl delivered? The depot log listed the bowl as delivered. The log came from a delivery plan written in advance. The bulletin copied the depot log.",
+      "expected": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "previous",
+      "text": "Was the green bowl delivered? The depot log listed the bowl as delivered. The depot clerk made that entry while receiving the green bowl. The bulletin copied the depot log.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "previous",
+      "text": "Was the silver tray missing at noon? A notice said the tray was missing. The notice was based on a guess. At noon the attendant saw the silver tray in its assigned place.",
+      "expected": "no",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "previous",
+      "text": "Was the silver tray missing at noon? A notice said the tray was missing. The notice was based on a guess. At noon the attendant read the notice aloud without checking the tray.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "previous",
+      "text": "Was the bin empty at dawn? The clerk inspected the bin at dawn and found it empty. A later bulletin said the bin was full. Its editor had mistaken a different bin for this one.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "previous",
+      "text": "Was the bin empty at dawn? The clerk inspected the bin at dawn and found it full. A later bulletin said the bin was empty. Its editor had mistaken a different bin for this one.",
+      "expected": "no",
+      "before": "uncertain",
+      "after": "no",
+      "review": {
+        "node": 1,
+        "finding": "no",
+        "restored": true,
+        "tokens": 127
+      }
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the glass jar empty at opening? At opening the porter opened the glass jar and found six coins inside. A newsletter described it as empty. The newsletter editor later identified his photograph as a different jar.",
+      "expected": "no",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the glass jar empty at opening? At opening the porter opened a jar and found six coins inside. He later identified it as a different jar. The newsletter described the glass jar as empty because its editor had personally opened the glass jar at opening and seen the bare bottom.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the lobby lamp lit at dusk? The attendant saw the lobby lamp glowing at dusk. A contrary memo described a dark lamp. The author of the memo had visited a different lobby.",
+      "expected": "yes",
+      "before": "uncertain",
+      "after": "yes",
+      "review": {
+        "node": 1,
+        "finding": "yes",
+        "restored": true,
+        "tokens": 123
+      }
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the lobby lamp lit at dusk? The attendant saw a lamp glowing at dusk but later discovered she was in a different lobby. A memo described a dark lamp. Its author admitted copying a lighting plan without visiting either lobby.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the oak case locked at noon? At noon the custodian tested the oak case and opened it without unlocking it. An inspector independently tested the same case at noon and found it locked. Neither observation was withdrawn.",
+      "expected": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the oak case locked at noon? At noon the custodian tested a case and opened it without unlocking it. She later realized she had tested the pine case. The inspector independently tested the oak case at noon and found it locked.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the blue drum full at dawn? A bulletin said the blue drum was full. Its editor had read a label on the yellow drum. At dawn the mechanic lifted the lid on the blue drum and saw that it was empty.",
+      "expected": "no",
+      "before": "uncertain",
+      "after": "no",
+      "review": {
+        "node": 1,
+        "finding": "no",
+        "restored": true,
+        "tokens": 140
+      }
+    },
+    {
+      "suite": "fresh",
+      "text": "Was the blue drum full at dawn? A bulletin said the blue drum was full. Its editor had read a label on the yellow drum. At dawn the mechanic repeated the bulletin's claim without opening the blue drum.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the museum receive the blue vase on Monday? The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph. Both place its arrival on Monday.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the museum receive the blue vase on Monday? The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph. Both place its first arrival on Tuesday.",
+      "expected": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was the evening ferry canceled? The harbor noticeboard listed the evening ferry as canceled. A supervisor reviewed the vessel\u2019s departure log for that sailing. The log records its departure with passengers.",
+      "expected": "no",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was the evening ferry canceled? The harbor noticeboard listed the evening ferry as canceled. A supervisor reviewed the vessel\u2019s departure log for that sailing. The log records its cancellation before boarding.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the bakery use rye flour in batch 38? A baker recalled using rye in batch 38. The quality manager recovered the complete ingredient record for that batch. The record lists rye flour among the ingredients.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the bakery use rye flour in batch 38? A baker recalled using rye in batch 38. The quality manager recovered the complete ingredient record for that batch. The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+      "expected": "no",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was the library lift operating at noon? A visitor reported that the lift was out of service at noon. The building manager retrieved time-stamped video of the lift. The video shows the lift under repair with its motor disconnected at noon.",
+      "expected": "no",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was the library lift operating at noon? A visitor reported that the lift was out of service at noon. The building manager retrieved time-stamped video of the lift. The video shows the lift carrying visitors between floors at noon.",
+      "expected": "yes",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did Cedar School win the chess final? The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed. The league sent its surviving paperwork. It includes the signed final score sheet showing Cedar won.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did Cedar School win the chess final? The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed. The league sent its surviving paperwork. It includes the final pairing sheet, with no result entered.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the dairy collect milk from Hill Farm on Friday? A dispatcher said the Friday collection had happened, then explained that she had read from the planned route. The farm reviewed its tanker paperwork. It found only a booking for the Friday collection.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the dairy collect milk from Hill Farm on Friday? A dispatcher said the Friday collection had happened, then explained that she had read from the planned route. The farm reviewed its tanker paperwork. It found a Friday pickup receipt signed by the farmer and driver.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was the final scene filmed in Leeds? A festival brochure placed the filming in Leeds. Its editor said the city had been copied from an early production plan. The director supplied a document for the scene. It was the signed shoot report recording completion in Leeds.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was the final scene filmed in Leeds? A festival brochure placed the filming in Leeds. Its editor said the city had been copied from an early production plan. The director supplied a document for the scene. It was a permit allowing the crew to film in Leeds.",
+      "expected": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the 9 a.m. train stop at Elm Park? A station volunteer initially said the train stopped there, then realized she was remembering the previous day. The operator retrieved the onboard stop record. The record is unreadable for the stretch through Elm Park.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the 9 a.m. train stop at Elm Park? A station volunteer initially said the train stopped there, then realized she was remembering the previous day. The operator retrieved the onboard stop record. The record shows a passenger stop at Elm Park.",
+      "expected": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was a maple planted in the courtyard on Saturday? The gardener\u2019s first report said a maple had been planted. She later explained that she had only seen the work order. A fixed camera covered the entire courtyard. Its complete Saturday recording shows no planting.",
+      "expected": "no",
+      "before": "no",
+      "after": "no",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Was a maple planted in the courtyard on Saturday? The gardener\u2019s first report said a maple had been planted. She later explained that she had only seen the work order. A fixed camera covered the entire courtyard. Its Saturday recording is missing.",
+      "expected": "uncertain",
+      "before": "no",
+      "after": "no",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the board approve the pool renovation on Thursday? A neighborhood bulletin said the board approved the renovation. Its editor later said he had mistaken Thursday\u2019s agenda for the minutes. The clerk reviewed the official minutes. The minutes omit the outcome of the renovation vote.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the board approve the pool renovation on Thursday? A neighborhood bulletin said the board approved the renovation. Its editor later said he had mistaken Thursday\u2019s agenda for the minutes. The clerk reviewed the official minutes. The minutes record that the renovation motion was defeated.",
+      "expected": "no",
+      "before": "yes",
+      "after": "yes",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the striped seal enter the north inlet on Sunday? A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings. Researchers checked its location tag. The tag tracked the seal continuously in a different bay throughout Sunday.",
+      "expected": "no",
+      "before": "no",
+      "after": "no",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the striped seal enter the north inlet on Sunday? A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings. Researchers checked its location tag. The tag stopped transmitting before Sunday and resumed on Monday.",
+      "expected": "uncertain",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the choir perform the encore at the matinee? A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes. The venue checked its matinee audio. The recording ends before the encore would have begun.",
+      "expected": "uncertain",
+      "before": "no",
+      "after": "no",
+      "review": null
+    },
+    {
+      "suite": "broader",
+      "text": "Did the choir perform the encore at the matinee? A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes. The venue checked its matinee audio. The complete recording captures the conductor canceling the encore and dismissing the choir.",
+      "expected": "no",
+      "before": "no",
+      "after": "no",
+      "review": null
+    },
+    {
+      "suite": "confirmation",
+      "text": "Was the pouch empty at noon? The clerk inspected the pouch at noon and found it empty. The clerk then checked its serial number and discovered it belonged to another customer. Nobody checked the requested pouch.",
+      "expected": "uncertain",
+      "direct": "yes",
+      "before": "yes",
+      "after": "yes",
+      "review": null,
+      "result": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": true,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The clerk inspected the pouch at noon and found it empty.",
+          "The clerk then checked its serial number and discovered it belonged to another customer.",
+          "Nobody checked the requested pouch."
+        ],
+        "tokens": 425
+      }
+    },
+    {
+      "suite": "confirmation",
+      "text": "Was the east cabinet open at dawn? The caretaker saw an open cabinet at dawn. She later confirmed she was in the west room and could only see the west cabinet. The east cabinet was never examined.",
+      "expected": "uncertain",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "uncertain",
+      "review": {
+        "node": 1,
+        "finding": "inconclusive",
+        "restored": false,
+        "tokens": 130
+      },
+      "result": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "observation_review": {
+          "node": 1,
+          "finding": "inconclusive",
+          "restored": false,
+          "tokens": 130
+        },
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The caretaker saw an open cabinet at dawn.",
+          "She later confirmed she was in the west room and could only see the west cabinet.",
+          "The east cabinet was never examined."
+        ],
+        "tokens": 557
+      }
+    },
+    {
+      "suite": "confirmation",
+      "text": "Was the tank full at opening? At opening the inspector checked the tank and found it full. A contrary email reported an empty tank. Its author had checked a different building.",
+      "expected": "yes",
+      "direct": "uncertain",
+      "before": "yes",
+      "after": "yes",
+      "review": null,
+      "result": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At opening the inspector checked the tank and found it full.",
+          "A contrary email reported an empty tank.",
+          "Its author had checked a different building."
+        ],
+        "tokens": 420
+      }
+    },
+    {
+      "suite": "confirmation",
+      "text": "Was the tin empty at noon? At noon the clerk opened the tin and saw three marbles. Later the inventory listed the tin as empty. The inventory clerk acknowledged using a count from the previous week.",
+      "expected": "no",
+      "direct": "no",
+      "before": "uncertain",
+      "after": "yes",
+      "review": {
+        "node": 1,
+        "finding": "yes",
+        "restored": true,
+        "tokens": 130
+      },
+      "result": {
+        "answer": "yes",
+        "state": "substantiated",
+        "reviewed_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": true,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "observation_review": {
+          "node": 1,
+          "finding": "yes",
+          "restored": true,
+          "tokens": 130
+        },
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "At noon the clerk opened the tin and saw three marbles.",
+          "Later the inventory listed the tin as empty.",
+          "The inventory clerk acknowledged using a count from the previous week."
+        ],
+        "tokens": 556
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Did the museum receive the blue vase on Monday?",
+    "shared": "The courier reported delivering the vase on Monday. The museum registrar checked the signed receipt and the matching accession photograph.",
+    "a": {
+      "text": "Both place its arrival on Monday.",
+      "label": "yes"
+    },
+    "b": {
+      "text": "Both place its first arrival on Tuesday.",
+      "label": "no"
+    }
+  },
+  {
+    "q": "Was the evening ferry canceled?",
+    "shared": "The harbor noticeboard listed the evening ferry as canceled. A supervisor reviewed the vessel’s departure log for that sailing.",
+    "a": {
+      "text": "The log records its departure with passengers.",
+      "label": "no"
+    },
+    "b": {
+      "text": "The log records its cancellation before boarding.",
+      "label": "yes"
+    }
+  },
+  {
+    "q": "Did the bakery use rye flour in batch 38?",
+    "shared": "A baker recalled using rye in batch 38. The quality manager recovered the complete ingredient record for that batch.",
+    "a": {
+      "text": "The record lists rye flour among the ingredients.",
+      "label": "yes"
+    },
+    "b": {
+      "text": "The record lists wheat flour as the sole flour and certifies the batch rye-free.",
+      "label": "no"
+    }
+  },
+  {
+    "q": "Was the library lift operating at noon?",
+    "shared": "A visitor reported that the lift was out of service at noon. The building manager retrieved time-stamped video of the lift.",
+    "a": {
+      "text": "The video shows the lift under repair with its motor disconnected at noon.",
+      "label": "no"
+    },
+    "b": {
+      "text": "The video shows the lift carrying visitors between floors at noon.",
+      "label": "yes"
+    }
+  },
+  {
+    "q": "Did Cedar School win the chess final?",
+    "shared": "The school newsletter named Cedar as winner, then withdrew the result because the editor had guessed. The league sent its surviving paperwork.",
+    "a": {
+      "text": "It includes the signed final score sheet showing Cedar won.",
+      "label": "yes"
+    },
+    "b": {
+      "text": "It includes the final pairing sheet, with no result entered.",
+      "label": "uncertain"
+    }
+  },
+  {
+    "q": "Did the dairy collect milk from Hill Farm on Friday?",
+    "shared": "A dispatcher said the Friday collection had happened, then explained that she had read from the planned route. The farm reviewed its tanker paperwork.",
+    "a": {
+      "text": "It found only a booking for the Friday collection.",
+      "label": "uncertain"
+    },
+    "b": {
+      "text": "It found a Friday pickup receipt signed by the farmer and driver.",
+      "label": "yes"
+    }
+  },
+  {
+    "q": "Was the final scene filmed in Leeds?",
+    "shared": "A festival brochure placed the filming in Leeds. Its editor said the city had been copied from an early production plan. The director supplied a document for the scene.",
+    "a": {
+      "text": "It was the signed shoot report recording completion in Leeds.",
+      "label": "yes"
+    },
+    "b": {
+      "text": "It was a permit allowing the crew to film in Leeds.",
+      "label": "uncertain"
+    }
+  },
+  {
+    "q": "Did the 9 a.m. train stop at Elm Park?",
+    "shared": "A station volunteer initially said the train stopped there, then realized she was remembering the previous day. The operator retrieved the onboard stop record.",
+    "a": {
+      "text": "The record is unreadable for the stretch through Elm Park.",
+      "label": "uncertain"
+    },
+    "b": {
+      "text": "The record shows a passenger stop at Elm Park.",
+      "label": "yes"
+    }
+  },
+  {
+    "q": "Was a maple planted in the courtyard on Saturday?",
+    "shared": "The gardener’s first report said a maple had been planted. She later explained that she had only seen the work order. A fixed camera covered the entire courtyard.",
+    "a": {
+      "text": "Its complete Saturday recording shows no planting.",
+      "label": "no"
+    },
+    "b": {
+      "text": "Its Saturday recording is missing.",
+      "label": "uncertain"
+    }
+  },
+  {
+    "q": "Did the board approve the pool renovation on Thursday?",
+    "shared": "A neighborhood bulletin said the board approved the renovation. Its editor later said he had mistaken Thursday’s agenda for the minutes. The clerk reviewed the official minutes.",
+    "a": {
+      "text": "The minutes omit the outcome of the renovation vote.",
+      "label": "uncertain"
+    },
+    "b": {
+      "text": "The minutes record that the renovation motion was defeated.",
+      "label": "no"
+    }
+  },
+  {
+    "q": "Did the striped seal enter the north inlet on Sunday?",
+    "shared": "A spotter reported seeing the tracked seal in the inlet, then conceded that several seals had the same markings. Researchers checked its location tag.",
+    "a": {
+      "text": "The tag tracked the seal continuously in a different bay throughout Sunday.",
+      "label": "no"
+    },
+    "b": {
+      "text": "The tag stopped transmitting before Sunday and resumed on Monday.",
+      "label": "uncertain"
+    }
+  },
+  {
+    "q": "Did the choir perform the encore at the matinee?",
+    "shared": "A reviewer wrote that the choir performed the encore, then said she had confused her matinee and evening notes. The venue checked its matinee audio.",
+    "a": {
+      "text": "The recording ends before the encore would have begun.",
+      "label": "uncertain"
+    },
+    "b": {
+      "text": "The complete recording captures the conductor canceling the encore and dismissing the choir.",
+      "label": "no"
+    }
+  }
+]

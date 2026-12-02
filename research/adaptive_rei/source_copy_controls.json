@@ -1,0 +1,10 @@
+[
+ ["The quay ledger listed a crate as received.","The quay summary repeated the quay ledger entry.","She copied the crate count from the quay summary.","2"],
+ ["The loading slip reported eight trays.","The café tally took its figure from the loading slip.","He transcribed his count from the loading slip.","1"],
+ ["The east log recorded a delay.","The west log recorded a delay.","She copied the notice from the log.",null],
+ ["The status board listed a gate as shut.","The duty sheet summarized the status board.","She did not copy the notice from the status board.",null],
+ ["The crew's status board says the job was finished.","The clerk was away that day.","She copied the note from the visitor's status board.",null],
+ ["The room diary showed a cancelled meeting.","The schedule stated the meeting would proceed.","She copied the wording from the invitation.",null],
+ ["The front desk log recorded a visitor.","The duty roster listed an attendant.","She watched the visitor sign in at the desk.",null],
+ ["The floor register marked a desk vacant.","The room sheet reported a desk vacant.","He quoted the vacancy from the floor register.","1"]
+]
