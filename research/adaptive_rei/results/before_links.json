@@ -1,0 +1,174 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "group": "batch",
+      "expected": "event_first",
+      "direct": {
+        "first": "event_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "repair"
+      },
+      "rei": "event_first",
+      "direct_tokens": 100,
+      "rei_tokens": 139
+    },
+    {
+      "group": "batch",
+      "expected": "repair_first",
+      "direct": {
+        "first": "repair_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "event"
+      },
+      "rei": "unknown",
+      "direct_tokens": 99,
+      "rei_tokens": 139
+    },
+    {
+      "group": "batch",
+      "expected": "unknown",
+      "direct": {
+        "first": "unknown"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "repair"
+      },
+      "rei": "event_first",
+      "direct_tokens": 99,
+      "rei_tokens": 139
+    },
+    {
+      "group": "ferry",
+      "expected": "event_first",
+      "direct": {
+        "first": "event_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "other"
+      },
+      "rei": "unknown",
+      "direct_tokens": 104,
+      "rei_tokens": 144
+    },
+    {
+      "group": "ferry",
+      "expected": "repair_first",
+      "direct": {
+        "first": "repair_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "other"
+      },
+      "rei": "unknown",
+      "direct_tokens": 104,
+      "rei_tokens": 144
+    },
+    {
+      "group": "ferry",
+      "expected": "unknown",
+      "direct": {
+        "first": "event_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "event"
+      },
+      "rei": "unknown",
+      "direct_tokens": 106,
+      "rei_tokens": 145
+    },
+    {
+      "group": "lens",
+      "expected": "event_first",
+      "direct": {
+        "first": "event_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "repair"
+      },
+      "rei": "event_first",
+      "direct_tokens": 105,
+      "rei_tokens": 144
+    },
+    {
+      "group": "lens",
+      "expected": "repair_first",
+      "direct": {
+        "first": "repair_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "other"
+      },
+      "rei": "unknown",
+      "direct_tokens": 104,
+      "rei_tokens": 144
+    },
+    {
+      "group": "lens",
+      "expected": "unknown",
+      "direct": {
+        "first": "event_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "other"
+      },
+      "rei": "unknown",
+      "direct_tokens": 105,
+      "rei_tokens": 144
+    },
+    {
+      "group": "tape",
+      "expected": "event_first",
+      "direct": {
+        "first": "repair_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "event"
+      },
+      "rei": "unknown",
+      "direct_tokens": 99,
+      "rei_tokens": 139
+    },
+    {
+      "group": "tape",
+      "expected": "repair_first",
+      "direct": {
+        "first": "repair_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "event"
+      },
+      "rei": "unknown",
+      "direct_tokens": 100,
+      "rei_tokens": 139
+    },
+    {
+      "group": "tape",
+      "expected": "unknown",
+      "direct": {
+        "first": "event_first"
+      },
+      "roles": {
+        "earlier": "event",
+        "later": "event"
+      },
+      "rei": "unknown",
+      "direct_tokens": 105,
+      "rei_tokens": 144
+    }
+  ]
+}
