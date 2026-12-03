@@ -49,23 +49,62 @@ def repair_condition(lines, event, raw):
     return None
 
 
-def calibrated_minute(url, model, context, lines, readings, *, repair_order=False, event=""):
+def note_order(lines, offset_line, raw, event=""):
+    """Use the note's account of the clock at the event, separate from its filing date."""
+    if re.search(r"\b(?:unrelated|different|other|unused|office|lobby|workshop) (?:clock|dial|logger)\b",
+                 " ".join(lines), re.I):
+        return None
+    subject = event.lower().removeprefix("the ").rpartition(" ")[0]
+    completion = re.compile(
+        r"(?:the (?:service diary|maintenance note|job card) says )?the technician had "
+        r"(?P<progress>finished|not begun|begun but not finished) "
+        r"(?:setting the " + re.escape(subject) + r" clock right|synchronizing the " + re.escape(subject) +
+        r" clock) by the time " + re.escape(event.lower()) + r"[.!]?")
+    evidence = []
+    for i, sentence in enumerate(lines, 1):
+        if i == offset_line or raw in sentence:
+            continue
+        text = sentence.lower()
+        progress = completion.fullmatch(text)
+        if subject and progress:
+            states = {"finished": "accurate", "not begun": "offset_active", "begun but not finished": "indeterminate"}
+            evidence.append((states[progress["progress"]], i))
+        elif re.search(r"could have been on either side|(?:cannot|could not) (?:date|place) the (?:repair|work) relative|"
+                     r"(?:unclear|unknown) which came first", text):
+            evidence.append(("indeterminate", i))
+        elif re.search(r"\b(?:not|never|possibly|perhaps|might|if)\b", text):
+            continue
+        elif not re.search(r"\b(?:when|at the|as the|watching|halt|trip|startup)\b", text):
+            continue
+        elif re.search(r"already (?:back on reference time|synchroni[sz]ed|corrected)|"
+                       r"(?:after|following) yesterday's successful work", text):
+            evidence.append(("accurate", i))
+        elif re.search(r"still (?:awaiting|waiting for) the (?:reset|repair)|just before (?:she|he|they) "
+                       r"synchroni[sz]ed|ahead of yesterday's successful work", text):
+            evidence.append(("offset_active", i))
+    states = {state for state, _ in evidence}
+    return evidence[0] if len(states) == 1 else None
+
+
+def calibrated_minute(url, model, context, lines, readings, *, repair_order=False, event="", read_note=False):
     offsets = [(i, m) for i, line in enumerate(lines, 1) for m in OFFSET.finditer(line)]
     reset = REPAIR.search(" ".join(lines))
     if len(offsets) != 1 or not readings or (reset and (not repair_order or len(readings) != 1)):
         return None, 0
     index, match = offsets[0]
     trace = {}
+    tokens = 0
     if reset:
         raw = next(iter(readings))
         order = repair_condition(lines, event, raw)
+        if order is None and read_note:
+            order = note_order(lines, index, raw, event)
         if order is None:
-            return None, 0
+            return None, tokens
         condition, order_line = order
         if condition == "indeterminate":
-            return dict(time="unknown", line=0, condition=condition, order_line=order_line), 0
+            return dict(time="unknown", line=0, condition=condition, order_line=order_line), tokens
         trace["order_line"] = order_line
-        tokens = 0
         trace["condition"] = condition
     else:
         schema = dict(type="object", properties={"reading": {"type": "string", "enum": ["none", *sorted(readings)]}},
