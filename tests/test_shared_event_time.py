@@ -141,3 +141,21 @@ class SharedEventTimeTests(unittest.TestCase):
             with self.subTest(sentence=sentence, readings=readings), patch("clock_calibration.predict",
                     return_value=({"reading": min(readings)}, 7)):
                 self.assertIsNone(calibrated_minute("", "", "", [sentence], readings)[0])
+
+    def test_clock_condition_changes_effective_offset(self):
+        for relation, state, minute in (
+                ("The reset happened before the closure.", "accurate", "09:03"),
+                ("The reset happened after the closure.", "offset_active", "08:57"),
+                ("Nobody knows whether the reset preceded or followed closure.", "indeterminate", "unknown")):
+            with self.subTest(state=state), patch("shared_event_time.predict", return_value=({"status": "supported"}, 7)):
+                result = read_event_time("", "", "the gate closed", "09:00",
+                                         "The clock was six minutes fast before repair. "
+                                         "It read 09:03 when the gate closed. " + relation, repair_order=True)
+                self.assertEqual(result["finding"]["time"], minute)
+                self.assertEqual(result["calibration"]["condition"], state)
+                self.assertEqual(result["tokens"], 7)
+
+    def test_other_event_order_does_not_select_a_clock_state(self):
+        from clock_calibration import repair_condition
+        self.assertIsNone(repair_condition(["The repair took place before the bell sounded."],
+                                           "the gate closed", "09:03"))

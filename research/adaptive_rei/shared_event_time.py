@@ -81,7 +81,7 @@ def explicit_rivalry(lines, event, boundary):
 
 
 def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False,
-                    compare_observations=False, calibrate=False):
+                    compare_observations=False, calibrate=False, repair_order=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
@@ -90,6 +90,7 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     context = f"Event: {event}\n{numbered}"
     trace = {}
     assessment_tokens = 0
+    calibrate = calibrate or repair_order
     compare_observations = compare_observations or calibrate
     timestamp_roles = timestamp_roles or compare_observations
     if compare_observations:
@@ -130,7 +131,7 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
                         error="Invalid timing evidence status")
     correction = None
     if calibrate:
-        correction, extra = calibrated_minute(url, model, context, lines, minutes)
+        correction, extra = calibrated_minute(url, model, context, lines, minutes, repair_order=repair_order, event=event)
         assessment_tokens += extra
     if correction:
         trace["calibration"] = correction
@@ -164,6 +165,7 @@ if __name__ == "__main__":
     parser.add_argument("--timestamp-roles", action="store_true", help="Assess evidence and identify explicit filing times")
     parser.add_argument("--compare-observations", action="store_true", help="Recognize explicit unresolved rival observations")
     parser.add_argument("--calibrate", action="store_true", help="Calculate explicit same-day clock corrections")
+    parser.add_argument("--repair-order", action="store_true", help="Assess which calibration applied at the event")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))
