@@ -58,7 +58,17 @@ PRESENCE_QUESTION = re.compile(
 OPPOSITE = {"yes": "no", "no": "yes", "unknown": "unknown"}
 
 
-def decide(url, model, text, *, normalize_presence=False):
+INSPECTION_QUESTION = re.compile(r"(?:was|were) the [a-z ]+ (?:present|missing|absent) at [a-z ]+", re.I)
+INSPECTION_PROMPT = """
+For each source, first read what it claims about the requested item at the requested time.
+Assign direction relative to the exact question: a finding that an item is gone opposes
+a question asking if it was present and supports a question asking if it was absent.
+A finding that it is there has the reverse directions. Checking by itself has no direction.
+Keep direction separate from usability. Discount a mistaken or stale inspection, even
+if reported last. An observation about another item cannot establish this item's state."""
+
+
+def decide(url, model, text, *, normalize_presence=False, inspect_direction=False):
     question, sep, passage = text.partition("?")
     if not sep or not passage.strip():
         raise ValueError("Supply a question and passage")
@@ -74,7 +84,10 @@ def decide(url, model, text, *, normalize_presence=False):
     numbered = "\n".join(f"{i}. {s}" for i, s in enumerate(lines, 1))
     match = PRESENCE_QUESTION.fullmatch(question.strip()) if normalize_presence else None
     reader_question = " ".join((match[1], match[2], "present")) + match[3] if match else question
-    graph, tokens = predict(url, model, PROMPT, reader_question + "?\n" + numbered,
+    prompt = PROMPT
+    if inspect_direction and INSPECTION_QUESTION.fullmatch(reader_question.strip()):
+        prompt += INSPECTION_PROMPT
+    graph, tokens = predict(url, model, prompt, reader_question + "?\n" + numbered,
                             max_tokens=768, output_format=schema)
     try:
         if not isinstance(graph.get("sources"), list):
