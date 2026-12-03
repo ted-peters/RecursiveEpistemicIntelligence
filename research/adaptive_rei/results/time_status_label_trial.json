@@ -1,0 +1,1775 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "suite": "earlier",
+      "event": "the bell rang",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:53"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized tower recorder caught the only bell strike at 11:53."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "11:53"
+        },
+        "tokens": 328,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized tower recorder caught the only bell strike at 11:53."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the ferry departed",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:08"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The harbor camera showed the only departure at 12:08."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "12:08"
+        },
+        "tokens": 312,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The harbor camera showed the only departure at 12:08."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the gate opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:40"
+        },
+        "tokens": 168,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A schedule put the opening at 11:40."
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 158,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the lecture began",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The lecturer started at exactly 12:00 on the verified clock."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 318,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The lecturer started at exactly 12:00 on the verified clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the kiln stopped",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:04"
+        },
+        "tokens": 166,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that clock was ten minutes fast throughout the day."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "12:04"
+        },
+        "tokens": 322,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that clock was ten minutes fast throughout the day."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the race began",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 170,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Their clocks had equal standing and the dispute was unresolved."
+      },
+      "current": {
+        "assessment": {
+          "status": "conflict"
+        },
+        "tokens": 161,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the lantern went out",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "11:56"
+        },
+        "tokens": 171,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "She corrected the entry after checking the verified recording: the lantern went out at 11:56."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "11:56"
+        },
+        "tokens": 332,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "She corrected the entry after checking the verified recording: the lantern went out at 11:56."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the performance ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:17"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The stage manager heard the final note at 12:17 on a checked clock."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "12:17"
+        },
+        "tokens": 326,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The stage manager heard the final note at 12:17 on a checked clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the panel opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 3,
+          "time": "0"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 158,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the pump started",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "11:59"
+        },
+        "tokens": 163,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The engineer confirmed this marked the actual start."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "11:59"
+        },
+        "tokens": 316,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The engineer confirmed this marked the actual start."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the whistle sounded",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 155,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The requested official whistle sounded at precisely noon."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "12:00"
+        },
+        "tokens": 300,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The requested official whistle sounded at precisely noon."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the launch occurred",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:30"
+        },
+        "tokens": 170,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A board showed an 11:30 launch."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "11:30"
+        },
+        "tokens": 329,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A board showed an 11:30 launch."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the meeting ended",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:54"
+        },
+        "tokens": 168,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The chair signed the adjournment record at 11:54 as the meeting ended."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "11:54"
+        },
+        "tokens": 326,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The chair signed the adjournment record at 11:54 as the meeting ended."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the ribbon was cut",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 165,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The photographer saw the ribbon cut at 12:03 on the official clock."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "12:03"
+        },
+        "tokens": 320,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The photographer saw the ribbon cut at 12:03 on the official clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the signal flashed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:30"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A witness remembered a flash near noon but could not say on which side of noon it fell."
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 153,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the train arrived",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 3,
+          "time": "11:48"
+        },
+        "tokens": 177,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Video of the requested train showed it arriving at 11:48 on the synchronized clock."
+      },
+      "current": {
+        "finding": {
+          "line": 3,
+          "time": "11:48"
+        },
+        "tokens": 344,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Video of the requested train showed it arriving at 11:48 on the synchronized clock."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the valve closed",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:02"
+        },
+        "tokens": 163,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The dial read 11:57 when the valve closed."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "12:02"
+        },
+        "tokens": 316,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The dial read 11:57 when the valve closed."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the recital started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "tokens": 162,
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 155,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the beacon lit",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "12:03"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The operator switched it on for the first time that day three minutes later."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "12:03"
+        },
+        "tokens": 311,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The operator switched it on for the first time that day three minutes later."
+      }
+    },
+    {
+      "suite": "earlier",
+      "event": "the drawbridge rose",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:51"
+        },
+        "tokens": 167,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The bridge rose at 11:51 according to the tested position sensor."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "11:51"
+        },
+        "tokens": 324,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The bridge rose at 11:51 according to the tested position sensor."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the vault opened",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "08:58"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A door sensor showed the vault opening at 08:58 on the calibrated server."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "08:58"
+        },
+        "tokens": 328,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A door sensor showed the vault opening at 08:58 on the calibrated server."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the press stopped",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "14:30"
+        },
+        "tokens": 167,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly 14:30 the press stopped according to synchronized video."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "14:30"
+        },
+        "tokens": 324,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly 14:30 the press stopped according to synchronized video."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the van departed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "tokens": 164,
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 157,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the film ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "16:02"
+        },
+        "tokens": 161,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that its clock was five minutes slow."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "16:02"
+        },
+        "tokens": 312,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Calibration showed that its clock was five minutes slow."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the shutter fell",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 159,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The clock was seven minutes fast."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 308,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The clock was seven minutes fast."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the doors closed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two equally reliable sensors timestamped the doors closing at 11:59 and 12:01 respectively."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 326,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two equally reliable sensors timestamped the doors closing at 11:59 and 12:01 respectively."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the concert began",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "19:03"
+        },
+        "tokens": 170,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The official recording captured the concert beginning at 19:03."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "19:03"
+        },
+        "tokens": 330,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The official recording captured the concert beginning at 19:03."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the vessel docked",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "14:56"
+        },
+        "tokens": 169,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "At 14:56 the pilot signed the berth log as the vessel docked."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "14:56"
+        },
+        "tokens": 328,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "At 14:56 the pilot signed the berth log as the vessel docked."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the fan stopped",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "0"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 157,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the oven alarm rang",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "07:30"
+        },
+        "tokens": 159,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly half past seven in the morning the oven alarm rang."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "07:30"
+        },
+        "tokens": 308,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "At exactly half past seven in the morning the oven alarm rang."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the lights dimmed",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "20:59"
+        },
+        "tokens": 161,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized lighting console recorded the lights dimming at 20:59."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "20:59"
+        },
+        "tokens": 312,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The synchronized lighting console recorded the lights dimming at 20:59."
+      }
+    },
+    {
+      "suite": "fresh",
+      "event": "the reel started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "unknown"
+        },
+        "tokens": 164,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 158,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the turbine stopped",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "conflict",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "09:57"
+        },
+        "tokens": 172,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "No evidence favors either reading."
+      },
+      "current": {
+        "assessment": {
+          "status": "conflict"
+        },
+        "tokens": 163,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the auction opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 3,
+          "time": "0"
+        },
+        "tokens": 167,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 160,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the siren sounded",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "00:00"
+        },
+        "tokens": 167,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "No one recorded the requested siren."
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 157,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the relay began",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "expected_status": "supported",
+      "expected_time": "13:58",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "14:02"
+        },
+        "tokens": 162,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The board showed 14:02 at the actual start."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "14:02"
+        },
+        "tokens": 314,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The board showed 14:02 at the actual start."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the crane halted",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "12:00",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "11:57"
+        },
+        "tokens": 172,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A sensor timestamped the halt at 11:57."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "11:57"
+        },
+        "tokens": 334,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "A sensor timestamped the halt at 11:57."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the play ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "18:04",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "18:04"
+        },
+        "tokens": 175,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The verified curtain-call record placed the actual end at 18:04."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "18:04"
+        },
+        "tokens": 340,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The verified curtain-call record placed the actual end at 18:04."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the loading door shut",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "conflict",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "15:59"
+        },
+        "tokens": 173,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Two authenticated recordings showed the only closure at 15:59 and 16:01 respectively."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "15:59"
+        },
+        "tokens": 336,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "Two authenticated recordings showed the only closure at 15:59 and 16:01 respectively."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the tram arrived",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 0,
+          "time": "0"
+        },
+        "tokens": 165,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 158,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the lamp went dark",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "expected_status": "supported",
+      "expected_time": "19:59",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "19:59"
+        },
+        "tokens": 166,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The calibrated light meter recorded the actual transition at 19:59."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "19:59"
+        },
+        "tokens": 322,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The calibrated light meter recorded the actual transition at 19:59."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the chime sounded",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "08:02",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "08:02"
+        },
+        "tokens": 164,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A clock read 07:55 when the chime sounded."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "08:02"
+        },
+        "tokens": 318,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A clock read 07:55 when the chime sounded."
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the lift started",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "12:00"
+        },
+        "tokens": 162,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "A witness who saw the movement said it might have started shortly before noon or shortly after."
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 151,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "new",
+      "event": "the fountain started",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "17:00",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "17:00"
+        },
+        "tokens": 168,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two witnesses reported the same 17:00 start."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "17:00"
+        },
+        "tokens": 326,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "Two witnesses reported the same 17:00 start."
+      }
+    },
+    {
+      "suite": "confirmation",
+      "event": "the mill closed",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "conflict",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "15:06"
+        },
+        "tokens": 171,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "One authenticated log placed closure at 14:55, another at 15:06."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "15:06"
+        },
+        "tokens": 331,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "One authenticated log placed closure at 14:55, another at 15:06."
+      }
+    },
+    {
+      "suite": "confirmation",
+      "event": "the tap opened",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "0"
+        },
+        "tokens": 158,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 151,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "confirmation",
+      "event": "the truck arrived",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "08:01",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "08:01"
+        },
+        "tokens": 162,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The camera clock had been tested and ran three minutes slow."
+      },
+      "current": {
+        "finding": {
+          "line": 2,
+          "time": "08:01"
+        },
+        "tokens": 314,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The camera clock had been tested and ran three minutes slow."
+      }
+    },
+    {
+      "suite": "confirmation",
+      "event": "the count ended",
+      "expected": [
+        "no",
+        "yes"
+      ],
+      "expected_status": "supported",
+      "expected_time": "10:00",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "10:00"
+        },
+        "tokens": 153,
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The clerk ended the count at exactly ten in the morning according to the checked office clock."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "10:00"
+        },
+        "tokens": 296,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "citation": "The clerk ended the count at exactly ten in the morning according to the checked office clock."
+      }
+    },
+    {
+      "suite": "confirmation",
+      "event": "the motor stopped",
+      "expected": [
+        "uncertain",
+        "uncertain"
+      ],
+      "expected_status": "missing",
+      "expected_time": "unknown",
+      "previous": {
+        "finding": {
+          "line": 2,
+          "time": "0"
+        },
+        "tokens": 154,
+        "answers": [
+          null,
+          null
+        ],
+        "error": "Invalid event time or citation"
+      },
+      "current": {
+        "assessment": {
+          "status": "missing"
+        },
+        "tokens": 148,
+        "finding": {
+          "line": 0,
+          "time": "unknown"
+        },
+        "answers": [
+          "uncertain",
+          "uncertain"
+        ]
+      }
+    },
+    {
+      "suite": "confirmation",
+      "event": "the gate latched",
+      "expected": [
+        "yes",
+        "no"
+      ],
+      "expected_status": "supported",
+      "expected_time": "18:58",
+      "previous": {
+        "finding": {
+          "line": 1,
+          "time": "18:58"
+        },
+        "tokens": 172,
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The official sensor recorded the latch engaging at 18:58."
+      },
+      "current": {
+        "finding": {
+          "line": 1,
+          "time": "18:58"
+        },
+        "tokens": 332,
+        "assessment": {
+          "status": "supported"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "citation": "The official sensor recorded the latch engaging at 18:58."
+      }
+    }
+  ]
+}

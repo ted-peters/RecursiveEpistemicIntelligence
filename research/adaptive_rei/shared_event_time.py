@@ -16,17 +16,59 @@ SCHEMA = {"type": "object", "properties": {"line": {"type": "integer"},
           "time": {"type": "string"}}, "required": ["line", "time"], "additionalProperties": False}
 
 
-def read_event_time(url, model, event, cutoff, passage):
+STATUS_PROMPT = """Does the passage establish an actual minute for the requested event?
+Identify what the records measured, and whether any correction invalidated or reconciled them.
+Classify as conflict if equally credible actual event times disagree without resolution.
+Classify as missing if there is only a plan, a different event, a withdrawn observation,
+an imprecise estimate, or no witness to this event. Classify as supported if an actual
+minute is directly observed or can be calculated from a reliable anchor and clock correction."""
+STATUS_SCHEMA = {"type": "object", "properties": {
+    "status": {"type": "string", "enum": ["missing", "conflict", "supported"]}},
+    "required": ["status"], "additionalProperties": False}
+
+
+def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
     lines = re.split(r"(?<=[.!?])\s+|\n+", passage.strip())
     numbered = "\n".join(f"{i}. {line}" for i, line in enumerate(lines, 1))
-    finding, tokens = predict(url, model, PROMPT, f"Event: {event}\n{numbered}",
+    context = f"Event: {event}\n{numbered}"
+    trace = {}
+    assessment_tokens = 0
+    if assess_evidence:
+        assessment, assessment_tokens = predict(url, model, STATUS_PROMPT, context, output_format=STATUS_SCHEMA)
+        trace["assessment"] = assessment
+        status = assessment.get("status")
+        # Distinct clock readings can be rival accounts or a valid correction.
+        minutes = set(re.findall(r"(?<!\d)(?:[01]?\d|2[0-3]):[0-5]\d(?!\d)", passage))
+        if status == "supported" and len(minutes) >= 2:
+            prompt = ("Do the competing times describe the SAME requested event with no way to choose? "
+                      "Return unresolved if rival observations of that event remain equally credible. "
+                      "Return distinguishable if one source is a plan, withdrawn, about a different event, "
+                      "or reconciled by clock calibration. Do not average conflicting timestamps.")
+            schema = {"type": "object", "properties": {"comparison": {"type": "string",
+                      "enum": ["unresolved", "distinguishable"]}}, "required": ["comparison"],
+                      "additionalProperties": False}
+            checked, extra = predict(url, model, prompt, context, output_format=schema)
+            trace["comparison"] = checked
+            assessment_tokens += extra
+            if checked.get("comparison") == "unresolved":
+                status = "conflict"
+            elif checked.get("comparison") != "distinguishable":
+                status = None
+        trace["evidence_status"] = status
+        if status in ("missing", "conflict"):
+            return dict(**trace, tokens=assessment_tokens, finding={"line": 0, "time": "unknown"},
+                        answers=["uncertain", "uncertain"])
+        if status != "supported":
+            return dict(**trace, tokens=assessment_tokens, finding=None, answers=[None, None],
+                        error="Invalid timing evidence status")
+    finding, tokens = predict(url, model, PROMPT, context,
                               output_format=SCHEMA)
     moment = finding.get("time")
     line = finding.get("line")
-    result = dict(finding=finding, tokens=tokens)
+    result = dict(finding=finding, tokens=tokens + assessment_tokens, **trace)
     if moment == "unknown" and type(line) is int and line == 0:
         return dict(**result, answers=["uncertain", "uncertain"])
     if not isinstance(moment, str) or not CLOCK.fullmatch(moment) or type(line) is not int or not 1 <= line <= len(lines):
@@ -39,6 +81,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for field in ("event", "cutoff", "passage"):
         parser.add_argument("--" + field, required=True)
+    parser.add_argument("--assess-evidence", action="store_true")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))
