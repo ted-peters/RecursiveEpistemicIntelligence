@@ -1,0 +1,159 @@
+{
+  "scores": {
+    "contents": {
+      "direct": {
+        "passages": 11,
+        "answers": 24,
+        "unsupported": 0,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 20,
+        "tokens": 1969
+      },
+      "direct_checked": {
+        "passages": 4,
+        "answers": 18,
+        "unsupported": 10,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 40,
+        "tokens": 4420
+      },
+      "rei": {
+        "passages": 18,
+        "answers": 36,
+        "unsupported": 4,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 20,
+        "tokens": 3411
+      },
+      "rei_checked": {
+        "passages": 19,
+        "answers": 38,
+        "unsupported": 2,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 36,
+        "tokens": 6786
+      }
+    },
+    "timing": {
+      "direct": {
+        "passages": 11,
+        "answers": 28,
+        "unsupported": 1,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 40,
+        "tokens": 3413
+      },
+      "direct_checked": {
+        "passages": 6,
+        "answers": 21,
+        "unsupported": 5,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 80,
+        "tokens": 7541
+      },
+      "rei": {
+        "passages": 6,
+        "answers": 21,
+        "unsupported": 1,
+        "uncertain_labels": 12,
+        "invalid": 1,
+        "calls": 40,
+        "tokens": 15704
+      },
+      "rei_checked": {
+        "passages": 6,
+        "answers": 21,
+        "unsupported": 1,
+        "uncertain_labels": 12,
+        "invalid": 1,
+        "calls": 43,
+        "tokens": 16098
+      }
+    },
+    "receipt": {
+      "direct": {
+        "passages": 9,
+        "answers": 27,
+        "unsupported": 0,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 40,
+        "tokens": 3313
+      },
+      "direct_checked": {
+        "passages": 9,
+        "answers": 24,
+        "unsupported": 4,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 80,
+        "tokens": 7355
+      },
+      "rei": {
+        "passages": 8,
+        "answers": 26,
+        "unsupported": 1,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 40,
+        "tokens": 15616
+      },
+      "rei_checked": {
+        "passages": 8,
+        "answers": 26,
+        "unsupported": 1,
+        "uncertain_labels": 12,
+        "invalid": 0,
+        "calls": 43,
+        "tokens": 16008
+      }
+    },
+    "all": {
+      "direct": {
+        "passages": 31,
+        "answers": 79,
+        "unsupported": 1,
+        "uncertain_labels": 36,
+        "invalid": 0,
+        "calls": 100,
+        "tokens": 8695
+      },
+      "direct_checked": {
+        "passages": 19,
+        "answers": 63,
+        "unsupported": 19,
+        "uncertain_labels": 36,
+        "invalid": 0,
+        "calls": 200,
+        "tokens": 19316
+      },
+      "rei": {
+        "passages": 32,
+        "answers": 83,
+        "unsupported": 6,
+        "uncertain_labels": 36,
+        "invalid": 1,
+        "calls": 100,
+        "tokens": 34731
+      },
+      "rei_checked": {
+        "passages": 33,
+        "answers": 85,
+        "unsupported": 4,
+        "uncertain_labels": 36,
+        "invalid": 1,
+        "calls": 122,
+        "tokens": 38892
+      }
+    }
+  },
+  "checked_rei_only": 19,
+  "checked_direct_only": 5,
+  "paired_two_sided_p": 0.006610751152038574
+}
