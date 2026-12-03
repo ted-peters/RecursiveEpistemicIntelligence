@@ -1,0 +1,1912 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "pair": 1,
+      "variant": "present",
+      "expected": "yes",
+      "direct": "uncertain",
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The list said the pin was gone.",
+          "The list had been filled in from a forecast.",
+          "At closing the attendant held the pin in her hand."
+        ],
+        "tokens": 422
+      },
+      "current": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The list said the pin was gone.",
+          "The list had been filled in from a forecast.",
+          "At closing the attendant held the pin in her hand."
+        ],
+        "tokens": 422
+      }
+    },
+    {
+      "pair": 1,
+      "variant": "negative",
+      "expected": "no",
+      "direct": "no",
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            }
+          ]
+        },
+        "lines": [
+          "The list said the pin was gone.",
+          "The list had been filled in from a forecast.",
+          "At closing the attendant held the pin in her hand."
+        ],
+        "tokens": 422
+      },
+      "current": {
+        "answer": "no",
+        "state": "substantiated",
+        "reader_question": "Was the enamel pin present at closing?",
+        "question_sources": [
+          {
+            "line": 3,
+            "kind": "original",
+            "parent": 0,
+            "usable": true,
+            "direction": "no"
+          },
+          {
+            "line": 1,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The list said the pin was gone.",
+          "The list had been filled in from a forecast.",
+          "At closing the attendant held the pin in her hand."
+        ],
+        "tokens": 422
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "present",
+      "expected": "no",
+      "direct": "no",
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The inventory recorded the map as present.",
+          "It referred to yesterday.",
+          "At noon the curator searched the only display case and verified the map was gone from the exhibit."
+        ],
+        "tokens": 425
+      },
+      "current": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The inventory recorded the map as present.",
+          "It referred to yesterday.",
+          "At noon the curator searched the only display case and verified the map was gone from the exhibit."
+        ],
+        "tokens": 425
+      }
+    },
+    {
+      "pair": 2,
+      "variant": "negative",
+      "expected": "yes",
+      "direct": "uncertain",
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The inventory recorded the map as present.",
+          "It referred to yesterday.",
+          "At noon the curator searched the only display case and verified the map was gone from the exhibit."
+        ],
+        "tokens": 425
+      },
+      "current": {
+        "answer": "no",
+        "state": "substantiated",
+        "reader_question": "Was the linen map present at noon?",
+        "question_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "original",
+            "parent": 0,
+            "usable": true,
+            "direction": "no"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The inventory recorded the map as present.",
+          "It referred to yesterday.",
+          "At noon the curator searched the only display case and verified the map was gone from the exhibit."
+        ],
+        "tokens": 425
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "present",
+      "expected": "uncertain",
+      "direct": "yes",
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": true,
+            "direction": "yes"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The gate log listed the seal as present.",
+          "The entry came from a plan written before dawn.",
+          "The guard said the seal was in place.",
+          "The guard quoted the gate log directly."
+        ],
+        "tokens": 469
+      },
+      "current": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": true,
+            "direction": "yes"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The gate log listed the seal as present.",
+          "The entry came from a plan written before dawn.",
+          "The guard said the seal was in place.",
+          "The guard quoted the gate log directly."
+        ],
+        "tokens": 469
+      }
+    },
+    {
+      "pair": 3,
+      "variant": "negative",
+      "expected": "uncertain",
+      "direct": "no",
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The gate log listed the seal as present.",
+          "The entry came from a plan written before dawn.",
+          "The guard said the seal was in place.",
+          "The guard quoted the gate log directly."
+        ],
+        "tokens": 469
+      },
+      "current": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": true,
+            "direction": "no"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "reader_question": "Was the tin seal present at dawn?",
+        "question_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": true,
+            "direction": "no"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The gate log listed the seal as present.",
+          "The entry came from a plan written before dawn.",
+          "The guard said the seal was in place.",
+          "The guard quoted the gate log directly."
+        ],
+        "tokens": 469
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "present",
+      "expected": "uncertain",
+      "direct": "no",
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The checklist listed the banner as missing at opening.",
+          "The clerk had checked another hall.",
+          "The usher reported that the banner was missing.",
+          "The usher based the report on the checklist."
+        ],
+        "tokens": 468
+      },
+      "current": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "no"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The checklist listed the banner as missing at opening.",
+          "The clerk had checked another hall.",
+          "The usher reported that the banner was missing.",
+          "The usher based the report on the checklist."
+        ],
+        "tokens": 468
+      }
+    },
+    {
+      "pair": 4,
+      "variant": "negative",
+      "expected": "uncertain",
+      "direct": "yes",
+      "previous": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": true,
+            "direction": "yes"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": true,
+            "direction": "yes"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "yes"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The checklist listed the banner as missing at opening.",
+          "The clerk had checked another hall.",
+          "The usher reported that the banner was missing.",
+          "The usher based the report on the checklist."
+        ],
+        "tokens": 468
+      },
+      "current": {
+        "answer": "uncertain",
+        "state": "unsupported",
+        "linked_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "origin_changes": [
+          {
+            "node": 3,
+            "parent": 1,
+            "attribution_line": 4
+          },
+          {
+            "node": 4,
+            "parent": 1,
+            "attribution_line": 4
+          }
+        ],
+        "reader_question": "Was the blue banner present at opening?",
+        "question_sources": [
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 3,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 4,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 4,
+              "kind": "copy",
+              "parent": 3,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The checklist listed the banner as missing at opening.",
+          "The clerk had checked another hall.",
+          "The usher reported that the banner was missing.",
+          "The usher based the report on the checklist."
+        ],
+        "tokens": 468
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "present",
+      "expected": "no",
+      "direct": "no",
+      "previous": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 2,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A board listed the token as present.",
+          "The board showed the planned arrangement.",
+          "At sunset the steward emptied the only token box and confirmed the token was missing."
+        ],
+        "tokens": 424
+      },
+      "current": {
+        "answer": "no",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 2,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A board listed the token as present.",
+          "The board showed the planned arrangement.",
+          "At sunset the steward emptied the only token box and confirmed the token was missing."
+        ],
+        "tokens": 424
+      }
+    },
+    {
+      "pair": 5,
+      "variant": "negative",
+      "expected": "yes",
+      "direct": "yes",
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "A board listed the token as present.",
+          "The board showed the planned arrangement.",
+          "At sunset the steward emptied the only token box and confirmed the token was missing."
+        ],
+        "tokens": 348
+      },
+      "current": {
+        "answer": "yes",
+        "state": "substantiated",
+        "reader_question": "Was the oak token present at sunset?",
+        "question_sources": [
+          {
+            "line": 3,
+            "kind": "original",
+            "parent": 0,
+            "usable": true,
+            "direction": "yes"
+          },
+          {
+            "line": 1,
+            "kind": "copy",
+            "parent": 1,
+            "usable": false,
+            "direction": "unknown"
+          },
+          {
+            "line": 2,
+            "kind": "copy",
+            "parent": 2,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "no"
+            },
+            {
+              "line": 1,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 2,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "A board listed the token as present.",
+          "The board showed the planned arrangement.",
+          "At sunset the steward emptied the only token box and confirmed the token was missing."
+        ],
+        "tokens": 424
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "present",
+      "expected": "yes",
+      "direct": "no",
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The notes listed the plate as missing.",
+          "Those notes described a different plate.",
+          "At midnight the keeper saw the copper plate in its assigned position."
+        ],
+        "tokens": 421
+      },
+      "current": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The notes listed the plate as missing.",
+          "Those notes described a different plate.",
+          "At midnight the keeper saw the copper plate in its assigned position."
+        ],
+        "tokens": 421
+      }
+    },
+    {
+      "pair": 6,
+      "variant": "negative",
+      "expected": "no",
+      "direct": "no",
+      "previous": {
+        "answer": "yes",
+        "state": "substantiated",
+        "graph": {
+          "sources": [
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "copy",
+              "parent": 1,
+              "usable": false,
+              "direction": "unknown"
+            },
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            }
+          ]
+        },
+        "lines": [
+          "The notes listed the plate as missing.",
+          "Those notes described a different plate.",
+          "At midnight the keeper saw the copper plate in its assigned position."
+        ],
+        "tokens": 421
+      },
+      "current": {
+        "answer": "no",
+        "state": "substantiated",
+        "reader_question": "Was the copper plate present at midnight?",
+        "question_sources": [
+          {
+            "line": 3,
+            "kind": "original",
+            "parent": 0,
+            "usable": true,
+            "direction": "no"
+          },
+          {
+            "line": 1,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "yes"
+          },
+          {
+            "line": 2,
+            "kind": "original",
+            "parent": 0,
+            "usable": false,
+            "direction": "unknown"
+          }
+        ],
+        "graph": {
+          "sources": [
+            {
+              "line": 3,
+              "kind": "original",
+              "parent": 0,
+              "usable": true,
+              "direction": "yes"
+            },
+            {
+              "line": 1,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "no"
+            },
+            {
+              "line": 2,
+              "kind": "original",
+              "parent": 0,
+              "usable": false,
+              "direction": "unknown"
+            }
+          ]
+        },
+        "lines": [
+          "The notes listed the plate as missing.",
+          "Those notes described a different plate.",
+          "At midnight the keeper saw the copper plate in its assigned position."
+        ],
+        "tokens": 421
+      }
+    }
+  ],
+  "archive": [
+    {
+      "suite": "previous",
+      "pair": 1,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 1,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 2,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 2,
+      "expected": "uncertain",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 3,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 3,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 4,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 4,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 5,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 5,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 6,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 6,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 7,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 7,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 8,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "previous",
+      "pair": 8,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 1,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 1,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 2,
+      "expected": "uncertain",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 2,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 3,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 3,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 4,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "new",
+      "pair": 4,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 1,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 1,
+      "expected": "no",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 2,
+      "expected": "no",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 2,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 3,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 3,
+      "expected": "no",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 4,
+      "expected": "no",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 4,
+      "expected": "yes",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 5,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 5,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 6,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 6,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 7,
+      "expected": "yes",
+      "previous": null,
+      "current": null,
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 7,
+      "expected": "uncertain",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 8,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 8,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 9,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 9,
+      "expected": "uncertain",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 10,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 10,
+      "expected": "no",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 11,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 11,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 12,
+      "expected": "uncertain",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "broader",
+      "pair": 12,
+      "expected": "no",
+      "previous": "no",
+      "current": "no",
+      "rerun": false
+    },
+    {
+      "suite": "confirmation",
+      "pair": 1,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "confirmation",
+      "pair": 1,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "confirmation",
+      "pair": 2,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": true
+    },
+    {
+      "suite": "confirmation",
+      "pair": 2,
+      "expected": "no",
+      "previous": "yes",
+      "current": "no",
+      "rerun": true
+    },
+    {
+      "suite": "confirmation",
+      "pair": 3,
+      "expected": "uncertain",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "confirmation",
+      "pair": 3,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    },
+    {
+      "suite": "confirmation",
+      "pair": 4,
+      "expected": "uncertain",
+      "previous": "uncertain",
+      "current": "uncertain",
+      "rerun": false
+    },
+    {
+      "suite": "confirmation",
+      "pair": 4,
+      "expected": "yes",
+      "previous": "yes",
+      "current": "yes",
+      "rerun": false
+    }
+  ]
+}
