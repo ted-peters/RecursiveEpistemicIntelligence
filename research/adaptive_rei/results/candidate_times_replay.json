@@ -1,0 +1,1974 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "event": "the bell rang",
+      "expected": "11:53",
+      "before": {
+        "line": 1,
+        "time": "11:53"
+      },
+      "after": {
+        "line": 1,
+        "time": "11:53"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the ferry departed",
+      "expected": "12:08",
+      "before": {
+        "line": 1,
+        "time": "12:08"
+      },
+      "after": {
+        "line": 1,
+        "time": "12:08"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gate opened",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the lecture began",
+      "expected": "12:00",
+      "before": {
+        "line": 1,
+        "time": "12:00"
+      },
+      "after": {
+        "line": 1,
+        "time": "12:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the kiln stopped",
+      "expected": "11:54",
+      "before": {
+        "time": "11:54",
+        "line": 2
+      },
+      "after": {
+        "time": "11:54",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the race began",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the lantern went out",
+      "expected": "11:56",
+      "before": {
+        "line": 2,
+        "time": "11:56"
+      },
+      "after": {
+        "line": 2,
+        "time": "11:56"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the performance ended",
+      "expected": "12:17",
+      "before": {
+        "line": 2,
+        "time": "12:17"
+      },
+      "after": {
+        "line": 2,
+        "time": "12:17"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the panel opened",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the pump started",
+      "expected": "11:59",
+      "before": {
+        "line": 2,
+        "time": "11:59"
+      },
+      "after": {
+        "line": 2,
+        "time": "11:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the whistle sounded",
+      "expected": "12:00",
+      "before": {
+        "line": 2,
+        "time": "12:00"
+      },
+      "after": {
+        "line": 2,
+        "time": "12:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the launch occurred",
+      "expected": "unknown",
+      "before": {
+        "line": 1,
+        "time": "11:30"
+      },
+      "after": {
+        "line": 1,
+        "time": "11:30"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the meeting ended",
+      "expected": "11:54",
+      "before": {
+        "line": 1,
+        "time": "11:54"
+      },
+      "after": {
+        "line": 1,
+        "time": "11:54"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the ribbon was cut",
+      "expected": "12:03",
+      "before": {
+        "line": 1,
+        "time": "12:03"
+      },
+      "after": {
+        "line": 1,
+        "time": "12:03"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the signal flashed",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the train arrived",
+      "expected": "11:48",
+      "before": {
+        "line": 3,
+        "time": "11:48"
+      },
+      "after": {
+        "line": 3,
+        "time": "11:48"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the valve closed",
+      "expected": "12:02",
+      "before": {
+        "time": "12:02",
+        "line": 2
+      },
+      "after": {
+        "time": "12:02",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the recital started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the beacon lit",
+      "expected": "12:03",
+      "before": {
+        "line": 2,
+        "time": "12:03"
+      },
+      "after": {
+        "line": 2,
+        "time": "12:03"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the drawbridge rose",
+      "expected": "11:51",
+      "before": {
+        "line": 1,
+        "time": "11:51"
+      },
+      "after": {
+        "line": 1,
+        "time": "11:51"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the vault opened",
+      "expected": "08:58",
+      "before": {
+        "line": 1,
+        "time": "08:58"
+      },
+      "after": {
+        "line": 1,
+        "time": "08:58"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the press stopped",
+      "expected": "14:30",
+      "before": {
+        "line": 1,
+        "time": "14:30"
+      },
+      "after": {
+        "line": 1,
+        "time": "14:30"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the van departed",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the film ended",
+      "expected": "16:02",
+      "before": {
+        "time": "16:02",
+        "line": 2
+      },
+      "after": {
+        "time": "16:02",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the shutter fell",
+      "expected": "09:57",
+      "before": {
+        "time": "09:57",
+        "line": 2
+      },
+      "after": {
+        "time": "09:57",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the doors closed",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the concert began",
+      "expected": "19:03",
+      "before": {
+        "line": 2,
+        "time": "19:03"
+      },
+      "after": {
+        "line": 2,
+        "time": "19:03"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the vessel docked",
+      "expected": "14:56",
+      "before": {
+        "line": 1,
+        "time": "14:56"
+      },
+      "after": {
+        "line": 1,
+        "time": "14:56"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the fan stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the oven alarm rang",
+      "expected": "07:30",
+      "before": {
+        "line": 1,
+        "time": "07:30"
+      },
+      "after": {
+        "line": 1,
+        "time": "07:30"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the lights dimmed",
+      "expected": "20:59",
+      "before": {
+        "line": 1,
+        "time": "20:59"
+      },
+      "after": {
+        "line": 1,
+        "time": "20:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the reel started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the turbine stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the auction opened",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the siren sounded",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the relay began",
+      "expected": "13:58",
+      "before": {
+        "time": "13:58",
+        "line": 2
+      },
+      "after": {
+        "time": "13:58",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the crane halted",
+      "expected": "12:00",
+      "before": {
+        "time": "12:00",
+        "line": 2
+      },
+      "after": {
+        "time": "12:00",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the play ended",
+      "expected": "18:04",
+      "before": {
+        "line": 2,
+        "time": "18:04"
+      },
+      "after": {
+        "line": 2,
+        "time": "18:04"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the loading door shut",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the tram arrived",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the lamp went dark",
+      "expected": "19:59",
+      "before": {
+        "line": 2,
+        "time": "19:59"
+      },
+      "after": {
+        "line": 2,
+        "time": "19:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the chime sounded",
+      "expected": "08:02",
+      "before": {
+        "time": "08:02",
+        "line": 2
+      },
+      "after": {
+        "time": "08:02",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the lift started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the fountain started",
+      "expected": "17:00",
+      "before": {
+        "line": 1,
+        "time": "17:00"
+      },
+      "after": {
+        "line": 1,
+        "time": "17:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the mill closed",
+      "expected": "unknown",
+      "before": {
+        "line": 1,
+        "time": "15:06"
+      },
+      "after": {
+        "line": 1,
+        "time": "15:06"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the tap opened",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the truck arrived",
+      "expected": "08:01",
+      "before": {
+        "time": "08:01",
+        "line": 2
+      },
+      "after": {
+        "time": "08:01",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the count ended",
+      "expected": "10:00",
+      "before": {
+        "line": 1,
+        "time": "10:00"
+      },
+      "after": {
+        "line": 1,
+        "time": "10:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the motor stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gate latched",
+      "expected": "18:58",
+      "before": {
+        "line": 1,
+        "time": "18:58"
+      },
+      "after": {
+        "line": 1,
+        "time": "18:58"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the siren stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the hatch opened",
+      "expected": "15:57",
+      "before": {
+        "line": 3,
+        "time": "15:57"
+      },
+      "after": {
+        "line": 3,
+        "time": "15:57"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the cutter stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the cart arrived",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the winch stopped",
+      "expected": "09:58",
+      "before": {
+        "line": 1,
+        "time": "09:58"
+      },
+      "after": {
+        "line": 1,
+        "time": "09:58"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the ferry docked",
+      "expected": "12:03",
+      "before": {
+        "line": 2,
+        "time": "12:03"
+      },
+      "after": {
+        "line": 2,
+        "time": "12:03"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the panel closed",
+      "expected": "15:00",
+      "before": {
+        "line": 1,
+        "time": "15:00"
+      },
+      "after": {
+        "line": 1,
+        "time": "15:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the shutter opened",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the rack fell",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the choir began",
+      "expected": "17:59",
+      "before": {
+        "line": 1,
+        "time": "17:59"
+      },
+      "after": {
+        "line": 1,
+        "time": "17:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the report was filed",
+      "expected": "14:03",
+      "before": {
+        "line": 2,
+        "time": "14:03"
+      },
+      "after": {
+        "line": 2,
+        "time": "14:03"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gate opened",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the line stopped",
+      "expected": "16:58",
+      "before": {
+        "line": 1,
+        "time": "16:58"
+      },
+      "after": {
+        "line": 1,
+        "time": "16:58"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the water receded",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the form was submitted",
+      "expected": "09:01",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the sail dropped",
+      "expected": "16:02",
+      "before": {
+        "line": 2,
+        "time": "16:02"
+      },
+      "after": {
+        "line": 2,
+        "time": "16:02"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the siren stopped",
+      "expected": "09:29",
+      "before": {
+        "line": 1,
+        "time": "09:29"
+      },
+      "after": {
+        "line": 1,
+        "time": "09:29"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the hatch closed",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the record was uploaded",
+      "expected": "10:00",
+      "before": {
+        "line": 2,
+        "time": "10:00"
+      },
+      "after": {
+        "line": 2,
+        "time": "10:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the feeder started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the tram arrived",
+      "expected": "17:02",
+      "before": {
+        "line": 2,
+        "time": "17:02"
+      },
+      "after": {
+        "line": 2,
+        "time": "17:02"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the timer rang",
+      "expected": "13:59",
+      "before": {
+        "line": 1,
+        "time": "13:59"
+      },
+      "after": {
+        "line": 1,
+        "time": "13:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the shutter opened",
+      "expected": "10:59",
+      "before": {
+        "time": "10:59",
+        "line": 2
+      },
+      "after": {
+        "time": "10:59",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gong sounded",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gong sounded",
+      "expected": "09:32",
+      "before": {
+        "time": "09:32",
+        "line": 2
+      },
+      "after": {
+        "time": "09:32",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the wagon departed",
+      "expected": "unknown",
+      "before": {
+        "line": 1,
+        "time": "13:58"
+      },
+      "after": {
+        "line": 1,
+        "time": "13:58"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the wagon departed",
+      "expected": "14:01",
+      "before": {
+        "line": 3,
+        "time": "14:01"
+      },
+      "after": {
+        "line": 3,
+        "time": "14:01"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gong stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gong stopped",
+      "expected": "11:59",
+      "before": {
+        "time": "11:59",
+        "line": 3
+      },
+      "after": {
+        "time": "11:59",
+        "line": 3
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the turnstile unlocked",
+      "expected": "17:00",
+      "before": {
+        "line": 1,
+        "time": "17:00"
+      },
+      "after": {
+        "line": 1,
+        "time": "17:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the radio fell silent",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the damper shut",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the damper shut",
+      "expected": "14:59",
+      "before": {
+        "line": 1,
+        "time": "14:59"
+      },
+      "after": {
+        "line": 1,
+        "time": "14:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the scanner started",
+      "expected": "08:02",
+      "before": {
+        "line": 2,
+        "time": "08:02"
+      },
+      "after": {
+        "line": 2,
+        "time": "08:02"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the scanner started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the bridge closed",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the bridge closed",
+      "expected": "12:00",
+      "before": {
+        "line": 1,
+        "time": "12:00"
+      },
+      "after": {
+        "line": 1,
+        "time": "12:00"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the bell fell silent",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the bell fell silent",
+      "expected": "20:02",
+      "before": {
+        "line": 1,
+        "time": "20:02"
+      },
+      "after": {
+        "line": 1,
+        "time": "20:02"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the hoist stopped",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the hoist stopped",
+      "expected": "09:59",
+      "before": {
+        "line": 1,
+        "time": "09:59"
+      },
+      "after": {
+        "line": 1,
+        "time": "09:59"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the crane swung",
+      "expected": "12:57",
+      "before": {
+        "time": "12:57",
+        "line": 2
+      },
+      "after": {
+        "time": "12:57",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the wheel stopped",
+      "expected": "18:03",
+      "before": {
+        "time": "18:03",
+        "line": 2
+      },
+      "after": {
+        "time": "18:03",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the buzzer sounded",
+      "expected": "11:00",
+      "before": {
+        "time": "11:00",
+        "line": 2
+      },
+      "after": {
+        "time": "11:00",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the tram left",
+      "expected": "10:02",
+      "before": {
+        "line": 1,
+        "time": "10:02"
+      },
+      "after": {
+        "line": 1,
+        "time": "10:02"
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the valve opened",
+      "expected": "07:57",
+      "before": {
+        "line": 1,
+        "time": "07:57"
+      },
+      "after": {
+        "line": 1,
+        "time": "07:57"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the hatch closed",
+      "expected": "14:01",
+      "before": {
+        "line": 1,
+        "time": "14:01"
+      },
+      "after": {
+        "line": 1,
+        "time": "14:01"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the relay stopped",
+      "expected": "09:00",
+      "before": {
+        "line": 2,
+        "time": "09:00"
+      },
+      "after": {
+        "time": "09:03"
+      },
+      "rerun": true,
+      "checks": {
+        "order": "event_first",
+        "line": 2
+      }
+    },
+    {
+      "event": "the cart moved",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the beacon lit",
+      "expected": "06:01",
+      "before": {
+        "time": "06:01",
+        "line": 2
+      },
+      "after": {
+        "time": "06:01",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the motor started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the drum stopped",
+      "expected": "18:57",
+      "before": {
+        "time": "18:57",
+        "line": 2
+      },
+      "after": {
+        "time": "18:57",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the gate latched",
+      "expected": "07:01",
+      "before": {
+        "time": "07:01",
+        "line": 2
+      },
+      "after": {
+        "time": "07:01",
+        "line": 2
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the whistle sounded",
+      "expected": "15:00",
+      "before": {
+        "time": "15:00",
+        "line": 1
+      },
+      "after": {
+        "time": "15:00",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the rotor stopped",
+      "expected": "15:59",
+      "before": {
+        "line": 1,
+        "time": "16:04"
+      },
+      "after": {
+        "line": 1,
+        "time": "16:04"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the beam moved",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": false,
+      "checks": null
+    },
+    {
+      "event": "the bell rang",
+      "expected": "09:30",
+      "before": {
+        "time": "09:30",
+        "line": 1
+      },
+      "after": {
+        "time": "09:30",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the bell sounded",
+      "expected": "09:03",
+      "before": {
+        "time": "09:03",
+        "line": 1
+      },
+      "after": {
+        "time": "09:03",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the bell sounded",
+      "expected": "08:57",
+      "before": {
+        "time": "08:57",
+        "line": 1
+      },
+      "after": {
+        "time": "08:57",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the valve opened",
+      "expected": "13:57",
+      "before": {
+        "time": "13:57",
+        "line": 1
+      },
+      "after": {
+        "time": "13:57",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the valve opened",
+      "expected": "14:01",
+      "before": {
+        "time": "14:01",
+        "line": 1
+      },
+      "after": {
+        "time": "14:01",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the wheel stopped",
+      "expected": "12:00",
+      "before": {
+        "time": "12:00",
+        "line": 1
+      },
+      "after": {
+        "time": "12:00",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the wheel stopped",
+      "expected": "11:58",
+      "before": {
+        "time": "11:58",
+        "line": 1
+      },
+      "after": {
+        "time": "11:58",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the panel closed",
+      "expected": "unknown",
+      "before": {
+        "time": "unknown",
+        "line": 0
+      },
+      "after": {
+        "time": "unknown",
+        "line": 0
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the tram left",
+      "expected": "10:02",
+      "before": {
+        "line": 1,
+        "time": "10:02"
+      },
+      "after": {
+        "time": "unknown"
+      },
+      "rerun": true,
+      "checks": {
+        "order": "event_first",
+        "line": 1
+      }
+    },
+    {
+      "event": "the alarm sounded",
+      "expected": "17:59",
+      "before": {
+        "time": "17:59",
+        "line": 1
+      },
+      "after": {
+        "time": "17:59",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the alarm sounded",
+      "expected": "18:04",
+      "before": {
+        "time": "18:04",
+        "line": 1
+      },
+      "after": {
+        "time": "18:04",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the gate closed",
+      "expected": "08:02",
+      "before": {
+        "time": "08:02",
+        "line": 1
+      },
+      "after": {
+        "time": "08:02",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the gate closed",
+      "expected": "07:58",
+      "before": {
+        "time": "07:58",
+        "line": 1
+      },
+      "after": {
+        "time": "07:58",
+        "line": 1
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the drum stopped",
+      "expected": "unknown",
+      "before": {
+        "time": "unknown",
+        "line": 0
+      },
+      "after": {
+        "time": "unknown",
+        "line": 0
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the cart arrived",
+      "expected": "10:59",
+      "before": {
+        "line": 1,
+        "time": "10:59"
+      },
+      "after": {
+        "time": "unknown"
+      },
+      "rerun": true,
+      "checks": {
+        "order": "event_first",
+        "line": 1
+      }
+    },
+    {
+      "event": "the switch tripped",
+      "expected": "09:02",
+      "before": {
+        "time": "09:02",
+        "line": 2
+      },
+      "after": {
+        "time": "09:02",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the switch tripped",
+      "expected": "08:57",
+      "before": {
+        "time": "08:57",
+        "line": 2
+      },
+      "after": {
+        "time": "08:57",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the barrier rose",
+      "expected": "13:58",
+      "before": {
+        "time": "13:58",
+        "line": 2
+      },
+      "after": {
+        "time": "13:58",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the barrier rose",
+      "expected": "14:02",
+      "before": {
+        "time": "14:02",
+        "line": 2
+      },
+      "after": {
+        "time": "14:02",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the motor halted",
+      "expected": "12:00",
+      "before": {
+        "time": "12:00",
+        "line": 2
+      },
+      "after": {
+        "time": "12:00",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the motor halted",
+      "expected": "11:57",
+      "before": {
+        "time": "11:57",
+        "line": 2
+      },
+      "after": {
+        "time": "11:57",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the siren sounded",
+      "expected": "unknown",
+      "before": {
+        "time": "unknown",
+        "line": 0
+      },
+      "after": {
+        "time": "unknown",
+        "line": 0
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the gate latched",
+      "expected": "18:01",
+      "before": {
+        "line": 1,
+        "time": "18:01"
+      },
+      "after": {
+        "line": 1,
+        "time": "18:01"
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the hoist stopped",
+      "expected": "08:02",
+      "before": {
+        "time": "08:02",
+        "line": 2
+      },
+      "after": {
+        "time": "08:02",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the hoist stopped",
+      "expected": "07:57",
+      "before": {
+        "time": "07:57",
+        "line": 2
+      },
+      "after": {
+        "time": "07:57",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the chime sounded",
+      "expected": "10:59",
+      "before": {
+        "time": "10:59",
+        "line": 2
+      },
+      "after": {
+        "time": "10:59",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the chime sounded",
+      "expected": "11:02",
+      "before": {
+        "time": "11:02",
+        "line": 2
+      },
+      "after": {
+        "time": "11:02",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the line started",
+      "expected": "unknown",
+      "before": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "after": {
+        "line": 0,
+        "time": "unknown"
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the ferry docked",
+      "expected": "17:01",
+      "before": {
+        "line": 1,
+        "time": "17:01"
+      },
+      "after": {
+        "time": "unknown"
+      },
+      "rerun": true,
+      "checks": {
+        "order": "event_first",
+        "line": 1
+      }
+    },
+    {
+      "event": "the press halted",
+      "expected": "14:01",
+      "before": {
+        "time": "14:01",
+        "line": 2
+      },
+      "after": {
+        "time": "14:01",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the press halted",
+      "expected": "13:57",
+      "before": {
+        "time": "13:57",
+        "line": 2
+      },
+      "after": {
+        "time": "13:57",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the press halted",
+      "expected": "unknown",
+      "before": {
+        "time": "unknown",
+        "line": 0
+      },
+      "after": {
+        "time": "unknown",
+        "line": 0
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the rotor started",
+      "expected": "15:59",
+      "before": {
+        "time": "15:59",
+        "line": 2
+      },
+      "after": {
+        "time": "15:59",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    },
+    {
+      "event": "the rotor started",
+      "expected": "16:02",
+      "before": {
+        "time": "16:02",
+        "line": 2
+      },
+      "after": {
+        "time": "16:02",
+        "line": 2
+      },
+      "rerun": true,
+      "checks": null
+    }
+  ]
+}

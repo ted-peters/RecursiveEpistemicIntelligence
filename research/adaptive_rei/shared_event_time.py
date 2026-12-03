@@ -5,6 +5,7 @@ import re
 
 from adaptive_rei_benchmark import predict
 from clock_calibration import calibrated_minute
+from clock_candidates import clock_candidates
 
 CLOCK = re.compile(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]")
 PROMPT = """Recover the actual time of the specified event on the day described.
@@ -81,7 +82,7 @@ def explicit_rivalry(lines, event, boundary):
 
 
 def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False,
-                    compare_observations=False, calibrate=False, repair_order=False, read_note=False):
+                    compare_observations=False, calibrate=False, repair_order=False, read_note=False, test_candidates=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
@@ -90,6 +91,7 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     context = f"Event: {event}\n{numbered}"
     trace = {}
     assessment_tokens = 0
+    read_note = read_note or test_candidates
     repair_order = repair_order or read_note
     calibrate = calibrate or repair_order
     compare_observations = compare_observations or calibrate
@@ -100,7 +102,8 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
             return dict(evidence_status="conflict", rivalry=rival, finding={"line": 0, "time": "unknown"},
                         answers=["uncertain", "uncertain"], tokens=0)
     if assess_evidence or timestamp_roles:
-        assessment, assessment_tokens = predict(url, model, STATUS_PROMPT, context, output_format=STATUS_SCHEMA)
+        assessment, cost = predict(url, model, STATUS_PROMPT, context, output_format=STATUS_SCHEMA)
+        assessment_tokens += cost
         trace["assessment"] = assessment
         status = assessment.get("status")
         # Distinct clock readings can be rival accounts or a valid correction.
@@ -134,6 +137,15 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     if calibrate:
         correction, extra = calibrated_minute(url, model, context, lines, minutes, repair_order=repair_order, event=event, read_note=read_note)
         assessment_tokens += extra
+    if test_candidates and not (correction and correction.get("condition")):
+        # A separately stated dispatch cutoff is not an event-clock reading.
+        observed = re.sub(r"\bcutoff[^.!?\n]{0,40}?\b(?:was|is|at) " + re.escape(boundary)
+                          + r"(?=[.!?]|$)", "cutoff", passage, flags=re.I)
+        readings, _ = observation_minutes(event, observed)
+        checked, cost = clock_candidates(url, model, context, lines, readings, boundary)
+        assessment_tokens += cost
+        if checked is not None:
+            return dict(checked, tokens=assessment_tokens, evidence_status=trace.get("evidence_status"))
     if correction:
         trace["calibration"] = correction
         finding = {"time": correction["time"], "line": correction["line"]}
@@ -168,6 +180,7 @@ if __name__ == "__main__":
     parser.add_argument("--calibrate", action="store_true", help="Calculate explicit same-day clock corrections")
     parser.add_argument("--repair-order", action="store_true", help="Assess which calibration applied at the event")
     parser.add_argument("--read-note", action="store_true", help="Read separately described repair chronology")
+    parser.add_argument("--test-candidates", action="store_true", help="Test repaired and unrepaired clock hypotheses")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))

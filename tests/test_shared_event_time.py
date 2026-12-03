@@ -183,3 +183,16 @@ class SharedEventTimeTests(unittest.TestCase):
                 self.assertIsNone(note_order(base + [note.replace("press clock", "pump clock")],
                                              2, "14:01", "the press halted"))
                 self.assertIsNone(note_order(base + [note], 2, "14:01", "the press started"))
+
+    def test_candidate_times_require_cited_exclusion(self):
+        text = "The clock read 09:03 at the bell. It was six minutes fast until the repair. Then the mechanic put it right."
+        for order, line, want in (("either", 0, "unknown"), ("event_first", 3, "08:57"),
+                                  ("repair_first", 3, "09:03"), ("bad", 1, "unknown"),
+                                  ("event_first", 8, "unknown")):
+            with self.subTest(order=order, line=line), patch("shared_event_time.predict", return_value=({"status":"supported"}, 7)), patch(
+                    "clock_candidates.predict", side_effect=[({"clock": "fast"}, 4),
+                                                             ({"order": order, "line": line}, 5)]):
+                result = read_event_time("", "", "the bell rang", "09:00", text, test_candidates=True)
+                self.assertEqual(result["finding"]["time"], want)
+                self.assertEqual(result["candidates"], {"repaired": "09:03", "unrepaired": "08:57"})
+                self.assertEqual(result["tokens"], 16)
