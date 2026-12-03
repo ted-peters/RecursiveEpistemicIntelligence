@@ -118,3 +118,26 @@ class SharedEventTimeTests(unittest.TestCase):
                       ["One sensor timed a bell at 11:59 and a siren at 12:03.", parity],
                       ["Two observers timed the gong at 11:58 and 11:59.", parity]):
             self.assertIsNone(explicit_rivalry(lines, "the gong sounded", "12:00"))
+
+    def test_calibration_uses_signed_minutes_and_keeps_offset_citation(self):
+        with patch("shared_event_time.predict", return_value=({"status": "supported"}, 7)), \
+             patch("clock_calibration.predict", return_value=({"reading": "09:29"}, 8)):
+            result = read_event_time("", "", "the gong rang", "09:32",
+                                     "The clock showed 09:29 when the gong rang. Its clock was three minutes slow.",
+                                     calibrate=True)
+        self.assertEqual(result["finding"], {"time": "09:32", "line": 2})
+        self.assertEqual(result["answers"], ["no", "yes"])
+        self.assertEqual(result["tokens"], 15)
+
+    def test_calibration_defers_on_incompatible_or_ambiguous_readings(self):
+        from clock_calibration import calibrated_minute
+        for sentence, readings in (
+                ("The clock was five minutes slow.", {"23:59"}),
+                ("The clock was five minutes slow.", {"09:29", "09:35"}),
+                ("The clock was twenty-five minutes slow.", {"09:29"}),
+                ("The clock was 1.5 minutes slow.", {"09:29"}),
+                ("Before repair the clock was five minutes slow.", {"09:29"}),
+                ("The clock was five minutes fast. Its clock was seven minutes slow.", {"09:29"})):
+            with self.subTest(sentence=sentence, readings=readings), patch("clock_calibration.predict",
+                    return_value=({"reading": min(readings)}, 7)):
+                self.assertIsNone(calibrated_minute("", "", "", [sentence], readings)[0])

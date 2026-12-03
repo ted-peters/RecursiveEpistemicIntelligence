@@ -4,6 +4,7 @@ import json
 import re
 
 from adaptive_rei_benchmark import predict
+from clock_calibration import calibrated_minute
 
 CLOCK = re.compile(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]")
 PROMPT = """Recover the actual time of the specified event on the day described.
@@ -80,7 +81,7 @@ def explicit_rivalry(lines, event, boundary):
 
 
 def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False,
-                    compare_observations=False):
+                    compare_observations=False, calibrate=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
@@ -89,6 +90,7 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     context = f"Event: {event}\n{numbered}"
     trace = {}
     assessment_tokens = 0
+    compare_observations = compare_observations or calibrate
     timestamp_roles = timestamp_roles or compare_observations
     if compare_observations:
         rival = explicit_rivalry(lines, event, boundary)
@@ -126,8 +128,16 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
         if status != "supported":
             return dict(**trace, tokens=assessment_tokens, finding=None, answers=[None, None],
                         error="Invalid timing evidence status")
-    finding, tokens = predict(url, model, PROMPT, context,
-                              output_format=SCHEMA)
+    correction = None
+    if calibrate:
+        correction, extra = calibrated_minute(url, model, context, lines, minutes)
+        assessment_tokens += extra
+    if correction:
+        trace["calibration"] = correction
+        finding = {"time": correction["time"], "line": correction["line"]}
+        tokens = 0
+    else:
+        finding, tokens = predict(url, model, PROMPT, context, output_format=SCHEMA)
     moment = finding.get("time")
     line = finding.get("line")
     result = dict(finding=finding, tokens=tokens + assessment_tokens, **trace)
@@ -153,6 +163,7 @@ if __name__ == "__main__":
     parser.add_argument("--assess-evidence", action="store_true")
     parser.add_argument("--timestamp-roles", action="store_true", help="Assess evidence and identify explicit filing times")
     parser.add_argument("--compare-observations", action="store_true", help="Recognize explicit unresolved rival observations")
+    parser.add_argument("--calibrate", action="store_true", help="Calculate explicit same-day clock corrections")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))
