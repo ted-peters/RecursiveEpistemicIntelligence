@@ -1,0 +1,6 @@
+[
+ ["tote","at noon","At noon a clerk saw a badge clipped to the outside of the tote. Its zipper was shut and the clerk could not see the interior.","unknown",0],
+ ["vase","at opening","When the exhibit opened the curator inspected the inside of the vase, confirming that it contained nothing. A visitor later dropped a ticket into it.","empty",1],
+ ["breadbox","at dawn","At dawn the baker opened the breadbox and pulled a loaf out of it. A packing list from last week described it as empty.","occupied",1],
+ ["safe","at closing","A guard claimed that he opened the safe at closing and saw nothing inside. He corrected his report after checking the serial number: he had opened another safe. The requested safe was never opened.","unknown",0]
+]
