@@ -99,7 +99,38 @@ Keep direction separate from usability. Discount a mistaken or stale inspection,
 if reported last. An observation about another item cannot establish this item's state."""
 
 
-def decide(url, model, text, *, normalize_presence=False, inspect_direction=False, recover_links=True):
+CORRECTION_SCOPE = """
+Before setting usable, connect each stated mistake to the person, record or observation
+that made it. A report about another object discredits that report and any copies of it.
+For each independent observation, check separately whether it concerns the requested
+object and time and whether the passage gives a reason to doubt that observation.
+A negative answer can be fully supported. Agreement or disagreement with a later report
+does not by itself tell you whether an observation is usable."""
+
+
+def review_observation(url, model, question, lines, sources):
+    candidates = [(i, node) for i, node in enumerate(sources)
+                  if node["kind"] == "original" and node["direction"] != "unknown"]
+    if len(candidates) != 1:
+        return None
+    i, node = candidates[0]
+    if node["usable"] or not re.search(r"\b(?:inspected|saw|opened|examined|tested|held|observed|checked)\b",
+                                      lines[node["line"] - 1], re.I):
+        return None
+    schema = {"type": "object", "properties": {"finding": {"type": "string",
+              "enum": ["yes", "no", "inconclusive"]}}, "required": ["finding"]}
+    prompt = ("Assess only the identified observation. Does the observer personally establish yes or no "
+              "to the question about that object at that time? Read the rest to see whether that observer "
+              "was mistaken. Return inconclusive for a wrong object, unreliable basis, unstated result, "
+              "or unresolved competing evidence.")
+    context = question + "?\n" + "\n".join(lines) + "\nIdentified observation: " + lines[node["line"] - 1]
+    result, tokens = predict(url, model, prompt, context, output_format=schema)
+    return dict(node=i+1, finding=result.get("finding"), restored=result.get("finding") == node["direction"],
+                tokens=tokens)
+
+
+def decide(url, model, text, *, normalize_presence=False, inspect_direction=False, recover_links=True,
+           scope_corrections=False, review_discarded=False):
     question, sep, passage = text.partition("?")
     if not sep or not passage.strip():
         raise ValueError("Supply a question and passage")
@@ -118,6 +149,8 @@ def decide(url, model, text, *, normalize_presence=False, inspect_direction=Fals
     prompt = PROMPT
     if inspect_direction and INSPECTION_QUESTION.fullmatch(reader_question.strip()):
         prompt += INSPECTION_PROMPT
+    if scope_corrections:
+        prompt += CORRECTION_SCOPE
     graph, tokens = predict(url, model, prompt, reader_question + "?\n" + numbered,
                             max_tokens=768, output_format=schema)
     try:
@@ -132,6 +165,15 @@ def decide(url, model, text, *, normalize_presence=False, inspect_direction=Fals
             verdict = dict(**resolve(linked, lines, recover_links=recover_links), linked_sources=linked, origin_changes=changes)
         if match:
             verdict.update(reader_question=reader_question + "?", question_sources=linked)
+        if review_discarded and verdict["answer"] == "uncertain":
+            review = review_observation(url, model, question, lines, linked)
+            if review:
+                tokens += review["tokens"]
+                if review["restored"]:
+                    reviewed = [dict(node) for node in linked]
+                    reviewed[review["node"] - 1]["usable"] = True
+                    verdict.update(resolve(reviewed, lines, recover_links=recover_links), reviewed_sources=reviewed)
+                verdict["observation_review"] = review
     except (KeyError, TypeError, ValueError) as error:
         verdict = dict(answer=None, error=str(error))
     return dict(**verdict, graph=graph, lines=lines, tokens=tokens)

@@ -1,0 +1,6 @@
+[
+ ["Was the pouch empty at noon?", "The clerk inspected the pouch at noon and found it empty. The clerk then checked its serial number and discovered it belonged to another customer. Nobody checked the requested pouch.", "uncertain"],
+ ["Was the east cabinet open at dawn?", "The caretaker saw an open cabinet at dawn. She later confirmed she was in the west room and could only see the west cabinet. The east cabinet was never examined.", "uncertain"],
+ ["Was the tank full at opening?", "At opening the inspector checked the tank and found it full. A contrary email reported an empty tank. Its author had checked a different building.", "yes"],
+ ["Was the tin empty at noon?", "At noon the clerk opened the tin and saw three marbles. Later the inventory listed the tin as empty. The inventory clerk acknowledged using a count from the previous week.", "no"]
+]
