@@ -27,7 +27,31 @@ STATUS_SCHEMA = {"type": "object", "properties": {
     "required": ["status"], "additionalProperties": False}
 
 
-def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False):
+MINUTE = re.compile(r"(?<!\d)(?:[01]?\d|2[0-3]):[0-5]\d(?!\d)")
+DOCUMENT = r"(?:ticket|report|log|form|notice|scan|memo|paperwork|record|entry)"
+FILING = r"(?:filed|uploaded|submitted|emailed|transmitted)"
+# Match the action next to this particular clock reading, including in a mixed sentence.
+FILING_PREFIX = re.compile(
+    rf"\b(?:{DOCUMENT} (?:was |had been )?{FILING}|{FILING} (?:the |a |her |his |its )?"
+    rf"(?:[a-z]+ )?{DOCUMENT}) at\s*$", re.I)
+FILING_EVENT = re.compile(r"\b(?:filing|upload|submission|transmission|email|file|submit|transmit|"
+                          r"filed|uploaded|submitted|emailed|transmitted)\b", re.I)
+
+
+def observation_minutes(event, passage):
+    observations = set()
+    filings = []
+    for match in MINUTE.finditer(passage):
+        minute = match[0].zfill(5)
+        prefix = FILING_PREFIX.search(passage[:match.start()])
+        if prefix and not FILING_EVENT.search(event):
+            filings.append(dict(time=minute, phrase=passage[prefix.start():match.end()]))
+        else:
+            observations.add(minute)
+    return observations, filings
+
+
+def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False, timestamp_roles=False):
     boundary = "12:00" if cutoff.strip().lower() == "noon" else cutoff.strip()
     if not CLOCK.fullmatch(boundary) or not event.strip() or not passage.strip():
         raise ValueError("Supply an event, passage and cutoff in HH:MM or noon")
@@ -36,12 +60,15 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     context = f"Event: {event}\n{numbered}"
     trace = {}
     assessment_tokens = 0
-    if assess_evidence:
+    if assess_evidence or timestamp_roles:
         assessment, assessment_tokens = predict(url, model, STATUS_PROMPT, context, output_format=STATUS_SCHEMA)
         trace["assessment"] = assessment
         status = assessment.get("status")
         # Distinct clock readings can be rival accounts or a valid correction.
         minutes = set(re.findall(r"(?<!\d)(?:[01]?\d|2[0-3]):[0-5]\d(?!\d)", passage))
+        if timestamp_roles:
+            minutes, filings = observation_minutes(event, passage)
+            trace["filing_times"] = filings
         if status == "supported" and len(minutes) >= 2:
             prompt = ("Do the competing times describe the SAME requested event with no way to choose? "
                       "Return unresolved if rival observations of that event remain equally credible. "
@@ -69,6 +96,13 @@ def read_event_time(url, model, event, cutoff, passage, *, assess_evidence=False
     moment = finding.get("time")
     line = finding.get("line")
     result = dict(finding=finding, tokens=tokens + assessment_tokens, **trace)
+    if (timestamp_roles and type(line) is int and line > len(lines) and isinstance(moment, str)
+            and CLOCK.fullmatch(moment) and line == int(moment.replace(":", ""))):
+        # The citation field repeated the clock digits. Require one unambiguous event-time sentence.
+        eligible = [i for i, sentence in enumerate(lines, 1) if moment in observation_minutes(event, sentence)[0]]
+        if len(eligible) == 1 and minutes == {moment}:
+            line = eligible[0]
+            result.update(raw_finding=finding, finding=dict(finding, line=line))
     if moment == "unknown" and type(line) is int and line == 0:
         return dict(**result, answers=["uncertain", "uncertain"])
     if not isinstance(moment, str) or not CLOCK.fullmatch(moment) or type(line) is not int or not 1 <= line <= len(lines):
@@ -82,6 +116,7 @@ if __name__ == "__main__":
     for field in ("event", "cutoff", "passage"):
         parser.add_argument("--" + field, required=True)
     parser.add_argument("--assess-evidence", action="store_true")
+    parser.add_argument("--timestamp-roles", action="store_true", help="Assess evidence and identify explicit filing times")
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--url", default="http://127.0.0.1:11434")
     print(json.dumps(read_event_time(**vars(parser.parse_args())), indent=2))

@@ -57,3 +57,45 @@ class SharedEventTimeTests(unittest.TestCase):
             self.assertEqual(result["answers"], ["uncertain", "uncertain"])
             self.assertEqual(result["tokens"], 16)
             self.assertEqual(calls.call_count, 2)
+
+    def test_later_filing_does_not_compete_with_observed_stop(self):
+        with patch("shared_event_time.predict", side_effect=[
+                ({"status": "supported"}, 7), ({"time": "14:30", "line": 1}, 8)]) as calls:
+            result = read_event_time("", "", "the press stopped", "14:30",
+                                     "The press stopped at 14:30. The ticket was filed at 14:47.",
+                                     timestamp_roles=True)
+            self.assertEqual(result["answers"], ["no", "yes"])
+            self.assertEqual(result["filing_times"][0]["time"], "14:47")
+            self.assertEqual(calls.call_count, 2)
+
+    def test_separate_mentions_of_same_minute_keep_the_observation(self):
+        with patch("shared_event_time.predict", side_effect=[
+                ({"status": "supported"}, 7), ({"comparison": "unresolved"}, 8)]):
+            result = read_event_time("", "", "the lift stopped", "noon",
+                                     "Witnesses gave 11:58 and 12:04. The report was filed at 12:04.",
+                                     timestamp_roles=True)
+            self.assertEqual(result["evidence_status"], "conflict")
+
+    def test_filing_can_be_requested_event(self):
+        with patch("shared_event_time.predict", side_effect=[
+                ({"status": "supported"}, 7), ({"comparison": "distinguishable"}, 8),
+                ({"time": "12:02", "line": 2}, 8)]):
+            result = read_event_time("", "", "the form was submitted", "noon",
+                                     "A draft was saved at 11:55. The form was submitted at 12:02.",
+                                     timestamp_roles=True)
+            self.assertEqual(result["filing_times"], [])
+            self.assertEqual(result["finding"]["time"], "12:02")
+
+    def test_clock_digits_in_citation_require_one_matching_event_line(self):
+        for passage, repaired in (
+                ("The line stopped at 16:58. The log was filed at 17:07.", True),
+                ("The log was filed at 16:58. Nothing else was timed.", False),
+                ("The line stopped at 16:58. A note also said 16:58.", False)):
+            with self.subTest(passage=passage), patch("shared_event_time.predict", side_effect=[
+                    ({"status": "supported"}, 7), ({"time": "16:58", "line": 1658}, 8)]):
+                result = read_event_time("", "", "the line stopped", "17:00", passage, timestamp_roles=True)
+                if repaired:
+                    self.assertEqual(result["finding"]["line"], 1)
+                    self.assertEqual(result["raw_finding"]["line"], 1658)
+                else:
+                    self.assertIn("error", result)
