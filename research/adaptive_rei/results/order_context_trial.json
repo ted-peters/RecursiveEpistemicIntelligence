@@ -1,0 +1,222 @@
+{
+  "model": "qwen3:4b-instruct",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "rows": [
+    {
+      "group": "awning",
+      "expected": "event_first",
+      "sentence": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 77,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 104,
+        "correct": true
+      }
+    },
+    {
+      "group": "awning",
+      "expected": "repair_first",
+      "sentence": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 75,
+        "correct": false
+      },
+      "passage": {
+        "reply": {
+          "first": "repair_first"
+        },
+        "tokens": 105,
+        "correct": true
+      }
+    },
+    {
+      "group": "awning",
+      "expected": "unknown",
+      "sentence": {
+        "reply": {
+          "first": "unknown"
+        },
+        "tokens": 67,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 96,
+        "correct": false
+      }
+    },
+    {
+      "group": "relay",
+      "expected": "event_first",
+      "sentence": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 79,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "repair_first"
+        },
+        "tokens": 105,
+        "correct": false
+      }
+    },
+    {
+      "group": "relay",
+      "expected": "repair_first",
+      "sentence": {
+        "reply": {
+          "first": "repair_first"
+        },
+        "tokens": 76,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "repair_first"
+        },
+        "tokens": 104,
+        "correct": true
+      }
+    },
+    {
+      "group": "relay",
+      "expected": "unknown",
+      "sentence": {
+        "reply": {
+          "first": "unknown"
+        },
+        "tokens": 66,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 93,
+        "correct": false
+      }
+    },
+    {
+      "group": "banner",
+      "expected": "event_first",
+      "sentence": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 80,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 104,
+        "correct": true
+      }
+    },
+    {
+      "group": "banner",
+      "expected": "repair_first",
+      "sentence": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 80,
+        "correct": false
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 104,
+        "correct": false
+      }
+    },
+    {
+      "group": "banner",
+      "expected": "unknown",
+      "sentence": {
+        "reply": {
+          "first": "unknown"
+        },
+        "tokens": 66,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 90,
+        "correct": false
+      }
+    },
+    {
+      "group": "crate",
+      "expected": "event_first",
+      "sentence": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 78,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 101,
+        "correct": true
+      }
+    },
+    {
+      "group": "crate",
+      "expected": "repair_first",
+      "sentence": {
+        "reply": {
+          "first": "repair_first"
+        },
+        "tokens": 78,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 102,
+        "correct": false
+      }
+    },
+    {
+      "group": "crate",
+      "expected": "unknown",
+      "sentence": {
+        "reply": {
+          "first": "unknown"
+        },
+        "tokens": 66,
+        "correct": true
+      },
+      "passage": {
+        "reply": {
+          "first": "event_first"
+        },
+        "tokens": 89,
+        "correct": false
+      }
+    }
+  ]
+}
