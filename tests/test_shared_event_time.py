@@ -196,3 +196,27 @@ class SharedEventTimeTests(unittest.TestCase):
                 self.assertEqual(result["finding"]["time"], want)
                 self.assertEqual(result["candidates"], {"repaired": "09:03", "unrepaired": "08:57"})
                 self.assertEqual(result["tokens"], 16)
+
+    def test_action_order_needs_a_quote_and_explanation(self):
+        text = "The clock read 09:03. It was six minutes fast until repair. The bell released the repair crew."
+        for quote, link, expected in (("The bell released the repair crew.", "They could start work only afterward.", "08:57"),
+                                      ("An invented quote.", "They needed permission.", "unknown"),
+                                      ("The bell released the repair crew.", "", "unknown")):
+            with self.subTest(quote=quote, link=link), patch("shared_event_time.predict",
+                    return_value=({"status":"supported"}, 7)), patch("clock_candidates.predict", side_effect=[
+                    ({"clock":"fast"}, 4), ({"order":"event_first","quote":quote,"link":link}, 9)]):
+                result = read_event_time("", "", "the bell rang", "09:00", text, action_order=True)
+                self.assertEqual(result["finding"]["time"], expected)
+                self.assertEqual(result["tokens"], 20)
+
+    def test_stated_lead_and_lag_have_opposite_signs(self):
+        from clock_candidates import clock_candidates
+        for noun, expected in (("lead", "09:06"), ("lag", "09:22")):
+            lines = ["The dial showed 09:14.", f"The mechanic corrected its eight-minute {noun}."]
+            check = {"quote": "The dial showed 09:14.", "link": "event_first", "order": "event_first"}
+            with self.subTest(noun=noun), patch("clock_candidates.predict", return_value=(check, 7)) as calls:
+                result, cost = clock_candidates("", "", " ".join(lines), lines, {"09:14"}, "09:10", action_order=True)
+                calls.assert_called_once()
+                self.assertEqual(cost, 7)
+                self.assertEqual(result["candidates"]["unrepaired"], expected)
+                self.assertEqual(result["finding"]["time"], "unknown")
