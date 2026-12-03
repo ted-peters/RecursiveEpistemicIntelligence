@@ -1,0 +1,738 @@
+{
+  "summary": {
+    "citations": [
+      5,
+      0
+    ],
+    "review": [
+      0,
+      4
+    ],
+    "selected": "citations",
+    "selected_scores": [
+      5,
+      0
+    ],
+    "passed": false
+  },
+  "rows": [
+    {
+      "group": "loom",
+      "key": "09:57",
+      "citations": "09:57",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "10:04",
+          "unrepaired": "09:57"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The mill clock had a seven-minute lead until Ada corrected it that day.",
+            "The clock read 10:04 when the loom stopped.",
+            "The stopped loom released the crank Ada needed for the clock repair."
+          ]
+        },
+        "remaining": [
+          "09:57"
+        ],
+        "direction": "fast",
+        "tokens": 337,
+        "finding": {
+          "time": "09:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 344,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The clock read 10:04 when the loom stopped. The stopped loom released the crank Ada needed for the clock repair.",
+              "possible": false
+            },
+            "excluded": true
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "The clock read 10:04 when the loom stopped. The stopped loom released the crank Ada needed for the clock repair.",
+              "possible": false
+            },
+            "excluded": true
+          }
+        ]
+      }
+    },
+    {
+      "group": "loom",
+      "key": "10:04",
+      "citations": "09:57",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "10:04",
+          "unrepaired": "09:57"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The clock read 10:04 when the loom stopped.",
+            "Ada returned the repaired clock's cover to the loom operator, who used it to trip the stop switch."
+          ]
+        },
+        "remaining": [
+          "09:57"
+        ],
+        "direction": "fast",
+        "tokens": 350,
+        "finding": {
+          "time": "09:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 302,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "loom",
+      "key": "unknown",
+      "citations": "09:57",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "10:04",
+          "unrepaired": "09:57"
+        },
+        "checks": {
+          "evidence": [
+            2,
+            1,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The clock read 10:04 when the loom stopped.",
+            "The mill clock had a seven-minute lead until Ada corrected it that day.",
+            "The operator and Ada each signed a separate page at the end of the shift."
+          ]
+        },
+        "remaining": [
+          "09:57"
+        ],
+        "direction": "fast",
+        "tokens": 341,
+        "finding": {
+          "time": "09:57"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 290,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "raft",
+      "key": "11:06",
+      "citations": "11:06",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "10:57",
+          "unrepaired": "11:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The landing clock had a nine-minute lag until it was repaired.",
+            "It displayed 10:57 as the raft launched.",
+            "The mechanic arrived aboard that raft at the downstream landing and then walked back to fix the clock."
+          ]
+        },
+        "remaining": [
+          "11:06"
+        ],
+        "direction": "slow",
+        "tokens": 338,
+        "finding": {
+          "time": "11:06"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 378,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "The landing clock had a nine-minute lag until it was repaired. It displayed 10:57 as the raft launched. The mechanic arrived aboard that raft at the downstream landing and then walked back to fix the clock.",
+              "possible": false
+            },
+            "excluded": true
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "The landing clock had a nine-minute lag until it was repaired. It displayed 10:57 as the raft launched. The mechanic arrived aboard that raft at the downstream landing and then walked back to fix the clock.",
+              "possible": false
+            },
+            "excluded": true
+          }
+        ]
+      }
+    },
+    {
+      "group": "raft",
+      "key": "10:57",
+      "citations": "11:06",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "10:57",
+          "unrepaired": "11:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The landing clock had a nine-minute lag until it was repaired.",
+            "It displayed 10:57 as the raft launched.",
+            "The mechanic set the clock right and passed the launch key to the pilot."
+          ]
+        },
+        "remaining": [
+          "11:06"
+        ],
+        "direction": "slow",
+        "tokens": 330,
+        "finding": {
+          "time": "11:06"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 280,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "raft",
+      "key": "unknown",
+      "citations": "11:06",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "10:57",
+          "unrepaired": "11:06"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The landing clock had a nine-minute lag until it was repaired.",
+            "It displayed 10:57 as the raft launched.",
+            "Both jobs appear on the same payroll sheet, which lists staff alphabetically."
+          ]
+        },
+        "remaining": [
+          "11:06"
+        ],
+        "direction": "slow",
+        "tokens": 330,
+        "finding": {
+          "time": "11:06"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 280,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "kiln",
+      "key": "14:56",
+      "citations": "14:56",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "15:02",
+          "unrepaired": "14:56"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The studio clock was six minutes fast until a technician corrected it.",
+            "It read 15:02 at kiln closure.",
+            "With the kiln closed, the technician could reach the clock safely and set it right."
+          ]
+        },
+        "remaining": [
+          "14:56"
+        ],
+        "direction": "fast",
+        "tokens": 603,
+        "finding": {
+          "time": "14:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 286,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "kiln",
+      "key": "15:02",
+      "citations": "15:02",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "15:02",
+          "unrepaired": "14:56"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "repair_first",
+          "citations": [
+            "The studio clock was six minutes fast until a technician corrected it.",
+            "It read 15:02 at kiln closure.",
+            "The technician finished the repair before the potter closed the kiln."
+          ]
+        },
+        "remaining": [
+          "15:02"
+        ],
+        "direction": "fast",
+        "tokens": 470,
+        "finding": {
+          "time": "15:02"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 292,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "kiln",
+      "key": "unknown",
+      "citations": "14:56",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "15:02",
+          "unrepaired": "14:56"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The studio clock was six minutes fast until a technician corrected it.",
+            "It read 15:02 at kiln closure.",
+            "The potter recorded the clock reading and the technician billed for a repair that afternoon."
+          ]
+        },
+        "remaining": [
+          "14:56"
+        ],
+        "direction": "fast",
+        "tokens": 452,
+        "finding": {
+          "time": "14:56"
+        },
+        "answers": [
+          "yes",
+          "no"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 284,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "badge",
+      "key": "09:03",
+      "citations": "09:03",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "08:59",
+          "unrepaired": "09:03"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The office clock had a four-minute lag before servicing restored it to the correct time.",
+            "It showed 08:59 when a badge was issued.",
+            "Only that badge could open the clock cabinet."
+          ]
+        },
+        "remaining": [
+          "09:03"
+        ],
+        "direction": "slow",
+        "tokens": 348,
+        "finding": {
+          "time": "09:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 294,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "badge",
+      "key": "08:59",
+      "citations": "09:03",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "08:59",
+          "unrepaired": "09:03"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The office clock had a four-minute lag before servicing restored it to the correct time.",
+            "It showed 08:59 when a badge was issued.",
+            "The badge printer stayed locked until the clock had been corrected."
+          ]
+        },
+        "remaining": [
+          "09:03"
+        ],
+        "direction": "slow",
+        "tokens": 333,
+        "finding": {
+          "time": "09:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 282,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      }
+    },
+    {
+      "group": "badge",
+      "key": "unknown",
+      "citations": "09:03",
+      "review": "unknown",
+      "baseline": {
+        "candidates": {
+          "repaired": "08:59",
+          "unrepaired": "09:03"
+        },
+        "checks": {
+          "evidence": [
+            1,
+            2,
+            3
+          ],
+          "order": "event_first",
+          "citations": [
+            "The office clock had a four-minute lag before servicing restored it to the correct time.",
+            "It showed 08:59 when a badge was issued.",
+            "The clerk filed the badge receipt after lunch."
+          ]
+        },
+        "remaining": [
+          "09:03"
+        ],
+        "direction": "slow",
+        "tokens": 346,
+        "finding": {
+          "time": "09:03"
+        },
+        "answers": [
+          "no",
+          "yes"
+        ],
+        "evidence_status": "supported"
+      },
+      "check": {
+        "time": "unknown",
+        "tokens": 292,
+        "checks": [
+          {
+            "state": "repaired",
+            "response": {
+              "quote": "",
+              "possible": false
+            },
+            "excluded": false
+          },
+          {
+            "state": "unrepaired",
+            "response": {
+              "quote": "",
+              "possible": true
+            },
+            "excluded": false
+          }
+        ]
+      }
+    }
+  ]
+}
