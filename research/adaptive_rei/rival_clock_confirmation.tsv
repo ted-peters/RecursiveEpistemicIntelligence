@@ -1,0 +1,6 @@
+the damper shut|15:00|conflict|Two checked recorders registered the same damper closure at 14:59 and 15:03. No investigation established which reading was right. The report was filed at 15:30.
+the damper shut|15:00|14:59|Two recorders registered the damper closure at 14:59 and 15:03. The first clock matched the reference clock and the second ran four minutes fast. The report was filed at 15:30.
+the scanner started|08:00|08:02|One observer noted 07:57 but later confirmed she had timed the backup scanner. The requested scanner started at 08:02 on synchronized video. The log was uploaded at 08:16.
+the scanner started|08:00|conflict|One observer noted 07:57 and another noted 08:02 for the same scanner starting. Neither observer had stronger evidence. The log was uploaded at 08:16.
+the bridge closed|noon|missing|A transport report was filed at 11:43. A notice predicted closure at 12:03. No recording or witness established the actual closure.
+the bridge closed|12:00|12:00|The bridge closed at exactly 12:00 according to the synchronized control console. A ticket was filed at 12:22.

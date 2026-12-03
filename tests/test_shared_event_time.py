@@ -99,3 +99,22 @@ class SharedEventTimeTests(unittest.TestCase):
                     self.assertEqual(result["raw_finding"]["line"], 1658)
                 else:
                     self.assertIn("error", result)
+
+    def test_equal_observers_straddling_cutoff(self):
+        with patch("shared_event_time.predict") as calls:
+            result = read_event_time("", "", "the gong sounded", "noon",
+                                     "Two observers timed the gong at 11:59 and 12:01. "
+                                     "Both were equally credible. The report was filed at 12:30.",
+                                     compare_observations=True)
+        calls.assert_not_called()
+        self.assertEqual(result["rivalry"]["readings"], ["11:59", "12:01"])
+        self.assertEqual(result["answers"], ["uncertain", "uncertain"])
+
+    def test_rivalry_guard_defers_to_other_evidence(self):
+        from shared_event_time import explicit_rivalry
+        parity = "Both were equally reliable."
+        report = "Two observers timed the gong at 11:58 and 12:03."
+        for lines in ([report, parity, "An audit found the first clock was slow."],
+                      ["One sensor timed a bell at 11:59 and a siren at 12:03.", parity],
+                      ["Two observers timed the gong at 11:58 and 11:59.", parity]):
+            self.assertIsNone(explicit_rivalry(lines, "the gong sounded", "12:00"))
