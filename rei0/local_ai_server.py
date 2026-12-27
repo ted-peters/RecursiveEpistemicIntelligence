@@ -134,7 +134,7 @@ def make_server(engine: StandaloneREI, *, host: str = "127.0.0.1",
             payload={"error":"Unexpected local generation error"}
             try:
                 if self.path=="/api/chat":
-                    if set(document)-{"message","history","mode","ideological_understanding"}:
+                    if set(document)-{"message","history","mode","ideological_understanding","timer_wording"}:
                         raise LocalAIError("Unsupported chat input fields")
                     prompt=document.get("message")
                     history=document.get("history",[])
@@ -144,10 +144,11 @@ def make_server(engine: StandaloneREI, *, host: str = "127.0.0.1",
                     payload = engine.answer(
                         messages, mode=document.get("mode", "rei"),
                         ideological_understanding=document.get("ideological_understanding", False),
+                        timer_wording=document.get("timer_wording"),
                     )
                     code=200
                 else:
-                    if set(document)-{"messages","model","mode","stream","ideological_understanding"}:
+                    if set(document)-{"messages","model","mode","stream","ideological_understanding","timer_wording"}:
                         raise LocalAIError("Unsupported OpenAI-compatible request fields")
                     if document.get("model","rei-local")!="rei-local" or document.get("stream",False) is not False:
                         raise LocalAIError("Only model=rei-local and stream=false are supported")
@@ -155,6 +156,7 @@ def make_server(engine: StandaloneREI, *, host: str = "127.0.0.1",
                     response = engine.answer(
                         messages, mode=document.get("mode", "rei"),
                         ideological_understanding=document.get("ideological_understanding", False),
+                        timer_wording=document.get("timer_wording"),
                     )
                     payload={
                         "id":"rei-local-"+str(int(time.time()*1000)),

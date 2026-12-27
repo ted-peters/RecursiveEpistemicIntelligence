@@ -1,5 +1,5 @@
 ---
-title: Recursive Epistemic Intelligence — Live Graph Demo
+title: Adaptive REI — Subgroups and Evidence
 emoji: 🧠
 colorFrom: indigo
 colorTo: blue
@@ -13,12 +13,12 @@ tags:
   - interactive
 ---
 
-# Recursive Epistemic Intelligence (REI) — Interactive Public Research Demo
+# Recursive Epistemic Intelligence (REI)
 
-This free static Space runs **the original REI-1.0 typed epistemic graph Python modules in your browser** using [Pyodide](https://pyodide.org/). It is a real, deterministic software demonstration: fictional evidence is added, assessed, and revoked by REI's actual graph code rather than merely displaying a prerecorded outcome table.
+**Who knew?** In the food bank example, eight volunteers packed boxes. Three worked at the front table. If six knew when a truck was due, at least one of those three must have known. Move the slider from six to five and see why the answer changes to UNKNOWN. Try the hiking and choir examples to explore other descriptions of a subgroup.
 
-**No trained language model, external evidence verification, live model inference, or paid API calls are involved.** All example sources and review approvals are synthetic. Four-state evidence labels track the *recorded evidence*, not objective truth. Browser-based Python is loaded from a pinned public Pyodide CDN; an internet connection to the CDN is required on first load.
+The browser computes an arithmetic preview immediately. Once [Pyodide](https://pyodide.org/) loads, Adaptive REI’s Python reader processes the displayed sentences and supplies the decision and calculation. The label under the result identifies the active method. The first Python load needs an internet connection to the public Pyodide CDN.
 
-Complete REI-1.0 research source: [GitHub — RecursiveEpistemicIntelligence](https://github.com/ted-peters/RecursiveEpistemicIntelligence).
+**How does a claim change?** The original REI-1.0 evidence graph runs in your browser. Follow six stages of a fictional investigation as supporting and opposing reports arrive and approvals change. Inspect the audit at each stage.
 
-This is a research demonstration, **not proof that REI is more accurate than conventional AI**.
+All examples are fictional. No language model runs in this Space. The [GitHub project](https://github.com/ted-peters/RecursiveEpistemicIntelligence) includes the local Qwen chat app and the source for both demonstrations.

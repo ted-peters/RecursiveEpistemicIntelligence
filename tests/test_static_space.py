@@ -1,9 +1,9 @@
 """Reproducible CI checks for the free browser-hosted REI graph demonstration."""
 from pathlib import Path
-import importlib.util
 import json
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,6 +11,51 @@ STATIC = ROOT / "space-static"
 GRADIO = ROOT / "space"
 
 class BrowserSpaceTests(unittest.TestCase):
+    def test_staged_reader_matches_every_browser_setting(self):
+        # Generate exactly the sentences that the browser sends to Pyodide.
+        js = """
+const demo = require('./activity.js');
+const cases = [];
+for (const story of demo.examples) {
+  for (const mode of ['minimum', 'maximum', 'unaware']) {
+    for (let n=0; n<=story.total; n++) {
+      for (let t=1; t<=story.subset; t++) {
+        const {facts,question} = demo.prompt(story, n, t, mode);
+        const [verdict, proof] = demo.preview(story, n, t, mode);
+        cases.push([facts,question,verdict,proof.target]);
+      }
+    }
+  }
+}
+console.log(JSON.stringify({cases, modules:demo.modules}));
+"""
+        python = """
+import json, sys
+from pathlib import Path
+from rei0.linked_knowledge import solve
+data = json.load(sys.stdin)
+allowed = {'__init__','models','graph','demo',*data['modules']}
+assert {p.stem for p in Path('rei0').iterdir()} == allowed
+assert len(data['cases']) >= 300
+for facts, question, verdict, target in data['cases']:
+    output = solve(facts, question)
+    assert output, (facts, question)
+    decision, proof = output
+    assert decision == verdict and proof['target'] == target, (facts, question, proof)
+    assert proof['references']['implicit_exact'] is False
+    assert proof['selected'] == proof['references']['resolved']
+"""
+        with TemporaryDirectory() as temp:
+            dest = Path(temp) / "public"
+            subprocess.run([sys.executable, str(STATIC / "build.py"), str(dest)], check=True)
+            self.assertEqual({p.name for p in dest.iterdir()},
+                             {"README.md", "LICENSE", "index.html", "driver.py", "activity.js", "rei0"})
+            data = subprocess.run(["node", "-e", js], cwd=dest, check=True,
+                                  capture_output=True, text=True).stdout
+            result = subprocess.run([sys.executable, "-B", "-S", "-c", python], input=data,
+                                    cwd=dest, text=True, capture_output=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_original_rei_modules_match_gradio_demo(self):
         for name in ("__init__.py", "demo.py", "graph.py", "models.py"):
             self.assertEqual((STATIC / "rei0" / name).read_bytes(),
