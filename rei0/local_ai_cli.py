@@ -1,4 +1,4 @@
-"""Entrypoint: python -m rei0.local_ai_cli (serve | ask | doctor).
+"""Entrypoint: python -m rei0.local_ai_cli (serve | ask | doctor | timer-profile).
 
 The Ollama server and model weights are installed separately or started by
 the optional Docker Compose bundle. No external API key is required.
@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+from pathlib import Path
 import sys
 
 from .local_ai import LocalAIError, LocalOllamaModel, StandaloneREI
@@ -30,8 +31,26 @@ def main(argv=None) -> int:
     ask.add_argument("--ideological-understanding", action="store_true",
                      help="Compare viewpoints, priorities, and factual assumptions")
     ask.add_argument("--json",action="store_true",help="Also print audit in machine-readable JSON")
+    timer=sub.add_parser("timer-profile", help="Predict elapsed minutes from a saved timer profile")
+    timer.add_argument("profile", type=Path, help="JSON file of measured timer settings and durations")
+    timer.add_argument("minutes", type=int, help="Requested whole minutes (1-60)")
     sub.add_parser("doctor",help="Check model-server connectivity and downloaded tags")
     args=p.parse_args(argv)
+    if args.action=="timer-profile":
+        from .timer_learning import TimerLearner
+        try:
+            learner = TimerLearner.from_profile(json.loads(args.profile.read_text(encoding="utf-8")))
+            elapsed = learner.predict(args.minutes)
+        except (OSError, ValueError) as exc:
+            print(f"Timer profile error: {exc}", file=sys.stderr)
+            return 2
+        if elapsed is not None:
+            print(f"A {args.minutes}-minute setting is predicted to run for {elapsed} minutes.")
+        elif learner.candidate_count:
+            print("Unknown. The rules that fit these observations predict different durations.")
+        else:
+            print("Unknown. None of the supported timer rules fit these observations.")
+        return 0
     try:
         provider=LocalOllamaModel(model=args.model,endpoint=args.ollama_url)
         if args.action=="doctor":
@@ -46,7 +65,10 @@ def main(argv=None) -> int:
             if args.json:
                 print(json.dumps(answer,indent=2,ensure_ascii=False))
             else:
-                print(answer["audit"]["note"]+"\n\nModel response\n"+answer["answer"])
+                labels = {"local_count": "Local count", "local_lookup": "Record lookup", "local_timer": "Timer calculation",
+                          "local_arithmetic": "Arithmetic"}
+                label = labels.get(answer["audit"].get("execution_mode"), "Model response")
+                print(answer["audit"]["note"]+"\n\n"+label+"\n"+answer["answer"])
                 print("\n[REI audit: "+str(answer["audit"]["model_calls"])+
                       " model calls, "+str(answer["audit"]["model_reported_tokens"])+
                       " tokens reported]",file=sys.stderr)

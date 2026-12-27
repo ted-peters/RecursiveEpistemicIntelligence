@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from rei0.inquiry import ModelTurn, InquiryError
 from rei0.local_ai import (
-    IDEOLOGICAL_GUIDANCE, LocalAIError, LocalOllamaModel, StandaloneREI,
+    IDEOLOGICAL_GUIDANCE, READER_GUIDANCE, LocalAIError, LocalOllamaModel, StandaloneREI,
     validate_messages,validate_model_endpoint,
 )
 from rei0.local_ai_cli import main as cli_main
@@ -106,6 +106,26 @@ class LocalAIInputTests(unittest.TestCase):
                          ["provisional_objections"],
                          ["Alternative explanations remain possible."])
 
+    def test_observer_links_executed_inquiry_to_its_target(self):
+        local = StandaloneREI(provider_factory=FakeProvider, model="fake")
+        msg = {"role": "user", "content": "I heard a bell."}
+        audit = local.answer([msg])["audit"]
+        observer = audit["observer"]
+        self.assertEqual(observer["user_message"], msg["content"])
+        self.assertEqual(observer["investigated"], [{
+            "question": "What assumption could be false?", "target": observer["provisional_claim"]}])
+        self.assertEqual(observer["reply_source"], "model")
+        self.assertNotIn("provisional_claim", local.answer([msg], mode="direct")["audit"]["observer"])
+
+    def test_origin_distinguishes_roles_and_excludes_current_request(self):
+        local = StandaloneREI(provider_factory=lambda: self.fail("unexpected model call"))
+        lookup = {"role": "user", "content": "/origin a bell was struck"}
+        for role in ("user", "assistant"):
+            record = local.answer([{"role": role, "content": "A bell was struck."}, lookup])
+            self.assertEqual(record["audit"]["observer"]["matches"], [{"message": 1, "role": role}])
+            self.assertEqual(record["audit"]["model_calls"], 0)
+        self.assertEqual(local.answer([lookup])["audit"]["observer"]["matches"], [])
+
     def test_model_cannot_set_the_runtime_evidence_notice(self):
         local = StandaloneREI(provider_factory=FalseVerificationProvider, model="fake")
         for mode, expected_status in (
@@ -156,6 +176,7 @@ class LocalAIInputTests(unittest.TestCase):
                 guided = local.answer(
                     messages, mode=mode, ideological_understanding=True
                 )["audit"]
+                self.assertIn(READER_GUIDANCE, systems[-2])
                 self.assertEqual(systems[-1], systems[-2] + IDEOLOGICAL_GUIDANCE)
                 self.assertNotIn("ideological_understanding", baseline)
                 self.assertIs(guided["ideological_understanding"], True)

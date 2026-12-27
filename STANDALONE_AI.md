@@ -2,7 +2,19 @@
 
 The local chat app uses **Qwen3 4B Instruct** for language generation. Ollama downloads the model once and runs it on your machine under the tag `qwen3:4b-instruct`. Local inference requires no paid API key. [Default model on Ollama](https://ollama.com/library/qwen3:4b-instruct)
 
-Direct mode sends your question to the configured model in one call. In bounded inquiry mode, REI organizes claims and reasons in an evidence graph and asks the model to draft a response using the inquiry results. Adaptive mode chooses between these paths for each question.
+Direct mode sends your question to the configured model in one call. In bounded inquiry mode, REI organizes claims and reasons in an evidence graph and asks the model to draft a response using the inquiry results. Adaptive mode can also answer supported evidence questions locally, with the calculation recorded in the audit.
+
+### People identified by an activity
+
+Try this example in Adaptive mode.
+
+> Exactly eight volunteers packed boxes together at the food bank, with exactly three working at the front table. Of the eight, six knew that the truck was due at noon. Did any of the three people at the front table know that the truck was due at noon? Answer only YES, NO or UNKNOWN.
+
+REI answers YES. Only five volunteers worked elsewhere, so at least one of the six who knew worked at the front table. Change “six knew” to “five knew” and the answer becomes UNKNOWN. All five could have been working elsewhere.
+
+The same calculation handles subgroups identified by a position, an object or a role. For example, “sang tenor” can identify the tenors in a rehearsal. “Brought spare rackets” gives no count of players who used those rackets.
+
+When the story gives an exact total and subgroup size, then repeats the full denominator in a tally, REI reads “of the eight, six knew” as six. Explicit bounds like “at least six” stay bounds. The evidence audit records this convention in `references.implicit_exact`, the action in `selected` and the feasible counts in `target`.
 
 ## Genuine Qwen3 4B end-to-end smoke test — verified
 
@@ -30,6 +42,12 @@ The test computer and model server shut down when GitHub Actions completes.
 This is not a hosted persistent AI service. Start the local application
 using the Docker or Ollama setup below to use it yourself.
 
+## Updating REI on a Mac
+
+For an existing Git installation in `~/RecursiveEpistemicIntelligence`, stop the running server with Ctrl+C. Open `scripts/Update-REI.command` to update once, or use `scripts/Start-REI-with-Updates.command` to update and launch together. You can run either script from a separate download. It checks the official GitHub origin, preserves the old development branch, and stops if local work could be overwritten. A custom install location can be selected with `REI_INSTALL_DIR`.
+
+To run the copy you already have, including an extracted release, open `scripts/Start-REI.command` inside it. The app uses your existing Ollama model store. Installing dependencies or a missing model requires network access.
+
 ## Apple Silicon quick start (recommended)
 
 On an Apple Silicon Mac (M-series), native Ollama can use Apple's Metal
@@ -41,7 +59,7 @@ First install [Ollama for macOS](https://ollama.com/download/mac) and
 **Python 3.10 or newer**. Then, in Terminal:
 
 ```bash
-git clone --branch challenge8-structured-output \
+git clone --branch main \
   https://github.com/ted-peters/RecursiveEpistemicIntelligence.git
 cd RecursiveEpistemicIntelligence
 bash scripts/start_rei_mac.sh
@@ -94,7 +112,7 @@ are provisional, unverified model-generated claims as before.
 your cloned repository folder:
 
 ```bash
-git pull origin challenge8-structured-output
+git pull --ff-only origin main
 bash scripts/start_rei_mac.sh
 ```
 

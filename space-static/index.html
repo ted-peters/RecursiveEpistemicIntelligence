@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Explore the actual REI-1.0 evidence graph in your browser: revisable beliefs, contradictory studies and source provenance." />
+<meta name="description" content="Explore Adaptive REI subgroup reasoning and the original REI evidence graph directly in your browser." />
 <title>REI — Recursive Epistemic Intelligence</title>
 <style>
 :root {color-scheme: dark; font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -24,13 +24,55 @@ select{width:100%;background:#18324b;color:var(--txt);padding:12px;border:1px so
 details{border-top:1px solid var(--border);margin-top:20px;padding-top:14px}summary{cursor:pointer;font-weight:650;color:var(--accent)}pre{white-space:pre-wrap;word-break:break-word;background:#08121e;padding:12px;border-radius:9px;max-height:280px;overflow:auto;font-size:12px;color:#cadbec}
 .section-desc{margin-top:-6px}.fine{font-size:13px;line-height:1.65;color:#aebfd1}.legend{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}.legend div{background:#182d45;border-radius:10px;padding:12px;font-size:13px}.legend strong{display:block;color:#b8d6ff;margin-bottom:5px}
 footer{font-size:13px;color:#93a9bf;margin-top:35px}.aside-head{font-size:13px;font-weight:700;letter-spacing:.07em;color:#a9c3dd;text-transform:uppercase;margin-bottom:10px}
-@media(max-width:750px){.hero{grid-template-columns:1fr}.pill{justify-self:start}.grid{grid-template-columns:1fr}.panel{padding:20px}.metric{padding:13px}.legend{grid-template-columns:1fr}}
+.activity{border-color:#406589}.activity-body{display:grid;grid-template-columns:1fr 1.25fr;gap:26px}
+.activity-body>*{min-width:0}.activity h2{font-size:clamp(23px,3.2vw,32px);margin:8px 0 12px;letter-spacing:-.025em}
+.activity label{display:flex;justify-content:space-between;align-items:center;margin:14px 0 7px;gap:8px;font-weight:600;font-size:14px}
+.activity label:first-child{margin-top:0}.activity input{width:100%;margin:0;min-height:30px;accent-color:var(--good);cursor:pointer}
+.activity select{min-width:0;font-size:16px}.activity button{border-radius:8px;background:transparent;color:var(--accent);border:1px solid #4b7096;padding:9px 14px;cursor:pointer;font-weight:600;margin-top:14px}
+.result{background:#0c192a;border:1px solid #30516f;padding:20px;border-radius:12px}
+.result p{margin:0 0 8px}.result #question{color:var(--txt);font-weight:600}.result .state[data-answer="YES"]{color:var(--good)}.result .state[data-answer="NO"]{color:#ffb8ad}.result .state[data-answer="UNKNOWN"]{color:var(--warn)}
+.range{display:flex;gap:6px;margin:7px 0 12px}.range span{flex:1;text-align:center;border:1px solid #354a63;border-radius:6px;color:var(--muted);padding:6px 0;font-variant-numeric:tabular-nums}
+.range .possible{background:#254c72;color:#fff;border-color:#a0cdff;font-weight:700}
+:focus-visible{outline:3px solid var(--warn);outline-offset:4px}.grid>*{min-width:0}.state{overflow-wrap:anywhere}
+@media(max-width:750px){main{padding:24px 14px}.hero{grid-template-columns:1fr;gap:8px}.pill{justify-self:start}.grid,.activity-body{grid-template-columns:1fr}.panel{padding:18px}.metric{padding:13px}.legend{grid-template-columns:1fr}.result{padding:15px}.pill{white-space:normal}}
 @media(prefers-reduced-motion:no-preference){.panel{transition:border-color .2s}.panel:hover{border-color:#3a5c78}}
 </style>
 </head>
 <body>
 <main>
-<header class="hero"><div><div class="brand"><span class="logo" aria-hidden="true">🧠</span> REI · Research Demonstration</div><h1>Recursive Epistemic<br />Intelligence</h1><p>What happens when evidence changes? Explore how a real, inspectable epistemic graph tracks conflicting sources, revocations, and provisional conclusions.</p></div><span class="pill">REAL REI GRAPH · FICTIONAL EVIDENCE</span></header>
+<header class="hero"><div><div class="brand">REI · Interactive research demo</div><h1>Recursive Epistemic<br />Intelligence</h1><p>Change one fact and see what follows. Explore how Adaptive REI counts a subgroup, then watch the evidence graph revise a claim as reports change.</p></div><span class="pill">IN YOUR BROWSER · NO MODEL CALLS</span></header>
+<section class="panel activity" aria-labelledby="activity-title">
+  <span class="eyebrow">Adaptive REI / Subgroup reasoning</span>
+  <h2 id="activity-title">Who knew?</h2>
+  <p class="section-desc">Try moving the first slider by one person. Can the facts still settle the question?</p>
+  <div class="activity-body">
+    <div>
+      <label for="scenario">Choose an example</label><select id="scenario"></select>
+      <label for="known">People who knew <span class="num" id="known-label"></span></label>
+      <input type="range" id="known" min="0" step="1" aria-describedby="known-label" />
+      <label for="comparison">Question</label>
+      <select id="comparison">
+        <option value="minimum">At least this many knew</option>
+        <option value="maximum">At most this many knew</option>
+        <option value="unaware">At least this many were unaware</option>
+      </select>
+      <label for="threshold">Subgroup threshold <span class="num" id="threshold-label"></span></label>
+      <input type="range" id="threshold" min="1" step="1" aria-describedby="threshold-label" />
+      <button id="reset-counts" type="button">Reset example</button>
+    </div>
+    <div class="result">
+      <p id="facts"></p><p id="question"></p>
+      <div aria-live="polite" aria-atomic="true">
+        <div id="verdict" class="state"></div><div id="range-label" class="fine"></div>
+      </div>
+      <div class="range" id="possibilities" aria-hidden="true"></div>
+      <p class="fine" id="explanation"></p>
+      <span class="eyebrow" id="calculation-mode"></span>
+      <details><summary>Inspect the calculation</summary><pre id="activity-audit"></pre></details>
+    </div>
+  </div>
+  <p class="fine">The preview calculates possible counts immediately. Once Python loads, Adaptive REI reads the sentences above. Qwen chat runs separately in the desktop app.</p>
+</section>
 <div class="statusline" role="status" aria-live="polite"><span class="dot" id="runtime-dot" aria-hidden="true"></span><span id="runtime-status">Loading the Python reasoning engine in your browser…</span></div>
 <div class="grid">
 <section class="panel" aria-labelledby="investigation-title">
@@ -48,15 +90,17 @@ footer{font-size:13px;color:#93a9bf;margin-top:35px}.aside-head{font-size:13px;f
 </section>
 <aside>
  <section class="panel" aria-labelledby="states-title"><span class="eyebrow">Experiment 02 / Four evidence states</span><h2 id="states-title">Inspect example claims</h2><label for="claim" class="fine">Select a fictional claim already represented in the REI sample graph</label><select id="claim" disabled><option value="unassessed">Unassessed</option><option value="supported">Supported</option><option value="opposed">Opposed</option><option value="disputed" selected>Disputed</option><option value="isolated">Isolated</option></select><div class="state" id="case-state">—</div><p id="case-meaning">The graph will assess the selected claim.</p><details><summary>Inspect the claim assessment</summary><pre id="claim-audit">Waiting for Python.</pre></details></section>
- <section class="panel"><span class="eyebrow">Scientific boundaries</span><h2>What this shows</h2><p class="fine">The original REI-1.0 Python graph logic is running locally in your browser—not a prerecorded chart.</p><p class="fine">The supporting and opposing sources and all approvals are simulated. Their presence records a fictional review decision, <strong>not factual truth</strong>.</p><p class="fine">No trained AI is deployed here. A budget-matched comparison with conventional language models is still outstanding.</p></section>
+ <section class="panel"><span class="eyebrow">Scientific boundaries</span><h2>What this shows</h2><p class="fine">The original REI-1.0 graph code runs in this browser. The sources and approvals are simulated. Each state describes the evidence admitted to the graph.</p><p class="fine">These examples illustrate how REI works. They cannot establish how it compares with a language model.</p></section>
 </aside>
 </div>
 <section class="panel"><span class="eyebrow">How it works</span><h2>Four ways to handle evidence</h2><div class="legend"><div><strong>NEITHER</strong>No admissible evidence on either side</div><div><strong>SUPPORT_ONLY</strong>Currently admitted support, not proof</div><div><strong>ATTACK_ONLY</strong>Currently admitted opposition, not disproof</div><div><strong>BOTH</strong>Support and opposition coexist; conflict preserved</div></div><p class="fine">Source grouping prevents copied reports from being counted repeatedly, provided their shared origin is recorded. Every stage builds a graph and verifies that its event history can be replayed.</p></section>
-<footer><strong>Recursive Epistemic Intelligence</strong> · Experimental research software · <a href="https://github.com/ted-peters/RecursiveEpistemicIntelligence" target="_blank" rel="noopener noreferrer">Explore the source code</a><br />Python runs with Pyodide v0.29.5 in the visitor's browser; first load requires the public Pyodide CDN. No API keys or uploads.</footer>
+<footer><strong>Recursive Epistemic Intelligence</strong> · Experimental research software · <a href="https://github.com/ted-peters/RecursiveEpistemicIntelligence" target="_blank" rel="noopener noreferrer">Explore the source code</a><br />Python runs with Pyodide v0.29.5 in the visitor’s browser. The first load requires the public Pyodide CDN.</footer>
 </main>
 <script defer src="https://cdn.jsdelivr.net/pyodide/v0.29.5/full/pyodide.js"></script>
+<script src="./activity.js"></script>
 <script>
 "use strict";
+if (typeof ActivityDemo !== "undefined") ActivityDemo.init();
 let pyodide = null;
 const $ = (id) => document.getElementById(id);
 function updateRuntime(text, kind){$('runtime-status').textContent=text;$('runtime-dot').className='dot '+(kind||'');}
@@ -95,8 +139,11 @@ window.addEventListener('load',async()=>{
     }
     pyodide.runPython("import sys; sys.path.insert(0, '/home/pyodide'); from driver import history, example");
     for(const element of document.querySelectorAll('button.step, #stage, #claim'))element.disabled=false;
-    updateRuntime('REI-1.0 Python graph loaded. Everything below is computed in your browser.','ready');
+    updateRuntime('REI-1.0 evidence graph ready in your browser.','ready');
     stageResult(3);caseResult('disputed');
+    if (typeof ActivityDemo !== "undefined") {
+      ActivityDemo.connect(pyodide).catch(err => console.error('Activity preview remains available', err));
+    }
   }catch(err){
     console.error('REI browser initialization failed:',err);
     updateRuntime('Unable to start REI Python: '+String(err.message||err),'failed');

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rei0-epistemic-graph"
-version = "1.1.0"
+version = "1.2.0"
 description = "REI evidence graph, bounded inquiry, public-key review, source capture and integrated, auditable local research workspace and preregistered experiment evaluation"
 readme = "README.md"
 requires-python = ">=3.10"

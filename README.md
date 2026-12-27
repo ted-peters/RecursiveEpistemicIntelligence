@@ -1,10 +1,16 @@
-# Adaptive REI 1.1.0
+# Adaptive REI 1.2.0
 
 **Adaptive REI uses Qwen3 4B Instruct as its default language model.** Ollama runs Qwen locally under the model tag `qwen3:4b-instruct`. Qwen generates the chat replies. In Adaptive mode, REI decides whether to ask Qwen for a direct answer or use its evidence graph to guide follow-up questions before Qwen answers. [Qwen model listing](https://ollama.com/library/qwen3:4b-instruct)
 
 REI is a Python research project for reasoning with evidence. Its starting question is philosophical: when one reason depends on another, how far should an inquiry go? The REI-1.0 engine represents claims, sources, and reasons in a graph. It can ask bounded follow-up questions, track which evidence supports or challenges a claim, and revise an assessment when evidence changes.
 
-Adaptive REI 1.1.0 brings the graph engine, local chat application, and Adaptive REI research into one checkout. Individual benchmark readers have their own entry points in the [research directory](research/adaptive_rei/). See the [local chat guide](STANDALONE_AI.md) for setup.
+## Try Adaptive REI
+
+[Open the browser demo](https://huggingface.co/spaces/tedpeters/RecursiveEpistemicIntelligence) and move the slider from six volunteers to five. Watch how the evidence changes the answer from YES to UNKNOWN. The demo runs a focused example in the browser. The full chat app runs on your computer.
+
+For local chat, follow the [Mac and Docker setup guide](STANDALONE_AI.md). On Mac, open `scripts/Start-REI.command` to start the current copy. To check GitHub before each launch, use `scripts/Start-REI-with-Updates.command` with the standard installation in your home folder.
+
+Version 1.2.0 adds local evidence calculations for supported questions about groups, counts, events, and conflicting records. These calculations can answer without a model call. The audit shows the evidence and limits of the result. See the [release notes](RELEASE_NOTES.md) and [research directory](research/adaptive_rei/).
 
 ## Try the graph
 
