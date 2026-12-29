@@ -1,5 +1,7 @@
 """REI-1.0: graph, inquiry, verification, belief revision and preregistered studies."""
 
+__version__ = "1.3.0"
+
 from .graph import CycleError, EpistemicGraph, GraphError
 from .models import (Assessment, Edge, EdgeKind, EvidenceState, Node, NodeKind,
                      Provenance, SourceKind, Validation)

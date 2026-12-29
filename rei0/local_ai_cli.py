@@ -1,7 +1,7 @@
 """Entrypoint: python -m rei0.local_ai_cli (serve | ask | doctor | timer-profile).
 
-The Ollama server and model weights are installed separately or started by
-the optional Docker Compose bundle. No external API key is required.
+Independent mode runs without Ollama. Model-backed modes use a separate
+Ollama installation or the optional Docker Compose bundle.
 """
 from __future__ import annotations
 
@@ -12,6 +12,12 @@ from pathlib import Path
 import sys
 
 from .local_ai import LocalAIError, LocalOllamaModel, StandaloneREI
+from .memory_store import MemoryStoreError
+
+
+def _model_disabled():
+    """Keep the dedicated launcher disconnected even if a new route requests a model."""
+    raise LocalAIError("Model access is disabled in Independent mode.")
 
 
 def main(argv=None) -> int:
@@ -23,11 +29,16 @@ def main(argv=None) -> int:
     server=sub.add_parser("serve",help="Run local browser chat and HTTP API")
     server.add_argument("--host",default="127.0.0.1")
     server.add_argument("--port",type=int,default=7861)
+    server.add_argument("--independent-only", action="store_true",
+                        help="Disable language model access and accept only Independent mode on both chat APIs")
+    server.add_argument("--memory-db", type=Path,
+                        help="Enable explicitly saved facts for local browser profiles in this SQLite file")
     server.add_argument("--allow-remote-bind",action="store_true",
                         help="Unsafe without an external proxy/access boundary; Docker publishes only loopback")
     ask=sub.add_parser("ask",help="Ask one question and print a response")
     ask.add_argument("question",help="The question to investigate")
-    ask.add_argument("--mode",choices=("rei","direct","adaptive"),default="adaptive")
+    ask.add_argument("--mode",choices=("rei","direct","adaptive","independent"),default="adaptive",
+                     help="Use independent for local answers without language model calls")
     ask.add_argument("--ideological-understanding", action="store_true",
                      help="Compare viewpoints, priorities, and factual assumptions")
     ask.add_argument("--json",action="store_true",help="Also print audit in machine-readable JSON")
@@ -52,12 +63,16 @@ def main(argv=None) -> int:
             print("Unknown. None of the supported timer rules fit these observations.")
         return 0
     try:
-        provider=LocalOllamaModel(model=args.model,endpoint=args.ollama_url)
         if args.action=="doctor":
+            provider=LocalOllamaModel(model=args.model,endpoint=args.ollama_url)
             result=provider.doctor()
             print(json.dumps(result,indent=2))
             return 0 if result["model_downloaded"] else 2
-        engine=StandaloneREI(model=args.model,endpoint=args.ollama_url)
+        independent = args.mode == "independent" if args.action == "ask" else args.independent_only
+        if independent:
+            engine = StandaloneREI(provider_factory=_model_disabled)
+        else:
+            engine = StandaloneREI(model=args.model, endpoint=args.ollama_url)
         if args.action=="ask":
             answer=engine.answer([{"role":"user","content":args.question}],
                                  mode=args.mode,
@@ -65,28 +80,38 @@ def main(argv=None) -> int:
             if args.json:
                 print(json.dumps(answer,indent=2,ensure_ascii=False))
             else:
-                labels = {"local_count": "Local count", "local_lookup": "Record lookup", "local_timer": "Timer calculation",
-                          "local_arithmetic": "Arithmetic"}
-                label = labels.get(answer["audit"].get("execution_mode"), "Model response")
-                print(answer["audit"]["note"]+"\n\n"+label+"\n"+answer["answer"])
-                print("\n[REI audit: "+str(answer["audit"]["model_calls"])+
-                      " model calls, "+str(answer["audit"]["model_reported_tokens"])+
-                      " tokens reported]",file=sys.stderr)
+                audit = answer["audit"]
+                source = audit["provenance"]
+                # Keep the original model-answer heading on stdout. The audit
+                # identifies the model and its role independently on stderr.
+                label = "Model response" if source["kind"] == "model" else source["label"]
+                print(audit.get("note", answer["verification_notice"]) + "\n\n" + label + "\n" + answer["answer"])
+                calls = audit["model_calls"]
+                model = f" · {source['model']}" if source["model"] else ""
+                kind = "language model" if "neural" in audit else "model"
+                print(f"\n[REI audit{model} · {calls} {kind} {'call' if calls == 1 else 'calls'}"
+                      f" · {audit['model_reported_tokens']} tokens reported]\n{source['explanation']}",
+                      file=sys.stderr)
             return 0
         from .local_ai_server import make_server
         srv=make_server(engine,host=args.host,port=args.port,
-                        allow_remote_bind=args.allow_remote_bind)
+                        allow_remote_bind=args.allow_remote_bind, memory_db=args.memory_db,
+                        independent_only=args.independent_only)
         try:
-            print("REI Local AI listening at http://127.0.0.1:"+str(args.port)+"/",
+            print("REI Local AI listening at http://127.0.0.1:"+str(srv.server_port)+"/",
                   flush=True)
-            print("Requires local Ollama model:",args.model,flush=True)
+            if independent:
+                print("Independent mode only. Model access is disabled for language providers.", flush=True)
+            else:
+                print("Independent mode needs no model. Model-backed requests use Ollama with", args.model,
+                      flush=True)
             srv.serve_forever(poll_interval=.3)
         except KeyboardInterrupt:
             return 0
         finally:
             srv.server_close()
         return 0
-    except LocalAIError as exc:
+    except (LocalAIError, MemoryStoreError) as exc:
         print("REI local AI error:",str(exc),file=sys.stderr)
         return 2
 

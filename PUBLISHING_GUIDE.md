@@ -1,45 +1,17 @@
-# Publish REI without using a terminal
+# Releasing REI
 
-You have three ZIP downloads:
+The public [GitHub repository](https://github.com/ted-peters/RecursiveEpistemicIntelligence) is the source for the Mac launchers, Docker builds and [Hugging Face demo](https://huggingface.co/spaces/tedpeters/RecursiveEpistemicIntelligence).
 
-1. **REI_GitHub_Repository.zip**: full REI-1.0 engine, tests, philosophical blueprint, open research material, and Space source.
-2. **REI_HuggingFace_Gradio_Space.zip**: Python-backed, interactive demo using the original REI graph. It may require an eligible Hugging Face plan or compute credits to host.
-3. **REI_HuggingFace_Static_Space.zip**: free-compute alternative showing an interactive, prerecorded REI explanation; **does not run Python**.
+## Before merging
 
-**Do NOT upload the separate private research archive.** It contains answer keys from a previously circulated synthetic study; use a new independently held-out dataset for a real head-to-head.
+1. Start a release branch from current public main. Review the file list and preserve executable permissions on Mac launchers. Keep local memory, model caches, private evaluation packages, signing material, credentials and unpublished grading keys out of the release.
+2. Check the software version in the package, citation, local UI, server, Docker image label, documentation and Space. The citation file's format version is separate.
+3. Use Python 3.13 and Node.js 22 for the complete public regression suite. Install with `python -m pip install .`, then run `python -m unittest discover -s tests -v`. Check the independent trial with `python -m research.standalone_eval.uncertainty_trial`. Repeating a published evaluation checks reproducibility only.
+4. Test both Compose files. For a check without a model download, start the regular service with `docker compose up --no-deps --build --wait rei`, then use `docker compose -f compose.independent.yaml up --build --wait` and run `python tests/docker_smoke.py`. Stop the test stacks without deleting model volumes.
+5. Build the public demo with `python space-static/build.py PATH_TO_EMPTY_DIRECTORY`. It copies a fixed list of assets. The complete project and chat server do not belong in the Space.
 
-## Step A — GitHub, in your web browser
+## After merging
 
-1. Sign in or create an account at https://github.com/.
-2. Go to https://github.com/new. Name your repository `recursive-epistemic-intelligence`. Select **Public** if you want the code to be visible. Choose to create an **empty** repo without auto-generating README, .gitignore, or LICENSE (the package already has these).
-3. Download and **extract/unzip** `REI_GitHub_Repository.zip` on your computer. **A ZIP uploaded without extracting will not become a browsable code repository.**
-4. In the new repository, select **Add file → Upload files**. Drag the extracted *contents* (not just the enclosing folder). GitHub's browser uploader permits up to **100 files per upload**; this project has more, so upload it in 2+ batches or use GitHub Desktop if preferred. Retain folder paths.
-5. Click **Commit changes** and verify that `README.md`, `rei0/`, `tests/`, `docs/`, and `space/` appear at the repo root.
-6. **Never** upload API keys, reviewer private keys, a `.env` file, or any file with `PRIVATE` in its name.
+Check that the release commit is on main and its regression checks pass. The [Space workflow](https://github.com/ted-peters/RecursiveEpistemicIntelligence/actions/workflows/publish-huggingface.yml) publishes relevant main changes using the configured trusted publisher. Inspect the deployed revision and try both division orders, the subgroup slider and the evidence graph. See [deployment setup](docs/HUGGINGFACE_LAUNCH.md) if the publisher requires attention.
 
-## Step B — Hugging Face demo, in your browser
-
-1. Sign in or create an account at https://huggingface.co/.
-2. Visit https://huggingface.co/new-space and give it a name like `rei-research-demo`.
-3. Choose **Gradio** as the SDK (if your account permits a Gradio Space), and choose Public or Private. Some account/hardware combinations currently require a paid plan; read the host's actual terms rather than assuming hosting is free.
-4. Extract `REI_HuggingFace_Gradio_Space.zip`. In the new Space open **Files → Add file → Upload files**. Upload the contents, keeping `README.md`, `app.py`, `requirements.txt`, and the `rei0/` folder. Do not upload the ZIP alone.
-5. Let Hugging Face build the Space. Open the **App** tab to explore the fictional evidence demo. The first build may take time.
-6. If Gradio hosting isn't available for your account, create a new **Static** Space instead and upload the unzipped `REI_HuggingFace_Static_Space.zip` (`README.md`, `index.html`, `LICENSE`). The static site doesn't execute Python.
-
-## What to tell visitors
-
-> Recursive Epistemic Intelligence (REI) is an open research project exploring challengeable beliefs, evidence tracking, and belief revision. The software demonstration is not a trained foundation model and has not been shown to outperform conventional AI on a live, independent benchmark.
-
-## Quick checks after publishing
-
-- GitHub displays the project description at the repository home.
-- Hugging Face has an **App** tab showing the demo, not an import error.
-- Moving the slider changes evidence status, and conflicting evidence displays **BOTH**.
-- No private keys or held-out grading files have been published.
-
-## References
-
-- GitHub browser uploads: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
-- Hugging Face Gradio Spaces: https://huggingface.co/docs/hub/spaces-sdks-gradio
-- Hugging Face Spaces overview and availability: https://huggingface.co/docs/hub/spaces-overview
-- Hugging Face repository uploads: https://huggingface.co/docs/hub/repositories-getting-started
+Use [the Mac update guide](STANDALONE_AI.md#updating-rei-on-a-mac) and check the running version at `/health`. Tag the verified revision, publish the release notes and keep the earlier version available.

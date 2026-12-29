@@ -5,9 +5,10 @@ import shutil
 
 
 SPACE = Path(__file__).resolve().parent
-ASSETS = ("README.md", "LICENSE", "index.html", "driver.py", "activity.js")
+ASSETS = ("README.md", "LICENSE", "index.html", "driver.py", "activity.js",
+          "arithmetic_demo.py", "arithmetic.js")
 GRAPH = ("__init__", "graph", "models", "demo")
-READER = ("activity_subgroups", "compound_roles", "event_groups", "event_references",
+READER = ("arithmetic", "activity_subgroups", "compound_roles", "event_groups", "event_references",
           "group_knowledge", "linked_knowledge", "local_ai_router", "membership",
           "quantities", "unequal_groups")
 

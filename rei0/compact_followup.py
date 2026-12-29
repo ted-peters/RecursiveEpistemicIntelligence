@@ -131,7 +131,9 @@ def compact_answer(provider, task):
     fallback = "Which identifier does the record assign to the requested item?"
     if isinstance(data, dict) and data.get("status") == "unclear":
         question = data.get("clarification")
-        return (question.strip() if isinstance(question, str) and question.strip() else fallback), "unclear", {}
+        if isinstance(question, str) and question.strip():
+            return question.strip(), "unclear", {"model_question": True}
+        return fallback, "unclear", {}
     if isinstance(data, dict) and data.get("status") == "known":
         value = data.get("identifier")
         if isinstance(value, str) and re.fullmatch(r"[\w/#-]+(?:[.:+][\w/#-]+)*", value):

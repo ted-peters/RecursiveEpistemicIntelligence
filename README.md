@@ -1,16 +1,32 @@
-# Adaptive REI 1.2.0
+# Adaptive REI 1.3.0
 
-**Adaptive REI uses Qwen3 4B Instruct as its default language model.** Ollama runs Qwen locally under the model tag `qwen3:4b-instruct`. Qwen generates the chat replies. In Adaptive mode, REI decides whether to ask Qwen for a direct answer or use its evidence graph to guide follow-up questions before Qwen answers. [Qwen model listing](https://ollama.com/library/qwen3:4b-instruct)
+**Run REI without a language model.** Independent mode can calculate, reason about supplied facts, clarify a request and replan a delivery when a load or destination changes. It explains what it could establish and can decline unsupported tasks. For more open-ended writing and inquiry, Adaptive mode can still use a local model through Ollama.
+
+[Try the browser demo](https://huggingface.co/spaces/tedpeters/RecursiveEpistemicIntelligence) · [Run REI on your computer](STANDALONE_AI.md) · [Release notes](RELEASE_NOTES.md)
+
+## Choose how to run REI
+
+| Goal | Start here | What to try |
+|---|---|---|
+| Try arithmetic and evidence in the browser | [Hugging Face Space](https://huggingface.co/spaces/tedpeters/RecursiveEpistemicIntelligence) | Calculate 19 + 5 and 3 × 2. Ask to divide the results and choose their order. |
+| Use the full Independent app on a Mac | Open [Independent-REI.command](Independent-REI.command) in the project folder, then [open port 7863](http://127.0.0.1:7863/) | Send `/help`. No Ollama or Qwen required. |
+| Run Independent in Docker | `docker compose -f compose.independent.yaml up --build` | Open [port 7863](http://127.0.0.1:7863/). No model download. |
+| Use Adaptive with optional local generation | Open [scripts/Start-REI.command](scripts/Start-REI.command) on Mac or use `docker compose up --build` | Open [port 7861](http://127.0.0.1:7861/). The default language model is Qwen3 4B Instruct. |
+
+For an existing Mac installation, see [updating REI](STANDALONE_AI.md#updating-rei-on-a-mac). The public browser demo runs selected Python features locally. Full chat and saved memory run on your own computer.
+
+## Explore the new features
+
+- [Work without Qwen](REI-Independent-Mode.md). Give REI two inventory counts, ask about their total, then change one count and ask again.
+- [Teach REI wording](REI-Language-Learning.md), [put answers into sentences](REI-Language-Generation.md) and [test a lesson](REI-Self-Experiments.md) against synthetic examples.
+- [Train a small arithmetic classifier](REI-Native-Neural.md) with `/neural train`. Send `/neural learn` to [inspect the mistakes and generated lessons](REI-Uncertainty-Learning.md). Try `/neural learn: What number is 12 less than 75?` for **63**.
+- Compare [two networks](REI-Controlled-Improvement.md), [check operation and order](REI-Intent-Verification.md) and [clarify ambiguous requests](REI-Adaptive-Verification.md).
+
+The experimental classifier uses fixed, labelled arithmetic examples and runs only on request. On 96 fresh requests the new checked candidate improved from 77 to 78 correct first replies, including 48 correct decisions to withhold a calculation. It solved 30 of 48 calculations and skipped the remaining 18. These results are specific to this test. The classifier is separate from ordinary answers and general language generation.
+
+## About the project
 
 REI is a Python research project for reasoning with evidence. Its starting question is philosophical: when one reason depends on another, how far should an inquiry go? The REI-1.0 engine represents claims, sources, and reasons in a graph. It can ask bounded follow-up questions, track which evidence supports or challenges a claim, and revise an assessment when evidence changes.
-
-## Try Adaptive REI
-
-[Open the browser demo](https://huggingface.co/spaces/tedpeters/RecursiveEpistemicIntelligence) and move the slider from six volunteers to five. Watch how the evidence changes the answer from YES to UNKNOWN. The demo runs a focused example in the browser. The full chat app runs on your computer.
-
-For local chat, follow the [Mac and Docker setup guide](STANDALONE_AI.md). On Mac, open `scripts/Start-REI.command` to start the current copy. To check GitHub before each launch, use `scripts/Start-REI-with-Updates.command` with the standard installation in your home folder.
-
-Version 1.2.0 adds local evidence calculations for supported questions about groups, counts, events, and conflicting records. These calculations can answer without a model call. The audit shows the evidence and limits of the result. See the [release notes](RELEASE_NOTES.md) and [research directory](research/adaptive_rei/).
 
 ## Try the graph
 
@@ -49,7 +65,7 @@ Self-critique led this pilot. The small public sample and differing token use li
 
 **Adaptive REI experiments** explore when a second review or a deterministic rule improves an answer. In one Qwen3 4B comparison on 240 BoolQ questions, budgeted review scored 189/240 using 43,392 tokens. The single-pass prompt scored 159/240 using 50,246 tokens. On 18 targeted controls in that same run, single pass scored 18/18 and budgeted review scored 17/18. These scores apply to those prompts, questions, and model. Later work tests whether REI can identify the relevant observation and preserve its timing when extracting evidence from prose. [Paired benchmark report](research/adaptive_rei/review_overlap_results.md)
 
-The latest clock-reading experiment compared two ways of citing evidence. Both readers got 7 of 21 exact answers. The sentence-citation reader covered all required evidence on 12 of 14 determinate passages, but correctly returned unknown on 0 of 7 ambiguous passages. It remains optional. [Scores and reproduction instructions](research/adaptive_rei/results/action_citation_trial.md)
+An earlier clock-reading experiment compared two ways of citing evidence. Both readers got 7 of 21 exact answers. The sentence-citation reader covered all required evidence on 12 of 14 determinate passages, but correctly returned unknown on 0 of 7 ambiguous passages. It remains optional. [Scores and reproduction instructions](research/adaptive_rei/results/action_citation_trial.md)
 
 ## Development and research materials
 
