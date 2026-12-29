@@ -1,0 +1,22 @@
+# Start with docker compose -f compose.independent.yaml up --build
+# REI validates Host and Origin against the actual listening port.
+name: rei-independent
+services:
+  independent:
+    build:
+      context: .
+      dockerfile: Dockerfile.rei
+    command: ["python", "-m", "rei0.local_ai_cli", "serve", "--host", "0.0.0.0", "--allow-remote-bind", "--port", "7863", "--independent-only"]
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:7863:7863"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:7863/health',timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      start_period: 10s
+      retries: 5

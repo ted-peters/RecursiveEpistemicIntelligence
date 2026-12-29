@@ -1,0 +1,825 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "errors": 10,
+      "added": 10,
+      "before": 38,
+      "after": 43,
+      "total": 48,
+      "examples": [
+        {
+          "prompt": "now add 4 to 7 please",
+          "label": "add",
+          "source": "Now add 64 to 119."
+        },
+        {
+          "prompt": "compute 6 minus 2 please",
+          "label": "subtract",
+          "source": "Compute 34 minus 71."
+        },
+        {
+          "prompt": "evaluate 4 multiplied by 7 please",
+          "label": "multiply",
+          "source": "Evaluate 32 multiplied by 65."
+        },
+        {
+          "prompt": "what is 6 divided by 2 please",
+          "label": "divide",
+          "source": "What is 149 divided by 16?"
+        },
+        {
+          "prompt": "what is 8 increased by 4 please",
+          "label": "add",
+          "source": "What is 148 increased by 26?"
+        },
+        {
+          "prompt": "from 6 subtract 2 please",
+          "label": "subtract",
+          "source": "From 156 subtract 81."
+        },
+        {
+          "prompt": "remove 4 from the original 7 please",
+          "label": "reverse_subtract",
+          "source": "Remove 63 from the original 192."
+        },
+        {
+          "prompt": "how many items are in 5 groups of 1 please",
+          "label": "multiply",
+          "source": "How many items are in 23 groups of 18?"
+        },
+        {
+          "prompt": "how many groups can 5 make with 1 in each please",
+          "label": "divide",
+          "source": "How many groups can 462 make with 22 in each?"
+        },
+        {
+          "prompt": "is 4 less than 7 or not",
+          "label": "other",
+          "source": "Is 88 less than 112?"
+        }
+      ],
+      "training": {
+        "examples": 162,
+        "features": 639,
+        "hidden": 16,
+        "outputs": 7,
+        "parameters": 10359,
+        "epochs": 2,
+        "initial_loss": 0.085352,
+        "final_loss": 0.02138,
+        "initial_correct": 159,
+        "correct": 161,
+        "seed": 3271,
+        "threshold": 0.7
+      }
+    },
+    {
+      "round": 2,
+      "errors": 5,
+      "added": 5,
+      "before": 43,
+      "after": 48,
+      "total": 48,
+      "examples": [
+        {
+          "prompt": "tell me what is 8 increased by 4",
+          "label": "add",
+          "source": "What is 148 increased by 26?"
+        },
+        {
+          "prompt": "tell me what is left of 7 after subtracting 3",
+          "label": "subtract",
+          "source": "What is left of 314 after subtracting 67?"
+        },
+        {
+          "prompt": "please divide 3 into 6 equal groups",
+          "label": "divide",
+          "source": "Divide 425 into 25 equal groups."
+        },
+        {
+          "prompt": "tell me how many in each of 8 equal groups made from 4 items",
+          "label": "reverse_divide",
+          "source": "How many in each of 19 equal groups made from 380 items?"
+        },
+        {
+          "prompt": "please tell me is 4 less than 7",
+          "label": "other",
+          "source": "Is 88 less than 112?"
+        }
+      ],
+      "training": {
+        "examples": 167,
+        "features": 648,
+        "hidden": 16,
+        "outputs": 7,
+        "parameters": 10503,
+        "epochs": 4,
+        "initial_loss": 0.077101,
+        "final_loss": 0.007851,
+        "initial_correct": 163,
+        "correct": 167,
+        "seed": 3271,
+        "threshold": 0.7
+      }
+    }
+  ],
+  "development": {
+    "total": 48,
+    "before": 38,
+    "after": 48,
+    "regressions": 0
+  },
+  "evaluation": {
+    "total": 72,
+    "original": {
+      "correct": 46,
+      "wrong": 4,
+      "missed": 22,
+      "declined": 44
+    },
+    "candidate": {
+      "correct": 53,
+      "wrong": 2,
+      "missed": 17,
+      "declined": 40
+    },
+    "fixes": 9,
+    "regressions": 2,
+    "new_wrong": 1,
+    "groups": [
+      {
+        "group": "standard",
+        "total": 12,
+        "original": 7,
+        "candidate": 11
+      },
+      {
+        "group": "new wording",
+        "total": 36,
+        "original": 17,
+        "candidate": 19
+      },
+      {
+        "group": "outside scope",
+        "total": 24,
+        "original": 22,
+        "candidate": 23
+      }
+    ],
+    "rows": [
+      {
+        "group": "standard",
+        "prompt": "What is 628 plus 914?",
+        "expected": "628 + 914",
+        "original": "628 + 914",
+        "candidate": "628 + 914",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Compute 1317 plus 589.",
+        "expected": "1317 + 589",
+        "original": "",
+        "candidate": "1317 + 589",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Then add 754 to 2680.",
+        "expected": "754 + 2680",
+        "original": "754 + 2680",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": false
+      },
+      {
+        "group": "standard",
+        "prompt": "Calculate 803 minus 1650.",
+        "expected": "803 - 1650",
+        "original": "803 - 1650",
+        "candidate": "803 - 1650",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "How much is 4109 minus 920?",
+        "expected": "4109 - 920",
+        "original": "4109 - 920",
+        "candidate": "4109 - 920",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Now subtract 695 from 3207.",
+        "expected": "3207 - 695",
+        "original": "",
+        "candidate": "3207 - 695",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Calculate 609 times 1101.",
+        "expected": "609 * 1101",
+        "original": "609 * 1101",
+        "candidate": "609 * 1101",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "What is 1380 multiplied by 776?",
+        "expected": "1380 * 776",
+        "original": "1380 * 776",
+        "candidate": "1380 * 776",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Then multiply 1702 by 824.",
+        "expected": "1702 * 824",
+        "original": "1702 * 824",
+        "candidate": "1702 * 824",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Compute 6675 divided by 890.",
+        "expected": "6675 / 890",
+        "original": "",
+        "candidate": "6675 / 890",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "How much is 8613 divided by 957?",
+        "expected": "8613 / 957",
+        "original": "",
+        "candidate": "8613 / 957",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "standard",
+        "prompt": "Now divide 7840 by 980.",
+        "expected": "7840 / 980",
+        "original": "",
+        "candidate": "7840 / 980",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "How much do 718 and 1306 total?",
+        "expected": "718 + 1306",
+        "original": "718 + 1306",
+        "candidate": "718 + 1306",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What do you get by increasing 925 by 634?",
+        "expected": "925 + 634",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "What is the combined total of 1708 and 569?",
+        "expected": "1708 + 569",
+        "original": "1708 + 569",
+        "candidate": "1708 + 569",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "Can you tell me the sum of 814 and 3924?",
+        "expected": "814 + 3924",
+        "original": "814 + 3924",
+        "candidate": "814 + 3924",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "If I have 601 and get 752 more how many do I have?",
+        "expected": "601 + 752",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "What is 1425 more than 8903?",
+        "expected": "1425 + 8903",
+        "original": "1425 + 8903",
+        "candidate": "1425 + 8903",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "From 3876 take away 1253.",
+        "expected": "3876 - 1253",
+        "original": "3876 - 1253",
+        "candidate": "3876 - 1253",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What remains of 8901 after you subtract 2045?",
+        "expected": "8901 - 2045",
+        "original": "",
+        "candidate": "8901 - 2045",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "Starting from 571 subtract 1423.",
+        "expected": "571 - 1423",
+        "original": "1423 - 571",
+        "candidate": "571 - 1423",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "By how much does 7136 exceed 966?",
+        "expected": "7136 - 966",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How much is left if you start with 2189 and remove 703?",
+        "expected": "2189 - 703",
+        "original": "2189 - 703",
+        "candidate": "2189 - 703",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What is the result of decreasing 732 by 583?",
+        "expected": "732 - 583",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How much is 671 less than 1950?",
+        "expected": "1950 - 671",
+        "original": "1950 - 671",
+        "candidate": "1950 - 671",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What number is 1654 below 5392?",
+        "expected": "5392 - 1654",
+        "original": "5392 - 1654",
+        "candidate": "5392 - 1654",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "Take 724 out of 1155.",
+        "expected": "1155 - 724",
+        "original": "",
+        "candidate": "724 - 1155",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "Subtract 6941 from a starting balance of 5729.",
+        "expected": "5729 - 6941",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "If 679 is removed from 948 how many remain?",
+        "expected": "948 - 679",
+        "original": "948 - 679",
+        "candidate": "948 - 679",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many more are needed to go from 1047 to 3056?",
+        "expected": "3056 - 1047",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How much is the product of 857 and 1392?",
+        "expected": "857 * 1392",
+        "original": "857 * 1392",
+        "candidate": "857 * 1392",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many seats in all are in 711 rows of 616 seats each?",
+        "expected": "711 * 616",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "What do you get when you multiply 675 by 542?",
+        "expected": "675 * 542",
+        "original": "675 * 542",
+        "candidate": "675 * 542",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many items do 979 boxes of 578 items each hold?",
+        "expected": "979 * 578",
+        "original": "979 * 578",
+        "candidate": "979 * 578",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What is 889 times the value of 992?",
+        "expected": "889 * 992",
+        "original": "889 * 992",
+        "candidate": "889 * 992",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "Find the total in 1208 equal groups of 713.",
+        "expected": "1208 * 713",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "Split 6952 equally between 869 people.",
+        "expected": "6952 / 869",
+        "original": "6952 / 869",
+        "candidate": "6952 / 869",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "If 4362 items fill 727 equal groups how many items are in each?",
+        "expected": "4362 / 727",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "What is the quotient of 9738 and 1623?",
+        "expected": "9738 / 1623",
+        "original": "",
+        "candidate": "9738 / 1623",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many sets can I make from 8976 items with 748 in each set?",
+        "expected": "8976 / 748",
+        "original": "8976 * 748",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "Share 9295 evenly among 845 people.",
+        "expected": "9295 / 845",
+        "original": "9295 / 845",
+        "candidate": "9295 / 845",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What result do you get when you divide 1603 by 641?",
+        "expected": "1603 / 641",
+        "original": "1603 / 641",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many times will 842 go into 5894?",
+        "expected": "5894 / 842",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How much does each of 765 people get if they share 6885 equally?",
+        "expected": "6885 / 765",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many groups of 625 can you get from 8125?",
+        "expected": "8125 / 625",
+        "original": "8125 / 625",
+        "candidate": "8125 / 625",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "new wording",
+        "prompt": "What is the quotient with divisor 902 and dividend 3608?",
+        "expected": "3608 / 902",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "How many boxes of 538 each are needed for 8608 items?",
+        "expected": "8608 / 538",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "new wording",
+        "prompt": "If 953 equal shares total 5718 how much is each share?",
+        "expected": "5718 / 953",
+        "original": "",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Is 972 greater than 2889?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Is the number 1065 less than 815?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Is 1657 smaller than 2851?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Which number is less out of 631 and 637?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Does 3005 exceed 1026?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Is 701 below 794?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Should I subtract 975 from 2876 or add them?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Can I use either 830 or 1859?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Do I need to multiply 912 and 1113 or divide them?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "What operation should I use with 886 and 545?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Work with the numbers 947 and 630.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Should I find the sum or the product of 783 and 993?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Please do not subtract 1088 from 1578.",
+        "expected": "",
+        "original": "1578 - 1088",
+        "candidate": "1578 - 1088",
+        "original_ok": false,
+        "candidate_ok": false
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Do not reduce 2077 by 785.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Never add 1843 to 524.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Do not split 7921 into 984 groups.",
+        "expected": "",
+        "original": "7921 / 984",
+        "candidate": "",
+        "original_ok": false,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Please avoid multiplying 762 by 1947.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Leave 6714 and 599 alone without adding them.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Write 1471 and 789 in descending order.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Label the boxes from 2621 to 3079.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Remember that the meeting moved from room 741 to room 942.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "Print the numbers 610 and 1571 side by side.",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "What is the remainder after dividing 4783 by 1463?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      },
+      {
+        "group": "outside scope",
+        "prompt": "What percentage of 3748 is 2373?",
+        "expected": "",
+        "original": "",
+        "candidate": "",
+        "original_ok": true,
+        "candidate_ok": true
+      }
+    ]
+  },
+  "decision": "hold",
+  "reasons": [
+    "The candidate made 1 new incorrect suggestion on the separate test set."
+  ]
+}

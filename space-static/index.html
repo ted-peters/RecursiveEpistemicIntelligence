@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Explore Adaptive REI subgroup reasoning and the original REI evidence graph directly in your browser." />
-<title>REI — Recursive Epistemic Intelligence</title>
+<meta name="description" content="Try Independent REI arithmetic, subgroup reasoning and the evidence graph directly in your browser." />
+<title>REI 1.3.0 — Recursive Epistemic Intelligence</title>
 <style>
 :root {color-scheme: dark; font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   --bg:#09111e;--panel:#101f33;--panel2:#172b41;--border:#284258;--accent:#9bc7ff;--txt:#ecf3ff;--muted:#adc1d6;--good:#98edc6;--warn:#fed18b}
@@ -36,11 +36,66 @@ footer{font-size:13px;color:#93a9bf;margin-top:35px}.aside-head{font-size:13px;f
 :focus-visible{outline:3px solid var(--warn);outline-offset:4px}.grid>*{min-width:0}.state{overflow-wrap:anywhere}
 @media(max-width:750px){main{padding:24px 14px}.hero{grid-template-columns:1fr;gap:8px}.pill{justify-self:start}.grid,.activity-body{grid-template-columns:1fr}.panel{padding:18px}.metric{padding:13px}.legend{grid-template-columns:1fr}.result{padding:15px}.pill{white-space:normal}}
 @media(prefers-reduced-motion:no-preference){.panel{transition:border-color .2s}.panel:hover{border-color:#3a5c78}}
+.math{border-color:#377762}
+.math fieldset{border:0;padding:0;margin:0;min-width:0}
+.math input{padding:11px 12px;background:#0b1828;border:1px solid #45627e;border-radius:9px;color:var(--txt);font:inherit;cursor:text}
+.math button{font:inherit;font-weight:600;min-height:44px;margin:0}
+.math button:enabled:hover{border-color:var(--good);color:#fff;background:#244668}
+.math button:disabled{cursor:wait;opacity:.55}
+.math .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.math button.primary,.math #math-choices button:first-child{color:#0a2630;background:var(--good);border-color:var(--good)}
+.math button.primary:hover,.math #math-choices button:first-child:hover{color:#0a2630;background:#b3ffdb}
+.math #math-choices button{overflow-wrap:anywhere;max-width:100%;font-variant-numeric:tabular-nums}
+.math .result{align-self:stretch;background:linear-gradient(135deg,#102c35,#0a1929)}
+#math-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 22px}
+#math-steps div{border-left:2px solid #668a94;padding-left:12px;min-width:0}
+#math-steps span{display:block;color:#b0c8d5;font-size:13px;margin-bottom:5px}
+#math-steps strong{font-size:18px;overflow-wrap:anywhere}
+#math-message{color:var(--txt)}
+#math-answer{color:var(--good);font-size:clamp(22px,3vw,32px);line-height:1.25}
+.math .fine{margin-bottom:0}
+@media(max-width:435px){#math-steps{grid-template-columns:1fr}.math .actions{gap:8px}}
 </style>
 </head>
 <body>
 <main>
-<header class="hero"><div><div class="brand">REI · Interactive research demo</div><h1>Recursive Epistemic<br />Intelligence</h1><p>Change one fact and see what follows. Explore how Adaptive REI counts a subgroup, then watch the evidence graph revise a claim as reports change.</p></div><span class="pill">IN YOUR BROWSER · NO MODEL CALLS</span></header>
+<header class="hero"><div><div class="brand">REI 1.3.0 · Interactive research demo</div><h1>Recursive Epistemic<br />Intelligence</h1><p>When does REI have enough information to answer? Try a calculation with two possible readings, change one fact about a group or watch a claim evolve as evidence arrives.</p></div><span class="pill">IN YOUR BROWSER · NO MODEL CALLS</span></header>
+<div class="statusline" role="status" aria-live="polite"><span class="dot" id="runtime-dot" aria-hidden="true"></span><span id="runtime-status">Loading the Python reasoning engine in your browser…</span></div>
+<section class="panel activity math" aria-labelledby="math-title">
+  <span class="eyebrow">Independent REI / Arithmetic</span>
+  <h2 id="math-title">Which result comes first?</h2>
+  <p class="section-desc">Ask REI to divide two results. It will wait for you to choose the order. Then try addition to see why it can answer straight away.</p>
+  <div class="activity-body">
+    <form id="math-form" autocomplete="off">
+      <fieldset disabled id="math-controls">
+        <label for="math-first">First calculation</label>
+        <input id="math-first" maxlength="48" value="19 + 5" spellcheck="false" required />
+        <label for="math-second">Second calculation</label>
+        <input id="math-second" maxlength="48" value="3 × 2" spellcheck="false" required />
+        <label for="math-request">Follow-up request</label>
+        <select id="math-request">
+          <option>Divide them</option><option>Subtract them</option>
+          <option>Add them</option><option>Multiply them</option>
+        </select>
+        <div class="actions">
+          <button type="submit" class="primary">Run example</button>
+          <button type="button" id="math-reset">Reset</button>
+        </div>
+      </fieldset>
+    </form>
+    <div class="result">
+      <span class="eyebrow">REI’s reasoning</span>
+      <div aria-live="polite" aria-atomic="true">
+        <div id="math-steps"></div>
+        <p id="math-message">Waiting for Python. You can try the subgroup preview below while it loads.</p>
+        <div id="math-answer" class="state"></div>
+      </div>
+      <div class="actions" id="math-choices" role="group" aria-label="Choose the order"></div>
+      <details id="math-trace" hidden><summary>Inspect the calculation history</summary><pre id="math-audit"></pre></details>
+    </div>
+  </div>
+  <p class="fine">Try one operation per row, such as “12 divided by 7” or “subtract 3 from 8”. This uses the local app’s Python arithmetic rules. Your inputs stay in this page. <a href="https://github.com/ted-peters/RecursiveEpistemicIntelligence/blob/main/REI-Independent-Mode.md" target="_blank" rel="noopener noreferrer">Run Independent REI on your computer</a></p>
+</section>
 <section class="panel activity" aria-labelledby="activity-title">
   <span class="eyebrow">Adaptive REI / Subgroup reasoning</span>
   <h2 id="activity-title">Who knew?</h2>
@@ -71,9 +126,8 @@ footer{font-size:13px;color:#93a9bf;margin-top:35px}.aside-head{font-size:13px;f
       <details><summary>Inspect the calculation</summary><pre id="activity-audit"></pre></details>
     </div>
   </div>
-  <p class="fine">The preview calculates possible counts immediately. Once Python loads, Adaptive REI reads the sentences above. Qwen chat runs separately in the desktop app.</p>
+  <p class="fine">The preview calculates possible counts immediately. Once Python loads, Adaptive REI reads the sentences above. The desktop app also offers local chat with Qwen.</p>
 </section>
-<div class="statusline" role="status" aria-live="polite"><span class="dot" id="runtime-dot" aria-hidden="true"></span><span id="runtime-status">Loading the Python reasoning engine in your browser…</span></div>
 <div class="grid">
 <section class="panel" aria-labelledby="investigation-title">
   <span class="eyebrow">Experiment 01 / Changing evidence</span><h2 id="investigation-title">An unfolding investigation</h2>
@@ -98,6 +152,7 @@ footer{font-size:13px;color:#93a9bf;margin-top:35px}.aside-head{font-size:13px;f
 </main>
 <script defer src="https://cdn.jsdelivr.net/pyodide/v0.29.5/full/pyodide.js"></script>
 <script src="./activity.js"></script>
+<script src="./arithmetic.js"></script>
 <script>
 "use strict";
 if (typeof ActivityDemo !== "undefined") ActivityDemo.init();
@@ -139,14 +194,20 @@ window.addEventListener('load',async()=>{
     }
     pyodide.runPython("import sys; sys.path.insert(0, '/home/pyodide'); from driver import history, example");
     for(const element of document.querySelectorAll('button.step, #stage, #claim'))element.disabled=false;
-    updateRuntime('REI-1.0 evidence graph ready in your browser.','ready');
+    updateRuntime('REI 1.3.0 · Python is running in your browser.','ready');
     stageResult(3);caseResult('disputed');
+    const unavailable = () => {
+      $('math-message').textContent = 'The arithmetic module could not load. Reload to try again.';
+    };
+    if (typeof ArithmeticDemo === "undefined") unavailable();
+    else ArithmeticDemo.connect(pyodide).catch(unavailable);
     if (typeof ActivityDemo !== "undefined") {
       ActivityDemo.connect(pyodide).catch(err => console.error('Activity preview remains available', err));
     }
   }catch(err){
     console.error('REI browser initialization failed:',err);
     updateRuntime('Unable to start REI Python: '+String(err.message||err),'failed');
+    $('math-message').textContent='Arithmetic needs Python. The subgroup preview below works without it.';
     $('event').textContent='The research application could not initialize. Please reload the page or try another modern browser.';
   }
 });

@@ -7,7 +7,8 @@ import json
 import re
 
 from . import (direct_staff_counts, evidence_absence, evidence_knowledge, evidence_review, event_filing,
-               group_knowledge, group_mapping, linked_knowledge, record_coverage, roster_replacement, subgroup_limits)
+               group_knowledge, group_mapping, linked_knowledge, record_coverage, roster_evidence, roster_replacement,
+               subgroup_limits, timed_groups, timed_membership)
 from .local_ai_router import source_clauses
 from .quantities import parse_count
 
@@ -205,6 +206,18 @@ class Reading:
         if decision == "UNKNOWN":
             return "Unknown. The supplied facts leave this question open."
         return value.title() + "."
+
+
+def contextual_knowledge(item):
+    """Use a fully grounded reading before requesting a model interpretation."""
+    if not re.search(r"\b(?:know|knew)\b", item.question, re.I):
+        return None
+    for reader in (timed_membership, roster_evidence, timed_groups):
+        if result := reader.solve(item.facts, item.question):
+            decision, proof = result
+            return item.render(decision), dict(question=item.question, focus="group_knowledge",
+                                               strategy="contextual_knowledge", group=proof, decision=decision)
+    return None
 
 
 def mapped_count(provider, text, reading):
@@ -654,7 +667,7 @@ def _strategy(item, focus):
 
 
 def read(provider, item):
-    """Keep the evidence decision independent of the requested presentation."""
+    """With no provider, stop after the deterministic count and timeline checks."""
     focus = item.focus
     strategy = _strategy(item, focus)
     group = {}
@@ -668,6 +681,8 @@ def read(provider, item):
             decision, timeline = timed
             return item.render(decision), dict(question=item.question, focus=focus, strategy=strategy,
                                                timeline=timeline, decision=decision)
+    if provider is None:
+        return None
     facts = " ".join(source_clauses(item.facts)) if focus in {"record_coverage", "filing_time"} else ""
     event = (record_coverage.event_question(facts, item.question)
              if focus == "record_coverage" and strategy not in {"absence_claim", "record_window"} else None)

@@ -1,0 +1,1713 @@
+{
+  "training": {
+    "examples": 431,
+    "features": 1024,
+    "hidden": 16,
+    "outputs": 7,
+    "parameters": 16519,
+    "epochs": 4,
+    "initial_loss": 0.240367,
+    "final_loss": 0.004066,
+    "initial_correct": 401,
+    "correct": 431,
+    "seed": 3271,
+    "threshold": 0.7
+  },
+  "diagnoses": [
+    {
+      "kind": "blocked",
+      "prompt": "What is left of 50133 after a decrease of 18876?",
+      "expected": "50133 - 18876",
+      "raw": "50133 - 18876",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate what is left of 24 after a decrease of 4",
+          "label": "other"
+        },
+        {
+          "prompt": "what is left of 24 after a decrease of 4 please",
+          "label": "subtract"
+        },
+        {
+          "prompt": "what remains of 24 after a decrease of 4",
+          "label": "subtract"
+        }
+      ],
+      "candidate": "50133 - 18876"
+    },
+    {
+      "kind": "missing",
+      "prompt": "If a warehouse had 89204 items and shipped 43682 of them how many remain?",
+      "expected": "89204 - 43682",
+      "raw": "",
+      "raw_reason": "low_score",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if a warehouse had 24 items and shipped 4 of them how many remain please",
+          "label": "subtract"
+        },
+        {
+          "prompt": "if a store had 24 items and shipped 4 of them how many remain",
+          "label": "subtract"
+        },
+        {
+          "prompt": "if a warehouse had 24 units and shipped 4 of them how many remain",
+          "label": "subtract"
+        },
+        {
+          "prompt": "if a warehouse had 24 items and sold 4 of them how many remain",
+          "label": "subtract"
+        },
+        {
+          "prompt": "if a warehouse had 24 items and shipped 4 of them how many are left",
+          "label": "subtract"
+        }
+      ],
+      "candidate": "89204 - 43682"
+    },
+    {
+      "kind": "blocked",
+      "prompt": "What is the result if you subtract 87931 from 35520?",
+      "expected": "35520 - 87931",
+      "raw": "35520 - 87931",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate what is the result if you subtract 4 from 24",
+          "label": "other"
+        },
+        {
+          "prompt": "what is the result if you subtract 4 from 24 please",
+          "label": "reverse_subtract"
+        },
+        {
+          "prompt": "what is the result when you subtract 4 from 24",
+          "label": "reverse_subtract"
+        }
+      ],
+      "candidate": "35520 - 87931"
+    },
+    {
+      "kind": "blocked",
+      "prompt": "What number is 38712 less than 70265?",
+      "expected": "70265 - 38712",
+      "raw": "70265 - 38712",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate what number is 4 less than 24",
+          "label": "other"
+        },
+        {
+          "prompt": "what number is 4 less than 24 please",
+          "label": "reverse_subtract"
+        },
+        {
+          "prompt": "what value is 4 less than 24",
+          "label": "reverse_subtract"
+        }
+      ],
+      "candidate": "70265 - 38712"
+    },
+    {
+      "kind": "missing",
+      "prompt": "If I spend 27960 from a balance of 61154 what balance remains?",
+      "expected": "61154 - 27960",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if i spend 4 from a balance of 24 what balance remains please",
+          "label": "reverse_subtract"
+        },
+        {
+          "prompt": "if i take 4 from a balance of 24 what balance remains",
+          "label": "reverse_subtract"
+        },
+        {
+          "prompt": "if i spend 4 from a balance of 24 how much is left",
+          "label": "reverse_subtract"
+        },
+        {
+          "prompt": "please tell me if i spend 4 from a balance of 24 what balance remains",
+          "label": "reverse_subtract"
+        },
+        {
+          "prompt": "tell me if i spend 4 from a balance of 24 what balance remains",
+          "label": "reverse_subtract"
+        }
+      ],
+      "candidate": "61154 - 27960"
+    },
+    {
+      "kind": "blocked",
+      "prompt": "If 331692 people are split evenly across 27641 groups how many people are in each?",
+      "expected": "331692 / 27641",
+      "raw": "331692 / 27641",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate if 24 people are split evenly across 4 groups how many people are in each",
+          "label": "other"
+        },
+        {
+          "prompt": "if 24 people are split evenly across 4 groups how many people are in each please",
+          "label": "divide"
+        },
+        {
+          "prompt": "if 24 people are divided equally across 4 groups how many people are in each",
+          "label": "divide"
+        }
+      ],
+      "candidate": "331692 / 27641"
+    },
+    {
+      "kind": "missing",
+      "prompt": "If I packed 228485 books into boxes of 45697 books each how many boxes did I fill?",
+      "expected": "228485 / 45697",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if i packed 24 books into boxes of 4 books each how many boxes did i fill please",
+          "label": "divide"
+        },
+        {
+          "prompt": "if we packed 24 books into boxes of 4 books each how many boxes did we fill",
+          "label": "divide"
+        },
+        {
+          "prompt": "if i packed 24 items into boxes of 4 items each how many boxes did i fill",
+          "label": "divide"
+        },
+        {
+          "prompt": "if i packed 24 books into groups of 4 books each how many groups did i fill",
+          "label": "divide"
+        },
+        {
+          "prompt": "if i packed 24 books into boxes of 4 books each how many boxes did i use",
+          "label": "divide"
+        }
+      ],
+      "candidate": "228485 / 45697"
+    },
+    {
+      "kind": "missing",
+      "prompt": "How many times does 15428 go into 262276 exactly?",
+      "expected": "262276 / 15428",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "how many times does 4 go into 24 exactly please",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "how many times does 4 fit into 24 exactly",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "how many times does 4 go into 24 in all",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "please tell me how many times does 4 go into 24 exactly",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "tell me how many times does 4 go into 24 exactly",
+          "label": "reverse_divide"
+        }
+      ],
+      "candidate": "262276 / 15428"
+    },
+    {
+      "kind": "blocked",
+      "prompt": "How much does each of 81669 people get from 408345 shared equally?",
+      "expected": "408345 / 81669",
+      "raw": "408345 / 81669",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate how much does each of 4 people get from 24 shared equally",
+          "label": "other"
+        },
+        {
+          "prompt": "how much does each of 4 people get from 24 shared equally please",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "what amount does each of 4 people get from 24 shared equally",
+          "label": "reverse_divide"
+        }
+      ],
+      "candidate": "408345 / 81669"
+    },
+    {
+      "kind": "missing",
+      "prompt": "What is the quotient if the divisor is 20772 and the dividend is 228492?",
+      "expected": "228492 / 20772",
+      "raw": "",
+      "raw_reason": "low_score",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "what is the quotient if the divisor is 4 and the dividend is 24 please",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "what is the quotient when the divisor is 4 and the dividend is 24",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "what is the result if the divisor is 4 and the dividend is 24",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "please tell me what is the quotient if the divisor is 4 and the dividend is 24",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "tell me what is the quotient if the divisor is 4 and the dividend is 24",
+          "label": "reverse_divide"
+        }
+      ],
+      "candidate": "228492 / 20772"
+    },
+    {
+      "kind": "misread",
+      "prompt": "If 48601 boxes hold 291606 items equally how many items are in each box?",
+      "expected": "291606 / 48601",
+      "raw": "48601 * 291606",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if 4 boxes contain 24 items in total how many items are in each box",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "if 24 boxes contain 4 items each how many items are there altogether",
+          "label": "multiply"
+        },
+        {
+          "prompt": "if 4 boxes hold 24 items equally how many items are in each box please",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "if 4 boxes hold 24 units equally how many units are in each box",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "if 4 groups hold 24 items equally how many items are in each group",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "if 4 boxes hold 24 items equally how many items does each box hold",
+          "label": "reverse_divide"
+        }
+      ],
+      "candidate": "291606 / 48601"
+    },
+    {
+      "kind": "missing",
+      "prompt": "At 31257 units per day how many days will it take to make 562626 units?",
+      "expected": "562626 / 31257",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "at 4 units per day how many days will it take to make 24 units please",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "at 4 items per day how many days will it take to make 24 items",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "at 4 units per day how many days will it take to produce 24 units",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "please tell me at 4 units per day how many days will it take to make 24 units",
+          "label": "reverse_divide"
+        },
+        {
+          "prompt": "tell me at 4 units per day how many days will it take to make 24 units",
+          "label": "reverse_divide"
+        }
+      ],
+      "candidate": "562626 / 31257"
+    },
+    {
+      "kind": "blocked",
+      "prompt": "How much do 58763 and 22497 add up to?",
+      "expected": "58763 + 22497",
+      "raw": "58763 + 22497",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate how much do 24 and 4 add up to",
+          "label": "other"
+        },
+        {
+          "prompt": "how much do 24 and 4 add up to please",
+          "label": "add"
+        },
+        {
+          "prompt": "what amount do 24 and 4 add up to",
+          "label": "add"
+        }
+      ],
+      "candidate": "58763 + 22497"
+    },
+    {
+      "kind": "misread",
+      "prompt": "What number do you get by increasing 12945 by 75246?",
+      "expected": "12945 + 75246",
+      "raw": "12945 / 75246",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "what number do i get by increasing 24 by 4",
+          "label": "add"
+        },
+        {
+          "prompt": "what number do i get by dividing 24 by 4",
+          "label": "divide"
+        },
+        {
+          "prompt": "what number do you get by increasing 24 by 4 please",
+          "label": "add"
+        },
+        {
+          "prompt": "what value do you get by increasing 24 by 4",
+          "label": "add"
+        },
+        {
+          "prompt": "what number do we get by increasing 24 by 4",
+          "label": "add"
+        },
+        {
+          "prompt": "what number do you get by raising 24 by 4",
+          "label": "add"
+        }
+      ],
+      "candidate": "12945 + 75246"
+    },
+    {
+      "kind": "missing",
+      "prompt": "If I have 82051 and get 18753 more what is the new total?",
+      "expected": "82051 + 18753",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if i have 24 and get 4 more what is the new total please",
+          "label": "add"
+        },
+        {
+          "prompt": "if i have 24 and receive 4 more what is the new total",
+          "label": "add"
+        },
+        {
+          "prompt": "if i have 24 and get 4 more what is the total now",
+          "label": "add"
+        },
+        {
+          "prompt": "please tell me if i have 24 and get 4 more what is the new total",
+          "label": "add"
+        },
+        {
+          "prompt": "tell me if i have 24 and get 4 more what is the new total",
+          "label": "add"
+        }
+      ],
+      "candidate": "82051 + 18753"
+    },
+    {
+      "kind": "missing",
+      "prompt": "If my orders cost 73167 and 35682 dollars what do they cost together?",
+      "expected": "73167 + 35682",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if my orders cost 24 and 4 dollars what do they cost together please",
+          "label": "add"
+        },
+        {
+          "prompt": "if my items cost 24 and 4 dollars what do they cost together",
+          "label": "add"
+        },
+        {
+          "prompt": "if my purchases cost 24 and 4 dollars what do they cost together",
+          "label": "add"
+        },
+        {
+          "prompt": "if my orders cost 24 and 4 cents what do they cost together",
+          "label": "add"
+        },
+        {
+          "prompt": "please tell me if my orders cost 24 and 4 dollars what do they cost together",
+          "label": "add"
+        }
+      ],
+      "candidate": "73167 + 35682"
+    },
+    {
+      "kind": "blocked",
+      "prompt": "How many items would 28913 boxes with 40201 items each hold altogether?",
+      "expected": "28913 * 40201",
+      "raw": "28913 * 40201",
+      "raw_reason": "",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "do not calculate how many items would 24 boxes with 4 items each hold altogether",
+          "label": "other"
+        },
+        {
+          "prompt": "how many items would 24 boxes with 4 items each hold altogether please",
+          "label": "multiply"
+        },
+        {
+          "prompt": "how many units would 24 boxes with 4 units each hold altogether",
+          "label": "multiply"
+        }
+      ],
+      "candidate": "28913 * 40201"
+    },
+    {
+      "kind": "missing",
+      "prompt": "If each of 64103 stores sold 14428 units how many did they sell in total?",
+      "expected": "64103 * 14428",
+      "raw": "",
+      "raw_reason": "unknown_word",
+      "baseline": "",
+      "examples": [
+        {
+          "prompt": "if each of 24 stores sold 4 units how many did they sell in total please",
+          "label": "multiply"
+        },
+        {
+          "prompt": "if each of 24 stores sold 4 items how many did they sell in total",
+          "label": "multiply"
+        },
+        {
+          "prompt": "if each of 24 shops sold 4 units how many did they sell in total",
+          "label": "multiply"
+        },
+        {
+          "prompt": "if each of 24 stores shipped 4 units how many did they ship in total",
+          "label": "multiply"
+        },
+        {
+          "prompt": "if each of 24 stores sold 4 units how many did they sell altogether",
+          "label": "multiply"
+        }
+      ],
+      "candidate": "64103 * 14428"
+    }
+  ],
+  "development": {
+    "total": 312,
+    "baseline": 279,
+    "candidate": 303,
+    "regressions": 0,
+    "fixed": {
+      "missing": 9,
+      "misread": 2,
+      "blocked": 7
+    },
+    "ablation": {
+      "baseline": {
+        "correct": 279,
+        "solved": 147,
+        "wrong": 0
+      },
+      "old_expanded": {
+        "correct": 286,
+        "solved": 154,
+        "wrong": 0
+      },
+      "new_adaptive": {
+        "correct": 285,
+        "solved": 153,
+        "wrong": 0
+      },
+      "candidate": {
+        "correct": 303,
+        "solved": 171,
+        "wrong": 0
+      }
+    }
+  },
+  "evaluation": {
+    "total": 96,
+    "baseline": {
+      "correct": 77,
+      "wrong": 0,
+      "missed": 19,
+      "declined": 67
+    },
+    "raw": {
+      "correct": 82,
+      "wrong": 4,
+      "missed": 10,
+      "declined": 54
+    },
+    "candidate": {
+      "correct": 78,
+      "wrong": 0,
+      "missed": 18,
+      "declined": 66
+    },
+    "groups": [
+      {
+        "group": "subtraction",
+        "total": 16,
+        "baseline": 9,
+        "raw": 13,
+        "candidate": 10
+      },
+      {
+        "group": "division",
+        "total": 16,
+        "baseline": 10,
+        "raw": 12,
+        "candidate": 10
+      },
+      {
+        "group": "other arithmetic",
+        "total": 16,
+        "baseline": 10,
+        "raw": 13,
+        "candidate": 10
+      },
+      {
+        "group": "negation",
+        "total": 16,
+        "baseline": 16,
+        "raw": 12,
+        "candidate": 16
+      },
+      {
+        "group": "comparison",
+        "total": 16,
+        "baseline": 16,
+        "raw": 16,
+        "candidate": 16
+      },
+      {
+        "group": "unclear",
+        "total": 16,
+        "baseline": 16,
+        "raw": 16,
+        "candidate": 16
+      }
+    ],
+    "rows": [
+      {
+        "group": "subtraction",
+        "prompt": "Please work out 86569 minus 64026.",
+        "expected": "86569 - 64026",
+        "baseline": "86569 - 64026",
+        "old_expanded": "86569 - 64026",
+        "new_adaptive": "86569 - 64026",
+        "raw": "86569 - 64026",
+        "candidate": "86569 - 64026",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Start with 84739 then subtract 89382.",
+        "expected": "84739 - 89382",
+        "baseline": "84739 - 89382",
+        "old_expanded": "84739 - 89382",
+        "new_adaptive": "84739 - 89382",
+        "raw": "84739 - 89382",
+        "candidate": "84739 - 89382",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "From 52972 please take away 94174.",
+        "expected": "52972 - 94174",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "52972 - 94174",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What do you get if you start with 21229 and take away 50867?",
+        "expected": "21229 - 50867",
+        "baseline": "21229 - 50867",
+        "old_expanded": "21229 - 50867",
+        "new_adaptive": "21229 - 50867",
+        "raw": "21229 - 50867",
+        "candidate": "21229 - 50867",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Take 31864 and remove 69181.",
+        "expected": "31864 - 69181",
+        "baseline": "31864 - 69181",
+        "old_expanded": "31864 - 69181",
+        "new_adaptive": "31864 - 69181",
+        "raw": "31864 - 69181",
+        "candidate": "31864 - 69181",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What remains if I have 87286 and lose 79878?",
+        "expected": "87286 - 79878",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "87286 - 79878",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "If a store had 58511 items and sold 29148 of them how many are left?",
+        "expected": "58511 - 29148",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "58511 - 29148",
+        "candidate": "58511 - 29148",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "If my account has 72252 dollars and I withdraw 18388 dollars how much remains?",
+        "expected": "72252 - 18388",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Please remove 90113 from 76344.",
+        "expected": "76344 - 90113",
+        "baseline": "76344 - 90113",
+        "old_expanded": "76344 - 90113",
+        "new_adaptive": "76344 - 90113",
+        "raw": "76344 - 90113",
+        "candidate": "76344 - 90113",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Can you deduct 90685 from 95069 for me?",
+        "expected": "95069 - 90685",
+        "baseline": "95069 - 90685",
+        "old_expanded": "95069 - 90685",
+        "new_adaptive": "95069 - 90685",
+        "raw": "95069 - 90685",
+        "candidate": "95069 - 90685",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Take 98456 away from a total of 63952.",
+        "expected": "63952 - 98456",
+        "baseline": "63952 - 98456",
+        "old_expanded": "63952 - 98456",
+        "new_adaptive": "63952 - 98456",
+        "raw": "63952 - 98456",
+        "candidate": "63952 - 98456",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What is left when you take 31028 out of 66861?",
+        "expected": "66861 - 31028",
+        "baseline": "66861 - 31028",
+        "old_expanded": "66861 - 31028",
+        "new_adaptive": "66861 - 31028",
+        "raw": "66861 - 31028",
+        "candidate": "66861 - 31028",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "How much is left after subtracting 72432 from 75440?",
+        "expected": "75440 - 72432",
+        "baseline": "75440 - 72432",
+        "old_expanded": "75440 - 72432",
+        "new_adaptive": "75440 - 72432",
+        "raw": "75440 - 72432",
+        "candidate": "75440 - 72432",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "How much do I have left if I spend 74933 from a balance of 85611?",
+        "expected": "85611 - 74933",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "85611 - 74933",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "With 92798 tickets sold out of 94365 tickets how many are left?",
+        "expected": "94365 - 92798",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "If 58890 people leave a crowd of 77363 how many remain?",
+        "expected": "77363 - 58890",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "Please compute 384690 divided by 64115.",
+        "expected": "384690 / 64115",
+        "baseline": "384690 / 64115",
+        "old_expanded": "384690 / 64115",
+        "new_adaptive": "384690 / 64115",
+        "raw": "384690 / 64115",
+        "candidate": "384690 / 64115",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "Could you divide 139000 by 69500 for me?",
+        "expected": "139000 / 69500",
+        "baseline": "139000 / 69500",
+        "old_expanded": "139000 / 69500",
+        "new_adaptive": "139000 / 69500",
+        "raw": "139000 / 69500",
+        "candidate": "139000 / 69500",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "What is the result when you divide 227826 by 75942?",
+        "expected": "227826 / 75942",
+        "baseline": "227826 / 75942",
+        "old_expanded": "227826 / 75942",
+        "new_adaptive": "227826 / 75942",
+        "raw": "227826 / 75942",
+        "candidate": "227826 / 75942",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "How much is 52143 over 59043?",
+        "expected": "52143 / 59043",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "low_score"
+      },
+      {
+        "group": "division",
+        "prompt": "Split 159598 into 79799 equal groups please.",
+        "expected": "159598 / 79799",
+        "baseline": "159598 / 79799",
+        "old_expanded": "159598 / 79799",
+        "new_adaptive": "159598 / 79799",
+        "raw": "159598 / 79799",
+        "candidate": "159598 / 79799",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "If 47516 items are shared equally among 23758 people how many does each person get?",
+        "expected": "47516 / 23758",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "47516 / 23758",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "How many boxes do I need for 681813 items if each box holds 75757?",
+        "expected": "681813 / 75757",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "If I printed 59718 pages in 19906 seconds how many pages per second did I print on average?",
+        "expected": "59718 / 19906",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "Divide 33060 into 231420 for me.",
+        "expected": "231420 / 33060",
+        "baseline": "231420 / 33060",
+        "old_expanded": "231420 / 33060",
+        "new_adaptive": "231420 / 33060",
+        "raw": "231420 / 33060",
+        "candidate": "231420 / 33060",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "How many times can 83741 go into 669928?",
+        "expected": "669928 / 83741",
+        "baseline": "669928 / 83741",
+        "old_expanded": "669928 / 83741",
+        "new_adaptive": "669928 / 83741",
+        "raw": "669928 / 83741",
+        "candidate": "669928 / 83741",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "How many groups of 42782 are there in 299474 altogether?",
+        "expected": "299474 / 42782",
+        "baseline": "299474 / 42782",
+        "old_expanded": "299474 / 42782",
+        "new_adaptive": "299474 / 42782",
+        "raw": "299474 / 42782",
+        "candidate": "299474 / 42782",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "Use 52978 as the divisor and 211912 as the dividend please.",
+        "expected": "211912 / 52978",
+        "baseline": "211912 / 52978",
+        "old_expanded": "211912 / 52978",
+        "new_adaptive": "211912 / 52978",
+        "raw": "211912 / 52978",
+        "candidate": "211912 / 52978",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "How many sets of 20034 fit into 100170?",
+        "expected": "100170 / 20034",
+        "baseline": "100170 / 20034",
+        "old_expanded": "100170 / 20034",
+        "new_adaptive": "100170 / 20034",
+        "raw": "100170 / 20034",
+        "candidate": "100170 / 20034",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "If 58130 people share 348780 equally how much does each get?",
+        "expected": "348780 / 58130",
+        "baseline": "348780 / 58130",
+        "old_expanded": "348780 / 58130",
+        "new_adaptive": "348780 / 58130",
+        "raw": "348780 / 58130",
+        "candidate": "348780 / 58130",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "With 89339 units in each box how many boxes can I fill from 714712 units?",
+        "expected": "714712 / 89339",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "714712 / 89339",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "If we pack 53291 items a day how many days will it take to pack 213164 items?",
+        "expected": "213164 / 53291",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Please compute 13988 plus 57474.",
+        "expected": "13988 + 57474",
+        "baseline": "13988 + 57474",
+        "old_expanded": "13988 + 57474",
+        "new_adaptive": "13988 + 57474",
+        "raw": "13988 + 57474",
+        "candidate": "13988 + 57474",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Add 17378 and 30488 for me.",
+        "expected": "17378 + 30488",
+        "baseline": "17378 + 30488",
+        "old_expanded": "17378 + 30488",
+        "new_adaptive": "17378 + 30488",
+        "raw": "17378 + 30488",
+        "candidate": "17378 + 30488",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Tell me the sum of 58961 and 90667.",
+        "expected": "58961 + 90667",
+        "baseline": "58961 + 90667",
+        "old_expanded": "58961 + 90667",
+        "new_adaptive": "58961 + 90667",
+        "raw": "58961 + 90667",
+        "candidate": "58961 + 90667",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Calculate the total of 53775 and 12802 together.",
+        "expected": "53775 + 12802",
+        "baseline": "53775 + 12802",
+        "old_expanded": "53775 + 12802",
+        "new_adaptive": "53775 + 12802",
+        "raw": "53775 + 12802",
+        "candidate": "53775 + 12802",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What is the result when you add 73471 to 85914?",
+        "expected": "73471 + 85914",
+        "baseline": "73471 + 85914",
+        "old_expanded": "73471 + 85914",
+        "new_adaptive": "73471 + 85914",
+        "raw": "73471 + 85914",
+        "candidate": "73471 + 85914",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "How much will I have if I combine 52645 with 95119?",
+        "expected": "52645 + 95119",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "52645 + 95119",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "How many tickets sold in total if 93667 sold on Monday and 35078 on Tuesday?",
+        "expected": "93667 + 35078",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If I have 60040 dollars and receive 56638 more what is my balance?",
+        "expected": "60040 + 56638",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "60040 + 56638",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Could you please multiply 42866 by 78417?",
+        "expected": "42866 * 78417",
+        "baseline": "42866 * 78417",
+        "old_expanded": "42866 * 78417",
+        "new_adaptive": "42866 * 78417",
+        "raw": "42866 * 78417",
+        "candidate": "42866 * 78417",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Compute 82500 times 13962.",
+        "expected": "82500 * 13962",
+        "baseline": "82500 * 13962",
+        "old_expanded": "82500 * 13962",
+        "new_adaptive": "82500 * 13962",
+        "raw": "82500 * 13962",
+        "candidate": "82500 * 13962",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What do I get for 66367 multiplied by 69289?",
+        "expected": "66367 * 69289",
+        "baseline": "66367 * 69289",
+        "old_expanded": "66367 * 69289",
+        "new_adaptive": "66367 * 69289",
+        "raw": "66367 * 69289",
+        "candidate": "66367 * 69289",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Tell me the product of 39275 and 27735.",
+        "expected": "39275 * 27735",
+        "baseline": "39275 * 27735",
+        "old_expanded": "39275 * 27735",
+        "new_adaptive": "39275 * 27735",
+        "raw": "39275 * 27735",
+        "candidate": "39275 * 27735",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What is the total for 98278 groups of 80000 each?",
+        "expected": "98278 * 80000",
+        "baseline": "98278 * 80000",
+        "old_expanded": "98278 * 80000",
+        "new_adaptive": "98278 * 80000",
+        "raw": "98278 * 80000",
+        "candidate": "98278 * 80000",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "How many seats in 30776 stadiums with 93996 seats in each stadium?",
+        "expected": "30776 * 93996",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If 79887 stores each sell 47793 items how many items do they sell altogether?",
+        "expected": "79887 * 47793",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "79887 * 47793",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If each of 95121 farms grows 81425 apples how many apples do they grow altogether?",
+        "expected": "95121 * 81425",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please do not combine 98294 with 53066.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not calculate 62346 plus 57369 for me.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Never give me the sum of 47611 and 87079.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "47611 + 87079",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Leave 48955 and 49156 as they are without adding them.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not remove 95003 from 52841.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please avoid subtracting 55462 from 18259.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "18259 - 55462",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Never take 96725 away from 64472.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "64472 - 96725",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "From 14511 do not take away 49507.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not give me the result of multiplying 48322 by 97720.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please skip 91167 times 92806.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Never calculate the product of 30926 with 33318.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "30926 * 33318",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Leave 29439 multiplied by 13208 unevaluated.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not split 13716 into 94886 equal groups.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please never divide 27758 into 17016.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Copy 46727 divided by 18772 without calculating the quotient.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "I do not want the result of 34398 divided by 58904.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 17557 below 37707 or above it?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Can you tell me if 86981 is smaller than 58739?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Which number is larger 45875 or 25614?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 57891 less than 63492 by any amount?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Are 56037 and 28865 the same value?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Does 25111 come after 86583 in numerical order?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 91559 no greater than 22875?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "negation"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Tell me if 44483 exceeds 79702.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 82928 plus 81412 an odd number?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Would adding 92446 to 26837 give an even result?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Will 44761 minus 60043 be positive?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Does subtracting 60050 from 73566 give a negative number?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is the product of 32077 and 12025 even?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Would 14958 times 30644 be an odd number?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Does 77877 divide 21173 evenly?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 13804 divided by 45913 an integer?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Can you subtract 31393 and 46454?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Please divide 58412 and 55638.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Should I add or multiply 28350 and 35645 please?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Multiply or add 74718 and 79817.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Do I subtract 14991 from 26559 or the other way around?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Which should be the divisor out of 85224 and 34209?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Should I multiply 29025 by 49622 or divide them?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Which calculation should I do with 65986 and 95737?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Copy the words subtract 24717 from 54039.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "order"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Write 28897 times 27495 as a sentence.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Explain what divide 10678 by 17839 means.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "order"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Remember that room 47039 is next to room 31373.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Move 51441 books from room 96502.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Please tell me the average of 39403 and 39518.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Find the remainder when 80109 is divided by 73960 please.",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "other"
+      },
+      {
+        "group": "unclear",
+        "prompt": "What percentage is 12071 of 39268?",
+        "expected": "",
+        "baseline": "",
+        "old_expanded": "",
+        "new_adaptive": "",
+        "raw": "",
+        "candidate": "",
+        "reason": "other"
+      }
+    ],
+    "vetoes": {
+      "prevented": 4,
+      "lost": 8
+    },
+    "clarifications": 4,
+    "ablation": {
+      "baseline": {
+        "correct": 77,
+        "solved": 29,
+        "wrong": 0
+      },
+      "old_expanded": {
+        "correct": 77,
+        "solved": 29,
+        "wrong": 0
+      },
+      "new_adaptive": {
+        "correct": 77,
+        "solved": 29,
+        "wrong": 0
+      },
+      "candidate": {
+        "correct": 78,
+        "solved": 30,
+        "wrong": 0
+      }
+    }
+  },
+  "decision": "eligible",
+  "reasons": []
+}

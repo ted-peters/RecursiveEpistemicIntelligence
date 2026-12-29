@@ -1,3 +1,21 @@
+# Adaptive REI 1.3.0
+
+Independent mode runs supported tasks locally without a language model. On a Mac, open `Independent-REI.command`. For Docker, run `docker compose -f compose.independent.yaml up --build`. Both use [port 7863](http://127.0.0.1:7863/). The existing Adaptive launchers and Compose stack remain on port 7861.
+
+## What changed
+
+- **Conversation and planning.** Track facts, corrections, ambiguity and follow-up questions. Plan transfers under budgets, deadlines, capacity and reserve constraints. Replan after an actual delivery.
+- **Memory controls.** Save selected facts or wording in the Mac previews and manage them separately from the current conversation. The standard launcher and Docker leave persistent memory disabled.
+- **Learning.** Teach supported wording, run practice questions and ask for explanations. The optional arithmetic network can train, compare predictions, clarify number order and generate lessons from labelled mistakes. It never trains on chats or replaces the default network.
+- **Browser demo.** Try a calculation that needs a choice of order alongside the subgroup and evidence examples. The demo has no access to the local chat database.
+- **API.** Both HTTP chat interfaces support Independent mode. The dedicated server rejects modes that need a language model. Check `/health` for the installed version and model access.
+
+## Evidence and limits
+
+The two-API planning replay covers 1,074 scripted scenarios. On a separate test of 96 arithmetic requests the checked candidate scored 78 correct first responses, up from 77. It answered 30 of 48 solvable questions, skipped 18 and correctly withheld arithmetic on the other 48. All 18 targeted practice misses were recovered. The one additional success on fresh requests gives limited evidence of generalization. See [the full report](REI-Uncertainty-Learning.md).
+
+See [setup and upgrade instructions](STANDALONE_AI.md). Back up local data before moving a preview. Keep the same browser profile and preview folder for saved facts. The public release excludes personal memory, credentials and unpublished research archives.
+
 # Adaptive REI 1.2.0
 
 - Adaptive chat can use evidence in the question to reason about time, records, changing rosters, and groups identified by their activity. For supported questions, the audit shows how the answer follows from the text. A compatible range of answers can yield UNKNOWN.

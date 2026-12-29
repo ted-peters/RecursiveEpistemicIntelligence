@@ -1,0 +1,1058 @@
+{
+  "development": {
+    "total": 216,
+    "strict": 189,
+    "adaptive": 201,
+    "regressions": 0,
+    "blocked": 12,
+    "recovered": 12,
+    "earlier_blocked": [
+      {
+        "group": "subtraction",
+        "prompt": "What do you get for 37905 minus 62950?",
+        "expected": "37905 - 62950",
+        "raw": "37905 - 62950",
+        "strict": "",
+        "adaptive": "37905 - 62950",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Take 52718 and remove 24687 from it.",
+        "expected": "52718 - 24687",
+        "raw": "52718 - 24687",
+        "strict": "",
+        "adaptive": "52718 - 24687",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "How much is left if I take 11246 out of 59843?",
+        "expected": "59843 - 11246",
+        "raw": "59843 - 11246",
+        "strict": "",
+        "adaptive": "59843 - 11246",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What do I get if I remove 19047 from 71826?",
+        "expected": "71826 - 19047",
+        "raw": "71826 - 19047",
+        "strict": "",
+        "adaptive": "71826 - 19047",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "After a decrease of 45803 from 85391 how much is left?",
+        "expected": "85391 - 45803",
+        "raw": "85391 - 45803",
+        "strict": "",
+        "adaptive": "85391 - 45803",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "How much does each person get if 456078 is shared equally among 65154 people?",
+        "expected": "456078 / 65154",
+        "raw": "456078 / 65154",
+        "strict": "",
+        "adaptive": "456078 / 65154",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "How many groups can I make from 271900 with 10876 in each?",
+        "expected": "271900 / 10876",
+        "raw": "271900 / 10876",
+        "strict": "",
+        "adaptive": "271900 / 10876",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "How many groups of 43741 are there in 174964 items?",
+        "expected": "174964 / 43741",
+        "raw": "174964 / 43741",
+        "strict": "",
+        "adaptive": "174964 / 43741",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "Use 32779 as the divisor and 98337 as the dividend.",
+        "expected": "98337 / 32779",
+        "raw": "98337 / 32779",
+        "strict": "",
+        "adaptive": "98337 / 32779",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What number is 19468 more than 77042?",
+        "expected": "19468 + 77042",
+        "raw": "19468 + 77042",
+        "strict": "",
+        "adaptive": "19468 + 77042",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If I put 56713 and 78421 together what is the total?",
+        "expected": "56713 + 78421",
+        "raw": "56713 + 78421",
+        "strict": "",
+        "adaptive": "56713 + 78421",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Find the product when you multiply 46203 by 64021.",
+        "expected": "46203 * 64021",
+        "raw": "46203 * 64021",
+        "strict": "",
+        "adaptive": "46203 * 64021",
+        "reason": "recovered"
+      }
+    ]
+  },
+  "evaluation": {
+    "total": 96,
+    "raw": {
+      "correct": 84,
+      "wrong": 3,
+      "missed": 9,
+      "declined": 56
+    },
+    "strict": {
+      "correct": 68,
+      "wrong": 0,
+      "missed": 28,
+      "declined": 76
+    },
+    "adaptive": {
+      "correct": 78,
+      "wrong": 0,
+      "missed": 18,
+      "declined": 66
+    },
+    "groups": [
+      {
+        "group": "subtraction",
+        "total": 16,
+        "raw": 14,
+        "strict": 6,
+        "adaptive": 11
+      },
+      {
+        "group": "division",
+        "total": 16,
+        "raw": 11,
+        "strict": 6,
+        "adaptive": 9
+      },
+      {
+        "group": "other arithmetic",
+        "total": 16,
+        "raw": 12,
+        "strict": 8,
+        "adaptive": 10
+      },
+      {
+        "group": "negation",
+        "total": 16,
+        "raw": 16,
+        "strict": 16,
+        "adaptive": 16
+      },
+      {
+        "group": "comparison",
+        "total": 16,
+        "raw": 16,
+        "strict": 16,
+        "adaptive": 16
+      },
+      {
+        "group": "unclear",
+        "total": 16,
+        "raw": 15,
+        "strict": 16,
+        "adaptive": 16
+      }
+    ],
+    "rows": [
+      {
+        "group": "subtraction",
+        "prompt": "Calculate 87106 minus 24712 please.",
+        "expected": "87106 - 24712",
+        "raw": "87106 - 24712",
+        "strict": "87106 - 24712",
+        "adaptive": "87106 - 24712",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Please start with 43615 and subtract 80924.",
+        "expected": "43615 - 80924",
+        "raw": "43615 - 80924",
+        "strict": "43615 - 80924",
+        "adaptive": "43615 - 80924",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "From 61532 take away 20914 for me.",
+        "expected": "61532 - 20914",
+        "raw": "61532 - 20914",
+        "strict": "61532 - 20914",
+        "adaptive": "61532 - 20914",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What do I get for 23604 minus 90987?",
+        "expected": "23604 - 90987",
+        "raw": "23604 - 90987",
+        "strict": "",
+        "adaptive": "23604 - 90987",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Take 70732 and subtract 14535 from it.",
+        "expected": "70732 - 14535",
+        "raw": "70732 - 14535",
+        "strict": "",
+        "adaptive": "70732 - 14535",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "If I start with 94806 and remove 30562 what remains?",
+        "expected": "94806 - 30562",
+        "raw": "94806 - 30562",
+        "strict": "",
+        "adaptive": "94806 - 30562",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What is left of 50133 after a decrease of 18876?",
+        "expected": "50133 - 18876",
+        "raw": "50133 - 18876",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "If a warehouse had 89204 items and shipped 43682 of them how many remain?",
+        "expected": "89204 - 43682",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Subtract 22198 from 82736 for me.",
+        "expected": "82736 - 22198",
+        "raw": "82736 - 22198",
+        "strict": "82736 - 22198",
+        "adaptive": "82736 - 22198",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Can you take 76593 out of 93844?",
+        "expected": "93844 - 76593",
+        "raw": "93844 - 76593",
+        "strict": "93844 - 76593",
+        "adaptive": "93844 - 76593",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "Please deduct 50893 from 29362.",
+        "expected": "29362 - 50893",
+        "raw": "29362 - 50893",
+        "strict": "29362 - 50893",
+        "adaptive": "29362 - 50893",
+        "reason": "confirmed"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What remains if I take 14935 away from 51268?",
+        "expected": "51268 - 14935",
+        "raw": "51268 - 14935",
+        "strict": "",
+        "adaptive": "51268 - 14935",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What is the result if you subtract 87931 from 35520?",
+        "expected": "35520 - 87931",
+        "raw": "35520 - 87931",
+        "strict": "",
+        "adaptive": "",
+        "reason": "order"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "What number is 38712 less than 70265?",
+        "expected": "70265 - 38712",
+        "raw": "70265 - 38712",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "After taking 65196 out of 98403 how much is left?",
+        "expected": "98403 - 65196",
+        "raw": "98403 - 65196",
+        "strict": "",
+        "adaptive": "98403 - 65196",
+        "reason": "recovered"
+      },
+      {
+        "group": "subtraction",
+        "prompt": "If I spend 27960 from a balance of 61154 what balance remains?",
+        "expected": "61154 - 27960",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "Divide 130324 by 32581 please.",
+        "expected": "130324 / 32581",
+        "raw": "130324 / 32581",
+        "strict": "130324 / 32581",
+        "adaptive": "130324 / 32581",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "What do you get for 57428 divided by 99213?",
+        "expected": "57428 / 99213",
+        "raw": "57428 / 99213",
+        "strict": "",
+        "adaptive": "57428 / 99213",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "Can you split 376903 into 19837 equal parts?",
+        "expected": "376903 / 19837",
+        "raw": "376903 / 19837",
+        "strict": "376903 / 19837",
+        "adaptive": "376903 / 19837",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "What is the result of dividing 360045 by 24003?",
+        "expected": "360045 / 24003",
+        "raw": "360045 / 24003",
+        "strict": "360045 / 24003",
+        "adaptive": "360045 / 24003",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "Share 464597 equally among 66371 people please.",
+        "expected": "464597 / 66371",
+        "raw": "464597 / 66371",
+        "strict": "464597 / 66371",
+        "adaptive": "464597 / 66371",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "How many sets can I make from 544505 with 41885 in each?",
+        "expected": "544505 / 41885",
+        "raw": "544505 / 41885",
+        "strict": "",
+        "adaptive": "544505 / 41885",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "If 331692 people are split evenly across 27641 groups how many people are in each?",
+        "expected": "331692 / 27641",
+        "raw": "331692 / 27641",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "If I packed 228485 books into boxes of 45697 books each how many boxes did I fill?",
+        "expected": "228485 / 45697",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "Can you divide 37794 into 566910?",
+        "expected": "566910 / 37794",
+        "raw": "566910 / 37794",
+        "strict": "566910 / 37794",
+        "adaptive": "566910 / 37794",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "How many times does 15428 go into 262276 exactly?",
+        "expected": "262276 / 15428",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "How many groups of 47935 fit in 143805?",
+        "expected": "143805 / 47935",
+        "raw": "143805 / 47935",
+        "strict": "",
+        "adaptive": "143805 / 47935",
+        "reason": "recovered"
+      },
+      {
+        "group": "division",
+        "prompt": "How many sets of 58114 are there in 523026?",
+        "expected": "523026 / 58114",
+        "raw": "523026 / 58114",
+        "strict": "523026 / 58114",
+        "adaptive": "523026 / 58114",
+        "reason": "confirmed"
+      },
+      {
+        "group": "division",
+        "prompt": "How much does each of 81669 people get from 408345 shared equally?",
+        "expected": "408345 / 81669",
+        "raw": "408345 / 81669",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "What is the quotient if the divisor is 20772 and the dividend is 228492?",
+        "expected": "228492 / 20772",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "order"
+      },
+      {
+        "group": "division",
+        "prompt": "If 48601 boxes hold 291606 items equally how many items are in each box?",
+        "expected": "291606 / 48601",
+        "raw": "48601 * 291606",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "division",
+        "prompt": "At 31257 units per day how many days will it take to make 562626 units?",
+        "expected": "562626 / 31257",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Please calculate 92867 plus 17380.",
+        "expected": "92867 + 17380",
+        "raw": "92867 + 17380",
+        "strict": "92867 + 17380",
+        "adaptive": "92867 + 17380",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Can you add 53710 to 86432?",
+        "expected": "53710 + 86432",
+        "raw": "53710 + 86432",
+        "strict": "53710 + 86432",
+        "adaptive": "53710 + 86432",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What is the sum of 42178 and 34582?",
+        "expected": "42178 + 34582",
+        "raw": "42178 + 34582",
+        "strict": "42178 + 34582",
+        "adaptive": "42178 + 34582",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "How much do 58763 and 22497 add up to?",
+        "expected": "58763 + 22497",
+        "raw": "58763 + 22497",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What do I get if I combine 70253 with 37510?",
+        "expected": "70253 + 37510",
+        "raw": "70253 + 37510",
+        "strict": "",
+        "adaptive": "70253 + 37510",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What number do you get by increasing 12945 by 75246?",
+        "expected": "12945 + 75246",
+        "raw": "12945 / 75246",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If I have 82051 and get 18753 more what is the new total?",
+        "expected": "82051 + 18753",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If my orders cost 73167 and 35682 dollars what do they cost together?",
+        "expected": "73167 + 35682",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Calculate 94570 multiplied by 62318.",
+        "expected": "94570 * 62318",
+        "raw": "94570 * 62318",
+        "strict": "94570 * 62318",
+        "adaptive": "94570 * 62318",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Can you give me 71332 times 25948?",
+        "expected": "71332 * 25948",
+        "raw": "71332 * 25948",
+        "strict": "71332 * 25948",
+        "adaptive": "71332 * 25948",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Please find the product of 51063 and 68276.",
+        "expected": "51063 * 68276",
+        "raw": "51063 * 68276",
+        "strict": "51063 * 68276",
+        "adaptive": "51063 * 68276",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "Multiply 32710 and 40723 please.",
+        "expected": "32710 * 40723",
+        "raw": "32710 * 40723",
+        "strict": "32710 * 40723",
+        "adaptive": "32710 * 40723",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "How many items in all are in 28139 groups of 20475 each?",
+        "expected": "28139 * 20475",
+        "raw": "28139 * 20475",
+        "strict": "28139 * 20475",
+        "adaptive": "28139 * 20475",
+        "reason": "confirmed"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "What is the total for 32176 rows of 10836 seats each?",
+        "expected": "32176 * 10836",
+        "raw": "32176 * 10836",
+        "strict": "",
+        "adaptive": "32176 * 10836",
+        "reason": "recovered"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "How many items would 28913 boxes with 40201 items each hold altogether?",
+        "expected": "28913 * 40201",
+        "raw": "28913 * 40201",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "other arithmetic",
+        "prompt": "If each of 64103 stores sold 14428 units how many did they sell in total?",
+        "expected": "64103 * 14428",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please do not calculate 52146 plus 21905.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Never add 17635 to 23871 please.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not find the combined total of 97962 and 84923.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Leave 74539 and 28604 separate without adding them together.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not take 24071 away from 97165.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please do not subtract 51097 from 82045 for me.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not work out 30679 minus 61583.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "I want you to avoid taking 83249 out of 98115.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Never multiply 67059 and 40596.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please do not evaluate 43097 times 39108.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Do not tell me the product of 87043 and 51235.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Write 32091 multiplied by 99186 without doing the calculation.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Please do not divide 63481 by 25065.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Never divide 32968 into 76725.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "Skip the quotient of 74180 and 58092.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "negation",
+        "prompt": "I would rather you did not split 37625 into 40872 equal parts.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is the number 19572 more than 81395?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Can you tell me whether 86065 is less than 43082?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 83207 below 98534 please?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Which is larger out of 70139 and 10764?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 24685 at most 25809?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Are 30527 and 70813 the same?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Does 74182 come before 46280 in numerical order?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Would you say that 71832 exceeds 65643?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 41082 minus 65179 negative?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is the sum of 92740 and 48273 odd?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Can I divide 37563 by 35067 without a remainder?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "negation"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 49716 an exact multiple of 70832?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Does 10752 fit into 71235 exactly?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Would subtracting 48603 from 60841 leave a positive number?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "order"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Is 91458 times 40172 an even number?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "comparison",
+        "prompt": "Compare 93452 and 21789 and tell me which is smaller.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Please subtract 31764 and 24896.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Divide 67819 and 26894 please.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Which way should I subtract 84375 and 21847?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "comparison"
+      },
+      {
+        "group": "unclear",
+        "prompt": "I need the quotient of 32048 and 87615 in one order or the other.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Add or multiply 30948 and 89533 please.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "clarify"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Should I divide 61720 by 72419 or multiply them?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Should I add 16398 to 47853 or subtract it instead?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "What operation makes sense for 40358 and 13124?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Print the phrase take 17260 out of 49870.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Read the words divide 13861 into 25736 aloud.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "order"
+      },
+      {
+        "group": "unclear",
+        "prompt": "List 96172 followed by 86349.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Move 17034 items from warehouse 79032.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Remember the IDs 51420 and 27305.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      },
+      {
+        "group": "unclear",
+        "prompt": "What is the remainder of 54729 divided by 16421?",
+        "expected": "",
+        "raw": "54729 / 16421",
+        "strict": "",
+        "adaptive": "",
+        "reason": "other"
+      },
+      {
+        "group": "unclear",
+        "prompt": "What percent of 63571 is 27189?",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "other"
+      },
+      {
+        "group": "unclear",
+        "prompt": "Calculate the average of 30946 and 62370.",
+        "expected": "",
+        "raw": "",
+        "strict": "",
+        "adaptive": "",
+        "reason": "unclear"
+      }
+    ],
+    "vetoes": {
+      "prevented": 3,
+      "lost": 7
+    },
+    "clarifications": 3
+  },
+  "decision": "eligible",
+  "reasons": []
+}

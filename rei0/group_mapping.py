@@ -400,6 +400,8 @@ def resolve(provider, item, mapping):
         decision, group = proof
         return item.render(decision), dict(question=item.question, focus="group_knowledge",
                                            strategy="explicit_counts", group=group, decision=decision)
+    if provider is None:
+        return None
     raw, _ = provider.complete_structured(**mapping.request())
     try:
         response = json.loads(raw, object_pairs_hook=tuple)

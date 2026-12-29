@@ -1,16 +1,16 @@
-.git
-.github
-__pycache__
-*.pyc
-*.pyo
-.pytest_cache
-.mypy_cache
-.venv
-venv
-dist
-build
-*.egg-info
-challenge9-results
-challenge10-results
-challenge11-results
-node_modules
+# Only send the Python package and packaging metadata to the build daemon.
+# Local memories, .env files, credentials and working copies stay on the host.
+**
+!pyproject.toml
+!README.md
+!LICENSE
+!rei0/*.py
+!rei0/local_ai_ui.html
+!rei0/data/benchmark_cases.json
+!rei0/data/benchmark_fixture.json
+!rei0/data/benchmark_keys.json
+!rei0/data/inquiry_script.json
+!rei0/data/study_calibration_cases.json
+!rei0/data/study_calibration_keys.json
+!rei0/data/study_evaluation_cases.json
+!rei0/data/study_evaluation_keys.json

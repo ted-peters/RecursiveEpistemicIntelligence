@@ -411,7 +411,7 @@ class _Dialogue:
         return set(_facts(text)) == expected
 
 
-def conversation_context(messages, *, timer_wording=None):
+def conversation_context(messages, *, timer_wording=None, help_turns=0, ignored=()):
     """Replay the plan and handle ordinary arithmetic when earlier turns allow it."""
     dialogue = _Dialogue()
     wording = dict(timer_wording or {})
@@ -420,6 +420,9 @@ def conversation_context(messages, *, timer_wording=None):
     arithmetic = ArithmeticContext()
     previous_calculation = None
     for turn, message in enumerate(messages, 1):
+        # Keep source numbers tied to the complete, visible transcript.
+        if turn <= help_turns or turn in ignored:
+            continue
         text = _normal(message["content"])
         if message["role"] == "user":
             if previous_calculation is not None:
